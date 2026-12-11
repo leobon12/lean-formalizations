@@ -41,3 +41,4 @@ lean_lib ParameterizedWalk
 lean_lib ParameterizedWalkGMC
 lean_lib ConformalDimension
 lean_lib MinkowskiContent
+lean_lib PositiveQMetric

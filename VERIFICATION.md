@@ -674,3 +674,67 @@ lake build ConformalDimension.AllTargets
 lake env lean results/conformal-dimension-exponential-metrics/Check.lean
 lake env leanchecker --fresh ConformalDimension.AllTargets
 ```
+
+## Existence and uniqueness of positive-Q log-correlated metrics in dimension d ≥ 3 (2026-12-11)
+
+**What was added.** `PositiveQMetric`: Theorem 1.2 of *Existence and uniqueness of positive-Q log-correlated metrics in
+dimension d ≥ 3* **in full**, for every d ≥ 3, every ξ > 0 and every fixed mollifier, under the paper's single hypothesis
+Q(ξ) > 0 and with no other assumptions, and the finiteness of the upper exponent for every parameter
+([guide](results/positive-q-metric/), with the [list of the paper's gaps and imprecisions](results/positive-q-metric/PAPER-FLAWS.md)).
+
+The new root is `PositiveQMetric`, a library root written for this release that imports the four frozen modules
+(`Frozen.UpperExponent`, `Frozen.IsStrongAssignment`, `Frozen.UpperExponentFinite`, `Frozen.Theorem12`). Its import
+closure has 7,098 local modules. Of these, 5,003 were already released (1,344 `LQGMetric`, 981 `HigherDimLQGMetric`,
+778 `SupercriticalLQGUniqueness` with 6 `SLU*`/`BR1Bridges`/`NV1Evidence` roots, 746 `QuantumZipper`, 262
+`ParameterizedWalk`, 250 `LBMHigherDim`, 148 `GMCTilings`, 144 `BouRabeeGwynne`, 107 `LQGDimension`, 104 `HigherDimLFPP`,
+32 `GaussianLQG`, 31 `ReflectedWalk`, 29 `ConformalDimension`, 16 `SupercriticalConformalCovariance`, 14
+`HigherDimLQGContinuity`, 9 `MinkowskiContent`, 1 `InteractingSLE`, 1 `SmallGammaGeodesics`) and are unchanged, so the
+export adds 2,095 files without changing any previously released file. The 2,094 library files are copied byte-for-byte
+from source commit `cef45748405ac530e2c387acd5ec669c95224b2c` (the seal commit; every closure file is identical at the
+proof commit `ef3a0e5f7`). The development's superseded routes, which the final theorem does not use, are not included.
+
+Against the development build, 4,254 of the 5,003 released dependencies are byte-identical. The other 749 are the
+comment-edited releases of earlier exports (731 `SupercriticalLQGUniqueness` and its root modules, 15
+`SupercriticalConformalCovariance`, 3 `ConformalDimension`). With comments removed they are token-identical, except that
+two released files rename an auxiliary theorem that no module of the closure uses. No vendored `BrownianMotion` module
+is in the closure. Lean and all dependency revisions match the existing release. The lakefile gains `lean_lib
+PositiveQMetric`, the manifest one root. `scripts/verify.py` compiles the focused certificate
+`results/positive-q-metric/Check.lean` after the existing ones (`RELEASE_AUDITS`), with the certificate memory limit
+(`-M12288`), and requires its whole-declaration audit to finish. As in the previous release, the theorems are not imported
+by `Certificate.lean`: with `PositiveQMetric.Frozen.Theorem12` imported, the combined certificate exceeds that limit
+(measured: 12.6 GB and an abort, against 11.9 GB without it). The workflow gains a sixth chained build job of the same
+form (at most 270 minutes), for the about 2,100 added modules.
+
+**Checks before export (development records).**
+- **Seals.** Both frozen theorems are sealed with two keys: only the body changed (`by exact` the provider), the
+  statement hash is unchanged, `propext`, `Classical.choice`, `Quot.sound` only; independent second-key audits of the
+  route and of the seal's mechanics.
+- **Kernel replays from an empty environment**, on the Lean sources exported here:
+  `lake env leanchecker --fresh PositiveQMetric.Frozen.UpperExponentFinite` (exit 0, 26 min, 10 December 2026);
+  `lake env leanchecker --fresh PositiveQMetric.Frozen.Theorem12` (exit 0, 34 min, 11 December 2026).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 25,237 files (`scripts/verify.py --scan-only`).
+- **Fresh compile:** in a fresh clone of the staged tree, the whole import closure of `PositiveQMetric` (7,098 modules) was
+  compiled from the exported files. 4,282 modules were compiled by `lake build`, the rest with the verifier's per-module
+  command (`lean -j1 -M8192`, and `-M12288` alone for a module that stops at that limit). No errors, no `sorry`.
+  101 `PositiveQMetric` modules stopped at `-M8192` and compiled on the retry at `-M12288`. To save time, the last 243 were
+  compiled directly at `-M12288`. The peak was 9.8 GB (`PositiveQMetric.S18.C7Rev4`, 57 seconds).
+- **Focused certificate:** `results/positive-q-metric/Check.lean`, compiled at `-M12288` against that build, **passed**.
+  Both axiom reports (`theorem12`, `upperExponent_finite`) list only `propext`, `Classical.choice` and `Quot.sound`. The
+  whole-declaration audit covered 113,841 project declarations (214,654 reachable), with the three standard axioms only.
+  Peak memory was 10.7 GB.
+- **Combined certificate:** the rest of the import closure of `Certificate.lean` (8,311 more modules) was compiled the same
+  way, and the unchanged `Certificate.lean` passed at `-M12288`: 107 axiom reports, all standard, and its whole-declaration
+  audit covered 152,953 declarations (256,524 reachable). Peak memory was 11.9 GB.
+- **Public workflow:** it performs the fresh rebuild of all 25,237 modules, the ten focused certificates and the combined
+  certificate. The new library adds about 2,100 modules, of which about a hundred need the alone retry at `-M12288`.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build PositiveQMetric
+lake env lean results/positive-q-metric/Check.lean
+lake env leanchecker --fresh PositiveQMetric.Frozen.Theorem12
+```
