@@ -9,6 +9,8 @@ Default: rebuild all project modules into a separate output directory.
 The certificate runs alone after all modules, with a memory limit of 12288 MB (-M12288); each
 module is compiled with -M8192, and a module that stops at that limit is compiled once more, alone, with -M12288.
 Each module has 1800 seconds.
+After all modules, the focused certificates of the results run one at a time (RELEASE_AUDITS lists those added on
+11 December 2026), then Certificate.lean.
 Mathlib and its pinned dependencies must already be available: `lake exe cache get`.
 """
 from pathlib import Path
@@ -17,7 +19,13 @@ import argparse,hashlib,json,os,re,shutil,subprocess,sys,time
 ROOT=Path(__file__).resolve().parents[1]
 CERT_MEMORY_MB=12288
 MODULE_TIMEOUT=1800
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion']
+RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.lean','LIOUVILLE_BROWNIAN_MOTION_AUDIT'),
+  ('GMCTilings.Check','results/gmc-sampled-tilings-quenched-convergence/Check.lean','GMC_SAMPLED_TILINGS_AUDIT'),
+  ('GMCTilings.OddDimensionalCheck','results/odd-dimensional-fields-and-quantum-cones/Check.lean',None),
+  ('ParameterizedWalk.Check','results/parameterized-walk/Check.lean','PARAMETERIZED_WALK_AUDIT'),
+  ('ConformalDimension.Check','results/conformal-dimension-exponential-metrics/Check.lean','CONFORMAL_DIMENSION_AUDIT'),
+  ('MinkowskiContent.Check','results/minkowski-content/Check.lean','MINKOWSKI_CONTENT_AUDIT')]
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):
@@ -146,12 +154,18 @@ def main():
         ig1_audit=(logs/'InteractingSLE.IG1Check.log').read_text();print(ig1_audit,flush=True)
         if rc:raise RuntimeError('Imaginary geometry I focused audit failed')
         assert 'IMAGINARY_GEOMETRY_I_AUDIT' in ig1_audit,'Imaginary geometry I whole-declaration audit did not finish'
+        for name,path,marker in RELEASE_AUDITS:
+            assert (ROOT/path).is_file(),f'Missing focused audit: {path}'
+            p,fh,t=launch(name,path,mem=CERT_MEMORY_MB);rc=p.wait(timeout=3600);fh.close()
+            log=(logs/(name+'.log')).read_text();print(log,flush=True)
+            if rc:raise RuntimeError(f'Focused audit failed: {path}')
+            assert marker is None or marker in log,f'Whole-declaration audit did not finish: {path}'
         p,fh,t=launch('Certificate','Certificate.lean',mem=CERT_MEMORY_MB);rc=p.wait(timeout=900);fh.close()
         certificate=(logs/'Certificate.log').read_text();print(certificate,flush=True)
         if rc:raise RuntimeError('Certificate failed')
         assert 'PUBLIC_RELEASE_AUDIT' in certificate,'Whole-declaration audit did not finish'
         source_commits=sorted({r.get('source_commit',manifest['source_commit']) for r in modules.values()})
-        result={'status':'passed','mode':'cached dependencies with freshly compiled certificate' if args.cached else 'fresh project source rebuild in several parts and certificate' if resumed else 'fresh project source rebuild and certificate','source_commits':source_commits,'source_modules':len(modules),'fresh_modules':len(fresh)+len(resumed),'resumed_modules':len(resumed),'reused_modules':len(reused),'seconds':round(time.time()-start,1),'lean_version':subprocess.check_output([lean,'--version'],text=True).strip(),'axioms_allowed':['propext','Classical.choice','Quot.sound'],'focused_audit':audit_path,'focused_audits':[audit_path,sle8_audit_path,ig1_audit_path]}
+        result={'status':'passed','mode':'cached dependencies with freshly compiled certificate' if args.cached else 'fresh project source rebuild in several parts and certificate' if resumed else 'fresh project source rebuild and certificate','source_commits':source_commits,'source_modules':len(modules),'fresh_modules':len(fresh)+len(resumed),'resumed_modules':len(resumed),'reused_modules':len(reused),'seconds':round(time.time()-start,1),'lean_version':subprocess.check_output([lean,'--version'],text=True).strip(),'axioms_allowed':['propext','Classical.choice','Quot.sound'],'focused_audit':audit_path,'focused_audits':[audit_path,sle8_audit_path,ig1_audit_path]+[path for _,path,_ in RELEASE_AUDITS]}
         (out/'result.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result),flush=True)
     finally:
         for p,fh,t in running.values():

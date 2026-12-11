@@ -18,4 +18,13 @@ The deterministic duration of each step is $2\varepsilon^{\alpha/\gamma}/Z$. Lea
 
 The development uses the record-Palm construction of the cone. A separate theorem identifies its radial law with the paper’s first-passage law whenever the latter exists. The odd-dimensional first-passage limit is also proved in the LBM development. [Odd-dimensional cone results](../odd-dimensional-fields-and-quantum-cones/)
 
-The source revision is `8171c033` of the private research repository. Its verification record reports a successful full kernel replay and only `propext`, `Classical.choice` and `Quot.sound` for the main theorem. The public folder contains this guide and inspection commands. To run them, use the original `GMCTilings` workspace and its private `ParameterizedWalk` dependency with Lean 4.34.0-rc2. [Lean inspection file](Check.lean)
+**The code is included in this repository** (since 11 December 2026): the whole `GMCTilings` library (388 Lean files), at the sources of revision `8171c033` of the development repository, with the [`ParameterizedWalk`](../parameterized-walk/) library it uses. All 27 frozen anchors are sealed. In the development workspace, `lake env leanchecker --fresh GMCTilings` re-checked the library and its import closure, Mathlib included, in a fresh environment (exit 0, 9 November 2026), with only `propext`, `Classical.choice` and `Quot.sound` for the main theorem. The public workflow compiles every module from source; the [focused certificate](Check.lean) checks that `theorem11` and the non-vacuity theorem contain no `sorry`, prints their axioms, and audits every declaration of the included project modules.
+
+```sh
+lake exe cache get
+lake build GMCTilings
+lake env lean results/gmc-sampled-tilings-quenched-convergence/Check.lean
+lake env leanchecker --fresh GMCTilings
+```
+
+[Theorem 1.1](../../GMCTilings/Frozen/Theorem11.lean) · [Statement](../../GMCTilings/Frozen/Theorem11Statement.lean) · [Frozen statements](../../GMCTilings/Frozen/) · [Focused certificate](Check.lean)

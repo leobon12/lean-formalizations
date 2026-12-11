@@ -35,3 +35,9 @@ lean_lib MatedCRTHarmonic
 lean_lib InteractingSLE
 lean_lib MathFin
 lean_lib BrownianMotion
+lean_lib LBMHigherDim
+lean_lib GMCTilings
+lean_lib ParameterizedWalk
+lean_lib ParameterizedWalkGMC
+lean_lib ConformalDimension
+lean_lib MinkowskiContent

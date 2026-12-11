@@ -594,3 +594,83 @@ No previously released Lean file changed.
   project declarations, with 246,018 reachable.
 - **Public workflow:** the full run for the first publication of this release passed (`bcee07e`, run 43738522513: five
   build parts and the verification job).
+
+## Five libraries: Liouville Brownian motion, GMC-sampled tilings, parameterized walk, conformal dimension and Minkowski content (2026-12-11)
+
+**What was added.** The complete libraries of five formalizations, each with its guide:
+- `LBMHigherDim`: Bertacco–Gwynne, *Liouville Brownian motion and quantum cones in dimension d > 2* ([guide](results/liouville-brownian-motion/));
+- `GMCTilings`: *Quenched convergence of GMC-sampled tilings in every dimension d ≥ 3* ([guide](results/gmc-sampled-tilings-quenched-convergence/));
+- `ParameterizedWalk` and `ParameterizedWalkGMC`: every numbered entry of *Parameterized random walk reflected off of
+  infinity on orthogonal tilings converges to time-changed Brownian motion*; claim (i) of Remark 6.3 is stated and not
+  proved ([guide](results/parameterized-walk/));
+- `ConformalDimension`: *Conformal dimension of subcritical and critical exponential metrics*, **subcritical case only**
+  ([guide](results/conformal-dimension-exponential-metrics/));
+- `MinkowskiContent`: *Almost sure Minkowski content for subcritical and critical exponential metrics in every dimension*,
+  **subcritical case only** ([guide](results/minkowski-content/)).
+
+The guides of the first two results, and the [odd-dimensional coverage note](results/odd-dimensional-fields-and-quantum-cones/),
+were published on 12 November 2026 without code; their code is now included.
+
+The new roots are `LBMHigherDim`, `GMCTilings`, `ParameterizedWalk`, `ParameterizedWalkGMC` (the library root modules)
+and `ConformalDimension.AllTargets`, `MinkowskiContent.AllTargets` (each imports its library root and the sealed
+theorems). Their import closure has 7,029 local modules. Of these, 5,176 were already released and are byte-identical
+(2,362 `LQGMetric`, 1,295 `HigherDimLQGMetric`, 931 `QuantumZipper`, 319 `BouRabeeGwynne`, 107 `LQGDimension`, 97
+`HigherDimLFPP`, 31 `ReflectedWalk`, 17 `HigherDimLQGContinuity`, 16 `GaussianLQG`, 1 `InteractingSLE`), so the export
+adds 1,853 files without changing any previously released file. Every library is complete: each tracked Lean file of
+the five development libraries is in the closure. The new files are copied byte-for-byte from these source commits:
+
+| Source commit | New modules | Scope |
+| --- | ---: | --- |
+| `1cb4634e2dcac58efac38676d7ab219171cbc92a` | 659 | `LBMHigherDim` |
+| `8171c0334275d934349ce0ebe682c10ea8ec169b` | 388 | `GMCTilings` |
+| `7a408723739c72ec8d9d40ae59fd090fcca6edc6` | 413 | 402 `ParameterizedWalk`, 11 `ParameterizedWalkGMC` |
+| `a8909e9d3d04b9dcbf2b94f236e54f195174e5e4` | 210 | `ConformalDimension` |
+| `5abab97558ec6bcb79efad71b6e7396a8696d39b` | 156 | `MinkowskiContent` |
+| `b1e0f71989cc08f5057fffea7c386e11a8752b80` | 25 | 18 `BouRabeeGwynne` and 7 `ReflectedWalk` modules, including the library root modules `BouRabeeGwynne` and `ReflectedWalk`, which `ParameterizedWalk` imports |
+| `945f42c64f6cd37fb42930a6d9ae825ffdf11228` | 1 | `HigherDimLQGMetric.LGF.GramLaw` |
+| `6ed64ddc8dbcbefb3dcbfcb00ef90fb6c77b4ce1` | 1 | `InteractingSLE.Spec.Sec7.ContinuityReferences` |
+
+`a8909e9d3` differs from the sealed and replayed conformal-dimension commit `93c9be3a9` only in the module docs of the
+four files `ConformalDimension/Inputs/Dim2/{Around,Grid,Proper,SetDist}.lean`, which named a folder of the development
+repository; no declaration, proof, import or line count changed. Lean and all dependency revisions match the existing
+release. The manifest gains six roots.
+
+The new modules do not import the vendored `BrownianMotion` library, so there is no clash with
+`BouRabeeGwynne/Upstream/BrownianMotion`. The theorems are not imported by `Certificate.lean`; `scripts/verify.py`
+compiles one focused certificate per result after the Imaginary Geometry I certificate and before `Certificate.lean`,
+each with the certificate memory limit (`-M12288`) and 3600 seconds, and requires its whole-declaration audit to finish
+(`RELEASE_AUDITS` in the script). The workflow is unchanged.
+
+**Checks before export (development records).**
+- **Seals.** Every frozen theorem of the five libraries is sealed (its body is `by exact` its provider; statement hash
+  unchanged; `propext`, `Classical.choice`, `Quot.sound` only), with an independent second key for the conformal
+  dimension and Minkowski content theorems.
+- **Kernel replays from an empty environment**, each on the Lean sources exported here:
+  `lake env leanchecker --fresh LBMHigherDim` (exit 0, 17 min 47 s); `lake env leanchecker --fresh GMCTilings` (exit 0,
+  19 min); `lake env leanchecker --fresh ParameterizedWalkGMC`, whose root imports `ParameterizedWalk` (exit 0, 18 min
+  49 s); `lake env leanchecker --fresh ConformalDimension.AllTargets` (exit 0, 24 min);
+  `lake env leanchecker --fresh MinkowskiContent.AllTargets` (exit 0, 31 min). These are upstream verification reports,
+  distinct from a check of the exported snapshot.
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 23,142 files.
+- **Fresh compile:** the 1,853 new modules were compiled afresh from the exported files with the verifier's per-module
+  settings (`lean -j1 -M8192`), against the 5,176 byte-identical released dependencies built in the development
+  workspaces: no errors, no `sorry`, no retry at `-M12288`; 7,211 seconds of compile time in total, at most 31.3 seconds
+  per module.
+- **Focused certificates:** the six new or updated certificates were compiled against that fresh build and **passed**.
+  All 157 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. The whole-declaration audits covered:
+  Liouville Brownian motion 35,308 project declarations (127,112 reachable); GMC-sampled tilings 24,634 (112,451);
+  parameterized walk 40,909 (133,854); conformal dimension 86,120 (181,392); Minkowski content 49,201 (141,161); each
+  with the three standard axioms only. The two inspection files of the Liouville Brownian motion guide also compiled.
+- **Public workflow:** it performs the fresh rebuild of all 23,142 modules, the nine focused certificates and the combined
+  certificate.
+
+To reproduce one result, for example the conformal dimension theorems:
+
+```sh
+lake exe cache get
+lake build ConformalDimension.AllTargets
+lake env lean results/conformal-dimension-exponential-metrics/Check.lean
+lake env leanchecker --fresh ConformalDimension.AllTargets
+```

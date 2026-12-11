@@ -72,6 +72,15 @@ GRV also include $\gamma=0$ and discuss the sphere, torus and bounded domains. T
 
 The paper-specific library contains **85,302 lines in 659 Lean files**, including the root import file. Of those, **64,109** are nonblank lines containing code after comments are removed. These counts exclude Mathlib and all shared project libraries. The narrower construction imports 369 files from the paper library (46,310 lines).
 
-The source audit at revision `1cb4634e` checked the pinned declarations and dependency hashes. Lean independently checked the planar identity $\alpha(2,\gamma)=\gamma$ against the pinned Mathlib revision. The development record reports a successful full kernel replay with Lean 4.34.0-rc2 and only `propext`, `Classical.choice`, and `Quot.sound` for the sealed theorems. The full kernel replay is the project’s recorded check.
+The source audit at revision `1cb4634e` checked the pinned declarations and dependency hashes. Lean independently checked the planar identity $\alpha(2,\gamma)=\gamma$ against the pinned Mathlib revision. In the development workspace, `lake env leanchecker --fresh LBMHigherDim` re-checked the root module, which imports every frozen anchor, every provider and the whole library, together with its import closure (Mathlib included), in a fresh environment: exit 0 (17 min 47 s) on the Lean sources exported here, with only `propext`, `Classical.choice`, and `Quot.sound` for the sealed theorems.
 
-The public folder provides the result guide and Lean inspection files. Running them requires `GMCTilings` and `ParameterizedWalk`, two private development libraries. [Main results and field witness](PaperResults.lean) · [LBM construction](LBMConstruction.lean) · [Definition of the whole-space field](../../HigherDimLQGMetric/Frozen/IsWholeSpaceLGF.lean)
+**The code is included in this repository** (since 11 December 2026): the whole `LBMHigherDim` library, at the sources of revision `1cb4634e`, with the `GMCTilings` and `ParameterizedWalk` libraries it uses, which are released with their own guides ([GMC-sampled tilings](../gmc-sampled-tilings-quenched-convergence/), [parameterized walk](../parameterized-walk/)). The public workflow compiles every module from source. The [focused certificate](Check.lean) checks that the 25 targets, two further anchors and the two dimension-general cone limits contain no `sorry`, prints their axioms, and audits every declaration of the included project modules; `scripts/verify.py` compiles it after the fresh build. The frozen statements are in [`LBMHigherDim/Frozen/`](../../LBMHigherDim/Frozen/), one file per declaration in CamelCase (`lbm_a3_gs` is `Frozen/LbmA3Gs.lean`), and the final theorem of each target is collected in [`LBMHigherDim/AllTargets.lean`](../../LBMHigherDim/AllTargets.lean).
+
+```sh
+lake exe cache get
+lake build LBMHigherDim
+lake env lean results/liouville-brownian-motion/Check.lean
+lake env leanchecker --fresh LBMHigherDim
+```
+
+[Focused certificate](Check.lean) · [Main results and field witness](PaperResults.lean) · [LBM construction](LBMConstruction.lean) · [Definition of the whole-space field](../../HigherDimLQGMetric/Frozen/IsWholeSpaceLGF.lean)
