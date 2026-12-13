@@ -296,7 +296,8 @@
     "MinkowskiContent.AllTargets",
     "PositiveQMetric",
     "SmallParameterAllDim",
-    "CriticalCase"
+    "CriticalCase",
+    "LocalMeasureNonexistence"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -434019,6 +434020,758 @@
         "CriticalCase.Frozen.CD.Theorem12Crit"
       ],
       "bytes": 1269
+    },
+    "LocalMeasureNonexistence.Adm.Basic": {
+      "path": "LocalMeasureNonexistence/Adm/Basic.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Adm/Basic.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "e67c15c10205d7c4ebd8f5e49349ed3ae6e4a5a3e6ae817a69dc96ff7a30fe9c",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "HigherDimLQGMetric.CM.Holder",
+        "HigherDimLQGMetric.Field.Measurable",
+        "HigherDimLQGMetric.LogEnergy.CM",
+        "Mathlib.Geometry.Manifold.PartitionOfUnity"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "HigherDimLQGMetric.CM.Holder",
+        "HigherDimLQGMetric.Field.Measurable",
+        "HigherDimLQGMetric.LogEnergy.CM"
+      ],
+      "bytes": 20027
+    },
+    "LocalMeasureNonexistence.Adm.Phi": {
+      "path": "LocalMeasureNonexistence/Adm/Phi.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Adm/Phi.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "cb6f5744042e8508b983e82aee52571bb2cedccd1f38853fe70bef9d6ccfa83b",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.RepIndep.Main",
+        "HigherDimLQGMetric.Modulus.Tilt"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.RepIndep.Main",
+        "HigherDimLQGMetric.Modulus.Tilt"
+      ],
+      "bytes": 10928
+    },
+    "LocalMeasureNonexistence.Cone.Centre": {
+      "path": "LocalMeasureNonexistence/Cone/Centre.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Cone/Centre.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "512d9caca8d947389b44f5ab4840fcb5c6d766b60d7aab638c2252b36096ce30",
+      "imports": [
+        "LocalMeasureNonexistence.Cone.Prop41",
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Cone.Prop41",
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "bytes": 11382
+    },
+    "LocalMeasureNonexistence.Cone.Identity": {
+      "path": "LocalMeasureNonexistence/Cone/Identity.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Cone/Identity.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "eb46f6aae8149b90e8be46d0c231e3b104ba9c2fcd792393067c32b3355b74f8",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.LogIns"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.LogIns"
+      ],
+      "bytes": 17205
+    },
+    "LocalMeasureNonexistence.Cone.Positive": {
+      "path": "LocalMeasureNonexistence/Cone/Positive.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Cone/Positive.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "de2f90ea27f2bd2e2347bfa29485140cb10bf3aa9bc4f9fc6ec53e1dadd7a705",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Phi",
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "bytes": 19000
+    },
+    "LocalMeasureNonexistence.Cone.Prop41": {
+      "path": "LocalMeasureNonexistence/Cone/Prop41.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Cone/Prop41.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "6358038f27bcf71b88c2669cc1f752d518c2e98d1b8106600f6b257a49f2c7b4",
+      "imports": [
+        "LocalMeasureNonexistence.Cone.Identity",
+        "LocalMeasureNonexistence.Cone.Positive",
+        "LocalMeasureNonexistence.Ergodic.Lemma31Plug"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Cone.Identity",
+        "LocalMeasureNonexistence.Cone.Positive",
+        "LocalMeasureNonexistence.Ergodic.Lemma31Plug"
+      ],
+      "bytes": 7043
+    },
+    "LocalMeasureNonexistence.Defs.Basic": {
+      "path": "LocalMeasureNonexistence/Defs/Basic.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Defs/Basic.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "f6318b34957c1bb2fc35e7393a66c0702cbe5abdcefaaadf7242027ef9891e45",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.Domain",
+        "LocalMeasureNonexistence.Frozen.Admissible",
+        "HigherDimLQGMetric.Field.Affine",
+        "GMCTilings.Normalizer.Field",
+        "ConformalDimension.Rooting.RootCutoff",
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.Analysis.Normed.Module.Connected"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.Domain",
+        "LocalMeasureNonexistence.Frozen.Admissible",
+        "HigherDimLQGMetric.Field.Affine",
+        "GMCTilings.Normalizer.Field",
+        "ConformalDimension.Rooting.RootCutoff"
+      ],
+      "bytes": 8592
+    },
+    "LocalMeasureNonexistence.Defs.Scale": {
+      "path": "LocalMeasureNonexistence/Defs/Scale.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Defs/Scale.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "20fe932eb48d276c6ade7f126c50208bcf4b86d13671c934603454802b15b262",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "GMCTilings.GMC.Insert",
+        "Mathlib.Probability.ProductMeasure"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "GMCTilings.GMC.Insert"
+      ],
+      "bytes": 3029
+    },
+    "LocalMeasureNonexistence.Ergodic.Backward": {
+      "path": "LocalMeasureNonexistence/Ergodic/Backward.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Backward.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "de7ccd404f53aaf82ab4fd89a8520d521536a7d3abc4bc429cc4bc6327e66b3d",
+      "imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew",
+        "Mathlib.Probability.Martingale.Convergence",
+        "Mathlib.Dynamics.Ergodic.Conservative"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew"
+      ],
+      "bytes": 26277
+    },
+    "LocalMeasureNonexistence.Ergodic.ChoquetDeny": {
+      "path": "LocalMeasureNonexistence/Ergodic/ChoquetDeny.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/ChoquetDeny.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "5a824d4475a6af87540bf3c0fd88231e05ce69763920cc69d5ab14f2634e3e84",
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ],
+      "local_imports": [],
+      "bytes": 8613
+    },
+    "LocalMeasureNonexistence.Ergodic.Forward": {
+      "path": "LocalMeasureNonexistence/Ergodic/Forward.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Forward.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "67c50d85563c2789d4fcfc69fd65e91e66f1354f87df023894ba082f65c1b4ca",
+      "imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew",
+        "LocalMeasureNonexistence.Ergodic.ChoquetDeny",
+        "Mathlib.MeasureTheory.Constructions.Cylinders",
+        "Mathlib.MeasureTheory.Function.AEEqOfLIntegral"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew",
+        "LocalMeasureNonexistence.Ergodic.ChoquetDeny"
+      ],
+      "bytes": 25502
+    },
+    "LocalMeasureNonexistence.Ergodic.Lemma31": {
+      "path": "LocalMeasureNonexistence/Ergodic/Lemma31.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Lemma31.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "f0832485505e60b5abe94bee24018ff1de1a3abececf77a7173c2e91082cfa21",
+      "imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew",
+        "Mathlib.Dynamics.Ergodic.Ergodic",
+        "Mathlib.Dynamics.Ergodic.Conservative"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Ergodic.Skew"
+      ],
+      "bytes": 11199
+    },
+    "LocalMeasureNonexistence.Ergodic.Lemma31Plug": {
+      "path": "LocalMeasureNonexistence/Ergodic/Lemma31Plug.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Lemma31Plug.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "d9a53eff819c6a269a49543cf9ef10dfd44ced13e29f9dd59bde1d1938134579",
+      "imports": [
+        "LocalMeasureNonexistence.Ergodic.Lemma31",
+        "LocalMeasureNonexistence.Ergodic.Backward",
+        "LocalMeasureNonexistence.Ergodic.Forward"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Ergodic.Lemma31",
+        "LocalMeasureNonexistence.Ergodic.Backward",
+        "LocalMeasureNonexistence.Ergodic.Forward"
+      ],
+      "bytes": 1431
+    },
+    "LocalMeasureNonexistence.Ergodic.Maharam": {
+      "path": "LocalMeasureNonexistence/Ergodic/Maharam.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Maharam.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "71f1cd5c067c377ab5320e222ac93ec25895a6116e25e452b39c2cbf2a7ee1ce",
+      "imports": [
+        "Mathlib.Dynamics.Ergodic.Conservative",
+        "Mathlib.MeasureTheory.OuterMeasure.BorelCantelli"
+      ],
+      "local_imports": [],
+      "bytes": 4637
+    },
+    "LocalMeasureNonexistence.Ergodic.Skew": {
+      "path": "LocalMeasureNonexistence/Ergodic/Skew.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Skew.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "abbcb2eafc993d5dec5271e2357315c2120c6d043ddb407f68d5a7f19bb1cdc1",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Ergodic.Maharam",
+        "LocalMeasureNonexistence.Ergodic.Walk",
+        "Mathlib.Probability.Independence.InfinitePi",
+        "Mathlib.Probability.ProductMeasure",
+        "Mathlib.MeasureTheory.Group.Prod"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Ergodic.Maharam",
+        "LocalMeasureNonexistence.Ergodic.Walk"
+      ],
+      "bytes": 19668
+    },
+    "LocalMeasureNonexistence.Ergodic.Walk": {
+      "path": "LocalMeasureNonexistence/Ergodic/Walk.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Ergodic/Walk.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "e214a26e5473d1c82b5a0c9d4d751601faa25d7861792b52ec9268c2d7514627",
+      "imports": [
+        "Mathlib.Probability.Independence.InfinitePi",
+        "Mathlib.Probability.Independence.ZeroOne",
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.Analysis.PSeries",
+        "Mathlib.Analysis.Real.Pi.Bounds"
+      ],
+      "local_imports": [],
+      "bytes": 16712
+    },
+    "LocalMeasureNonexistence.Final.Exclusive": {
+      "path": "LocalMeasureNonexistence/Final/Exclusive.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Final/Exclusive.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "61c46832aecdbb78b8cba5498b194375dac8e2fad18aed034383431801c2dd29",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "bytes": 4437
+    },
+    "LocalMeasureNonexistence.Final.Infinite": {
+      "path": "LocalMeasureNonexistence/Final/Infinite.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Final/Infinite.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "b7cd542b06a4d5663886ccbc78808d66e2497793c3019978973c9ccd9e2bb605",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "bytes": 6546
+    },
+    "LocalMeasureNonexistence.Final.Main": {
+      "path": "LocalMeasureNonexistence/Final/Main.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Final/Main.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "fcc811aa8142ace16c0742c98c978375de8382cb42d28fa750398960642585b0",
+      "imports": [
+        "LocalMeasureNonexistence.Final.Zero",
+        "LocalMeasureNonexistence.Final.Infinite",
+        "LocalMeasureNonexistence.Final.Exclusive"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Final.Zero",
+        "LocalMeasureNonexistence.Final.Infinite",
+        "LocalMeasureNonexistence.Final.Exclusive"
+      ],
+      "bytes": 8953
+    },
+    "LocalMeasureNonexistence.Final.MainPlug": {
+      "path": "LocalMeasureNonexistence/Final/MainPlug.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Final/MainPlug.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "5eeb4608092b77ba746e87cfea9669102920707321f3b35302ebf650a26664ec",
+      "imports": [
+        "LocalMeasureNonexistence.Final.Main",
+        "LocalMeasureNonexistence.Root.Infinite"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Final.Main",
+        "LocalMeasureNonexistence.Root.Infinite"
+      ],
+      "bytes": 2977
+    },
+    "LocalMeasureNonexistence.Final.Zero": {
+      "path": "LocalMeasureNonexistence/Final/Zero.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Final/Zero.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "eaef860deb15eea6eea6ef5e96d85bd0498b7fae98aae647c7808b0839d08fa1",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Basic"
+      ],
+      "bytes": 5723
+    },
+    "LocalMeasureNonexistence.Frozen.Admissible": {
+      "path": "LocalMeasureNonexistence/Frozen/Admissible.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/Admissible.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "a1d1c2b4788fc3f9b10fe1e0b00e2ce9c85dbdf9b14f480e63960ac288d5a988",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "HigherDimLQGMetric.Field.Basic"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "HigherDimLQGMetric.Field.Basic"
+      ],
+      "bytes": 2451
+    },
+    "LocalMeasureNonexistence.Frozen.Domain": {
+      "path": "LocalMeasureNonexistence/Frozen/Domain.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/Domain.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "2900fa5ce28d5223175db1923884dbb93fc1a31ea4fbd2b3949a48069db6d003",
+      "imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "Mathlib.Topology.Sets.Opens",
+        "Mathlib.Topology.Connected.Basic"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.Rd"
+      ],
+      "bytes": 1409
+    },
+    "LocalMeasureNonexistence.Frozen.HatHLaw": {
+      "path": "LocalMeasureNonexistence/Frozen/HatHLaw.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/HatHLaw.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "76addbaddfec13bc0a527c5eb9acc70ff225a128d1a50ec83c0980e4cbcdca02",
+      "imports": [
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.AddConst",
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.MeasureTheory.Measure.Prod"
+      ],
+      "local_imports": [
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.AddConst"
+      ],
+      "bytes": 2529
+    },
+    "LocalMeasureNonexistence.Frozen.Provider.RepIndep": {
+      "path": "LocalMeasureNonexistence/Frozen/Provider/RepIndep.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/Provider/RepIndep.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "8779b8af0bd3bb9e5850b509f9d994ce2f57712eabdd015a60b1ca01d47b7c9b",
+      "imports": [
+        "LocalMeasureNonexistence.RepIndep.Main"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.RepIndep.Main"
+      ],
+      "bytes": 2057
+    },
+    "LocalMeasureNonexistence.Frozen.Provider.Theorem12": {
+      "path": "LocalMeasureNonexistence/Frozen/Provider/Theorem12.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/Provider/Theorem12.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "bbe1bd9f51c5e2ebd4d824fc28d702e3b870032e83c130f76bcd521ae9a80def",
+      "imports": [
+        "LocalMeasureNonexistence.Final.MainPlug"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Final.MainPlug"
+      ],
+      "bytes": 3413
+    },
+    "LocalMeasureNonexistence.Frozen.RepIndep": {
+      "path": "LocalMeasureNonexistence/Frozen/RepIndep.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/RepIndep.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "fec56e784bf25a1f2d8192c6a0ead68512ba18ec257e84c45772e5a12f5d2d11",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "Mathlib.Probability.Independence.Basic",
+        "LocalMeasureNonexistence.Frozen.Provider.RepIndep"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "LocalMeasureNonexistence.Frozen.Provider.RepIndep"
+      ],
+      "bytes": 3271
+    },
+    "LocalMeasureNonexistence.Frozen.Theorem12": {
+      "path": "LocalMeasureNonexistence/Frozen/Theorem12.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Frozen/Theorem12.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "d62c792607a1667cbb3338e732c5e86fd4a11b916c7c7d9e5d69801b90fc3333",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.Domain",
+        "LocalMeasureNonexistence.Frozen.Admissible",
+        "HigherDimLQGMetric.Field.Affine",
+        "LocalMeasureNonexistence.Frozen.Provider.Theorem12"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.Domain",
+        "LocalMeasureNonexistence.Frozen.Admissible",
+        "HigherDimLQGMetric.Field.Affine",
+        "LocalMeasureNonexistence.Frozen.Provider.Theorem12"
+      ],
+      "bytes": 5189
+    },
+    "LocalMeasureNonexistence.Infra.Affine": {
+      "path": "LocalMeasureNonexistence/Infra/Affine.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Infra/Affine.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "900ea8391acd0e2e443bf219ac618a4a2f09aaa0bf8823dd75f3fc5f9ebb09e6",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "GMCTilings.GMC.Insert"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "GMCTilings.GMC.Insert"
+      ],
+      "bytes": 4165
+    },
+    "LocalMeasureNonexistence.Infra.LogIns": {
+      "path": "LocalMeasureNonexistence/Infra/LogIns.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Infra/LogIns.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "4bcc26bf0b061fc53ce331d15e2e70cfb27eab6c25497cee4fe2e52ba284b627",
+      "imports": [
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Infra.Affine"
+      ],
+      "bytes": 1448
+    },
+    "LocalMeasureNonexistence.RepIndep.Main": {
+      "path": "LocalMeasureNonexistence/RepIndep/Main.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/RepIndep/Main.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "ebdebe5c7dbfd936b0f8b55597a9a535c1f73d00b44dd3493fef8577db8b8a6d",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "LocalMeasureNonexistence.RepIndep.Smear",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "HigherDimLQGMetric.WNSplit.LawUnique",
+        "HigherDimLQGMetric.Field.Measurable",
+        "LBMHigherDim.Field.SphPath",
+        "Mathlib.Probability.Independence.Basic"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.HatHLaw",
+        "LocalMeasureNonexistence.RepIndep.Smear",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "HigherDimLQGMetric.WNSplit.LawUnique",
+        "HigherDimLQGMetric.Field.Measurable",
+        "LBMHigherDim.Field.SphPath"
+      ],
+      "bytes": 5510
+    },
+    "LocalMeasureNonexistence.RepIndep.Smear": {
+      "path": "LocalMeasureNonexistence/RepIndep/Smear.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/RepIndep/Smear.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "dbaac39b5ab43671078dd59e4691a5be56b1820e53880270e66b4b4e382e105f",
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian.Real"
+      ],
+      "local_imports": [],
+      "bytes": 3743
+    },
+    "LocalMeasureNonexistence.Root.Infinite": {
+      "path": "LocalMeasureNonexistence/Root/Infinite.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/Infinite.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "57c0bc8e59d136e889993cda90fa6b8bb484a893663ceb3733732a2abe2763d1",
+      "imports": [
+        "LocalMeasureNonexistence.Root.PuncMassPlug",
+        "LocalMeasureNonexistence.Cone.Centre",
+        "LocalMeasureNonexistence.Shell.ScaleSystemPlug"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Root.PuncMassPlug",
+        "LocalMeasureNonexistence.Cone.Centre",
+        "LocalMeasureNonexistence.Shell.ScaleSystemPlug"
+      ],
+      "bytes": 18057
+    },
+    "LocalMeasureNonexistence.Root.LocEvent": {
+      "path": "LocalMeasureNonexistence/Root/LocEvent.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/LocEvent.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "11f9bca7bc9455de8ca35ea59e56447febab912eed8b5f0d7c35a271e836b0c5",
+      "imports": [
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.Root.Palm",
+        "ConformalDimension.Rooting.Transfer"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.Root.Palm",
+        "ConformalDimension.Rooting.Transfer"
+      ],
+      "bytes": 10053
+    },
+    "LocalMeasureNonexistence.Root.Palm": {
+      "path": "LocalMeasureNonexistence/Root/Palm.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/Palm.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "44573e21adb560833b0c8236702fb3f7e88a196ff708aa3d35d748fa651d71b9",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "LBMHigherDim.GMC.Path.Rooted",
+        "LBMHigherDim.GMC.L1Phase.IsGMCOf",
+        "LBMHigherDim.GMC.L1Phase.Support",
+        "ConformalDimension.Rooting.Identity",
+        "HigherDimLQGMetric.Thm13.Coupling"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "LBMHigherDim.GMC.Path.Rooted",
+        "LBMHigherDim.GMC.L1Phase.IsGMCOf",
+        "LBMHigherDim.GMC.L1Phase.Support",
+        "ConformalDimension.Rooting.Identity",
+        "HigherDimLQGMetric.Thm13.Coupling"
+      ],
+      "bytes": 9734
+    },
+    "LocalMeasureNonexistence.Root.PuncMass": {
+      "path": "LocalMeasureNonexistence/Root/PuncMass.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/PuncMass.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "fd9c81dcbcfcc7b6a53938e1b23201a45d6af41b4a2f84b4ab9519d9e7765ce8",
+      "imports": [
+        "LocalMeasureNonexistence.Root.LocEvent"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Root.LocEvent"
+      ],
+      "bytes": 12086
+    },
+    "LocalMeasureNonexistence.Root.PuncMassPlug": {
+      "path": "LocalMeasureNonexistence/Root/PuncMassPlug.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/PuncMassPlug.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "b8b72ae0bee888ba1abe5c2bffda592e5460c5944f4eab52813fd729bf16ab0e",
+      "imports": [
+        "LocalMeasureNonexistence.Root.PuncMass",
+        "LocalMeasureNonexistence.Root.RootedLaw"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Root.PuncMass",
+        "LocalMeasureNonexistence.Root.RootedLaw"
+      ],
+      "bytes": 1273
+    },
+    "LocalMeasureNonexistence.Root.RootedLaw": {
+      "path": "LocalMeasureNonexistence/Root/RootedLaw.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Root/RootedLaw.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "986b4909383b679537f09830e3ff222e54c7ca5104423baead8d099119017eb3",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.RepIndep.Main",
+        "HigherDimLQGMetric.Modulus.Tilt",
+        "HigherDimLQGMetric.LGF.Invariance",
+        "GMCTilings.GMC.InsertWeights"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Scale",
+        "LocalMeasureNonexistence.Adm.Basic",
+        "LocalMeasureNonexistence.RepIndep.Main",
+        "HigherDimLQGMetric.Modulus.Tilt",
+        "HigherDimLQGMetric.LGF.Invariance",
+        "GMCTilings.GMC.InsertWeights"
+      ],
+      "bytes": 25236
+    },
+    "LocalMeasureNonexistence.Shell.Bands": {
+      "path": "LocalMeasureNonexistence/Shell/Bands.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/Bands.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "ba57f1a3838b0ac89a6d174e6d694862327be0f9e25f67e80901bacdbd1b3f4f",
+      "imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "HigherDimLFPP.Field.LawTransfer",
+        "HigherDimLFPP.Field.Version",
+        "HigherDimLFPP.Field.Exists",
+        "ConformalDimension.Chaos.BandKernel",
+        "Mathlib.Probability.Independence.InfinitePi"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "HigherDimLFPP.Field.LawTransfer",
+        "HigherDimLFPP.Field.Version",
+        "HigherDimLFPP.Field.Exists",
+        "ConformalDimension.Chaos.BandKernel"
+      ],
+      "bytes": 21775
+    },
+    "LocalMeasureNonexistence.Shell.Cocycle": {
+      "path": "LocalMeasureNonexistence/Shell/Cocycle.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/Cocycle.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "6e469e935d729a143a828c14fe3c8d92b2326016e25856935ae824a0af39cb67",
+      "imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "MinkowskiContent.Field.Scaling",
+        "HigherDimLQGMetric.Field.Affine"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "MinkowskiContent.Field.Scaling",
+        "HigherDimLQGMetric.Field.Affine"
+      ],
+      "bytes": 12015
+    },
+    "LocalMeasureNonexistence.Shell.Defs": {
+      "path": "LocalMeasureNonexistence/Shell/Defs.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/Defs.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "e806d569a009dcdbf7a84d481749fddfdd7887ffa6d8a688746a379c694c9846",
+      "imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "HigherDimLFPP.Frozen.BandVec",
+        "HigherDimLQGMetric.LGF.Density",
+        "ConformalDimension.Field.Residual",
+        "MinkowskiContent.Field.Defs"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Defs.Basic",
+        "HigherDimLFPP.Frozen.BandVec",
+        "HigherDimLQGMetric.LGF.Density",
+        "ConformalDimension.Field.Residual",
+        "MinkowskiContent.Field.Defs"
+      ],
+      "bytes": 1907
+    },
+    "LocalMeasureNonexistence.Shell.ScaleSystem": {
+      "path": "LocalMeasureNonexistence/Shell/ScaleSystem.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/ScaleSystem.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "3b5b1910c17e0bf1c53f39c507980ccc48085218e5d9dac6a7796e63754970b5",
+      "imports": [
+        "LocalMeasureNonexistence.Shell.Cocycle",
+        "LocalMeasureNonexistence.Shell.Bands",
+        "LocalMeasureNonexistence.Defs.Scale",
+        "ConformalDimension.Field.Env",
+        "HigherDimLQGMetric.LGF.Law",
+        "HigherDimLQGMetric.Field.LGFPlusCont",
+        "Mathlib.Probability.ProductMeasure"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Shell.Cocycle",
+        "LocalMeasureNonexistence.Shell.Bands",
+        "LocalMeasureNonexistence.Defs.Scale",
+        "ConformalDimension.Field.Env",
+        "HigherDimLQGMetric.LGF.Law",
+        "HigherDimLQGMetric.Field.LGFPlusCont"
+      ],
+      "bytes": 13069
+    },
+    "LocalMeasureNonexistence.Shell.ScaleSystemPlug": {
+      "path": "LocalMeasureNonexistence/Shell/ScaleSystemPlug.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/ScaleSystemPlug.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "b0e9e8cce49d1ea62ae0529cad7017a8327b0c980821cf5f0529edfd80c4e1e4",
+      "imports": [
+        "LocalMeasureNonexistence.Shell.ScaleSystem",
+        "LocalMeasureNonexistence.Shell.Transfer"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Shell.ScaleSystem",
+        "LocalMeasureNonexistence.Shell.Transfer"
+      ],
+      "bytes": 1281
+    },
+    "LocalMeasureNonexistence.Shell.Transfer": {
+      "path": "LocalMeasureNonexistence/Shell/Transfer.lean",
+      "source_path": "formalizations/local_measure_nonexistence/LocalMeasureNonexistence/Shell/Transfer.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "sha256": "6ee7d759d4287976d67e8208ae50e234f9c710c8f80ab027b182edd4cd519557",
+      "imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "HigherDimLQGMetric.WNSplit.Vectors",
+        "HigherDimLQGMetric.WNSplit.Generic",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "HigherDimLQGMetric.Field.LGFPlusCont"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Shell.Defs",
+        "HigherDimLQGMetric.WNSplit.Vectors",
+        "HigherDimLQGMetric.WNSplit.Generic",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "HigherDimLQGMetric.Field.LGFPlusCont"
+      ],
+      "bytes": 32646
+    },
+    "LocalMeasureNonexistence": {
+      "path": "LocalMeasureNonexistence.lean",
+      "source_commit": "a48114539fbdf08e025107a5e937f16155557dd9",
+      "release_transform": "library root written for this release",
+      "sha256": "9586d55cf2b43712414a482fb6a08956dd2d22fc8e8710c4d23c2ff7d19fe78e",
+      "imports": [
+        "LocalMeasureNonexistence.Frozen.Theorem12",
+        "LocalMeasureNonexistence.Frozen.RepIndep"
+      ],
+      "local_imports": [
+        "LocalMeasureNonexistence.Frozen.Theorem12",
+        "LocalMeasureNonexistence.Frozen.RepIndep"
+      ],
+      "bytes": 1151
     }
   }
 }

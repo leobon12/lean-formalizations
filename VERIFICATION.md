@@ -905,3 +905,58 @@ source-hashed release and was kept byte-identical.
 - **Source scan:** VERIF_SCAN
 - **Compile:** VERIF_COMPILE
 - **Focused certificates:** VERIF_CHECKS
+
+## Nonexistence of local Q-covariant measures in every dimension d ≥ 2 (2026-12-13)
+
+**What was added.** `LocalMeasureNonexistence`: Theorem 1.2 and its corollary of *A higher-dimensional nonexistence
+theorem for local Q-covariant measures*, **in full**, for every d ≥ 2 and 0 < Q < √(2d), with no assumptions, together
+with the independence of the note's reference field from the representative of the log-correlated field
+([guide](results/local-measure-nonexistence/), with the note's gaps and imprecisions).
+
+The new root is `LocalMeasureNonexistence`, a library root written for this release that imports the two frozen theorem
+modules (which import the three frozen definitions and the two providers). Its import closure has 1,742 local modules.
+Of these, 1,697 were already released (336 `HigherDimLQGMetric`, 271 `LQGMetric`, 263 `ParameterizedWalk`, 243
+`LBMHigherDim`, 181 `GMCTilings`, 144 `BouRabeeGwynne`, 107 `QuantumZipper`, 71 `HigherDimLFPP`, 31 `ReflectedWalk`,
+21 `LQGDimension`, 18 `ConformalDimension`, 8 `GaussianLQG`, 3 `MinkowskiContent`) and are unchanged, so the export
+adds 45 files without changing any previously released file. The 44 library files are copied byte-for-byte from source
+commit `a48114539fbdf08e025107a5e937f16155557dd9` (the commit of the `theorem12` seal and kernel replay); the 5 of them
+in the closure of `repIndep` are also byte-identical at commit `fb6f03b8d`, where `repIndep` was kernel-replayed. The
+development's smoke-test module and root, which no frozen module imports, are not included.
+
+Against the development build, all 1,697 released dependencies are byte-identical. No vendored `BrownianMotion` module
+and no `PositiveQMetric` module is in the closure. Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing
+release. The lakefile gains `lean_lib LocalMeasureNonexistence`, the manifest one root. `scripts/verify.py` compiles
+the focused certificate `results/local-measure-nonexistence/Check.lean` after the existing ones (`RELEASE_AUDITS`).
+As in the previous releases, the theorems are not imported by `Certificate.lean`, which is unchanged, and the workflow
+is not changed (45 small modules).
+
+**Checks before export (development records).**
+- **Frozen statements.** Four statement audits (the first failed the first draft on two points, which the revision
+  fixed); the author approved the exact Lean code of the five frozen declarations on 12 December 2026, before any
+  proof work. A guard checked at every later step that no frozen statement and none of the 27 pinned inputs changed.
+- **Seals.** Both theorems are sealed with two keys: only the body changed (`by exact` the provider), the statement
+  hash is unchanged, `propext`, `Classical.choice`, `Quot.sound` only; independent refute-first second-key audits.
+- **Kernel replay from an empty environment:** `lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.RepIndep`
+  (exit 0, 19 min) and `lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.Theorem12` (exit 0, 20 min), both
+  on 13 December 2026.
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 25,770 files (`scripts/verify.py --scan-only`).
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` or heartbeat option in the
+  45 files; no private paths, machine names or e-mail addresses.
+- **Focused certificate:** `results/local-measure-nonexistence/Check.lean`, compiled against the development build
+  (whose files are byte-identical to the export), **passed**. Both axiom reports list only `propext`,
+  `Classical.choice` and `Quot.sound`. The whole-declaration audit covered 29,359 project declarations (118,889
+  reachable), with the three standard axioms only.
+- **Fresh compile:** not repeated on the staged tree; the public workflow compiles the 45 new modules from the exported
+  files.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build LocalMeasureNonexistence
+lake env lean results/local-measure-nonexistence/Check.lean
+lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.RepIndep
+lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.Theorem12
+```

@@ -26,8 +26,9 @@ RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.l
   ('ConformalDimension.Check','results/conformal-dimension-exponential-metrics/Check.lean','CONFORMAL_DIMENSION_AUDIT'),
   ('MinkowskiContent.Check','results/minkowski-content/Check.lean','MINKOWSKI_CONTENT_AUDIT'),
   ('PositiveQMetric.Check','results/positive-q-metric/Check.lean','POSITIVE_Q_METRIC_AUDIT'),
-  ('SmallParameterAllDim.Check','results/small-parameter-every-dimension/Check.lean','SMALL_PARAMETER_ALL_DIM_AUDIT')]
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase']
+  ('SmallParameterAllDim.Check','results/small-parameter-every-dimension/Check.lean','SMALL_PARAMETER_ALL_DIM_AUDIT'),
+  ('LocalMeasureNonexistence.Check','results/local-measure-nonexistence/Check.lean','LOCAL_MEASURE_NONEXISTENCE_AUDIT')]
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):
