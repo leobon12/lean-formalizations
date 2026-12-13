@@ -434009,7 +434009,7 @@
       "path": "CriticalCase.lean",
       "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
       "release_transform": "library root written for this release",
-      "sha256": "698b02964860b77b38ef9274dfaf59f0941e036706281f6ff881281b8642205c",
+      "sha256": "0c782519b0a6423a1fb314dbb579ff87c9997affe1f7ce5c816b4f1aa390abba",
       "imports": [
         "CriticalCase.Frozen.MK.Theorem11Crit",
         "CriticalCase.Frozen.CD.Theorem12Crit"
@@ -434018,7 +434018,7 @@
         "CriticalCase.Frozen.MK.Theorem11Crit",
         "CriticalCase.Frozen.CD.Theorem12Crit"
       ],
-      "bytes": 1201
+      "bytes": 1269
     }
   }
 }
