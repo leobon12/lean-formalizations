@@ -804,3 +804,76 @@ lake build SmallParameterAllDim
 lake env lean results/small-parameter-every-dimension/Check.lean
 lake env leanchecker --fresh SmallParameterAllDim
 ```
+
+## Critical case γ = √(2d): conformal dimension and Minkowski content (2026-12-13)
+
+**What was added.** `CriticalCase`: Theorem 1.2 of *Conformal dimension of subcritical and critical exponential metrics*
+and Theorem 1.1 of *Almost sure Minkowski content for subcritical and critical exponential metrics in every dimension*,
+at the critical value γ = √(2d), for every d ≥ 2 and every ξ > 0 ([guide](results/critical-case/), with the
+[list of the papers' gaps and imprecisions](results/critical-case/PAPER-FLAWS.md)). **Both theorems are conditional on
+the existence of a continuous critical metric, which is not constructed in Lean**: they are proved for every metric with
+`IsStrongExpMetric d ξ (√(2d))`, and without such a metric they are vacuous (the guide's non-vacuity section). Apart from
+this hypothesis they assume nothing.
+
+The new root is `CriticalCase`, a library root written for this release that imports the two frozen modules
+`CriticalCase.Frozen.MK.Theorem11Crit` and `CriticalCase.Frozen.CD.Theorem12Crit`. Its import closure has 2,666 local
+modules besides the root. Of these, 2,516 were already released (472 `HigherDimLQGMetric`, 470 `LQGMetric`, 312
+`LBMHigherDim`, 263 `ParameterizedWalk`, 227 `GMCTilings`, 178 `ConformalDimension`, 149 `QuantumZipper`, 144
+`BouRabeeGwynne`, 134 `MinkowskiContent`, 78 `HigherDimLFPP`, 31 `ReflectedWalk`, 27 `LQGDimension`, 15 `GaussianLQG`,
+10 `HigherDimLQGContinuity`, 6 `InteractingSLE`) and are unchanged, so the export adds 151 files without changing any
+previously released Lean file. The 150 library files are copied byte-for-byte from source commit
+`cd70979aca55623771ce4ca05de94be28eebe560` (the commit of the CD kernel replay). The 63 of them in the closure of the MK
+theorem are byte-identical at `943237b28dba639c061e133b1be282fc747aa167`, the commit of the MK kernel replay. The
+development's unused routes, which neither frozen module imports, are not included. No `PositiveQMetric` module is in
+the closure.
+
+Against the development build, 2,512 of the 2,516 released dependencies are byte-identical. The other four,
+`ConformalDimension.Inputs.Dim2.{Around, SetDist, Grid, Proper}`, differ in one comment line each (from an earlier
+release) and are token-identical with comments removed. Lean and all dependency revisions match the existing release.
+The lakefile gains `lean_lib CriticalCase`, the manifest one root. `scripts/verify.py` compiles the focused certificate
+`results/critical-case/Check.lean` after the existing ones (`RELEASE_AUDITS`), with the certificate memory limit
+(`-M12288`), and requires its whole-declaration audit to finish. As in the previous releases, the theorems are not
+imported by `Certificate.lean`, which is unchanged. The workflow is not changed: the added modules fit in the remaining
+capacity of its six chained build jobs (see below).
+
+**Checks before export (development records).**
+- **Frozen statements.** Each statement was audited against its paper by two independent statement audits; the author
+  approved the exact Lean code on 12 December 2026, and both were frozen with 65 pinned inputs. A guard checked at every
+  later step that neither frozen statement nor any pinned input changed.
+- **Seals.** Both theorems are sealed with two keys: only the body changed (`by exact` the provider), the statement hash
+  is unchanged, `propext`, `Classical.choice`, `Quot.sound` only; an independent second-key audit of the route and of the
+  seal's mechanics for each.
+- **Kernel replay from an empty environment**, on the Lean sources exported here:
+  `lake env leanchecker --fresh CriticalCase.Frozen.MK.Theorem11Crit` (exit 0, 35 min) and
+  `lake env leanchecker --fresh CriticalCase.Frozen.CD.Theorem12Crit` (exit 0, 19 min), 13 December 2026.
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 25,725 files (`scripts/verify.py --scan-only`).
+- **Fresh compile:** in the staged clone, the whole import closure of `CriticalCase` (2,667 modules with the root) was
+  compiled from the exported files with the verifier's per-module command (`lean -j1 -M8192`, and `-M12288` alone for a
+  module that stops at that limit), without lake. No errors, no `sorry`. No module stopped at `-M8192`, so none needed
+  the retry at `-M12288`. The peak was 7.6 GB (`CriticalCase.CD.Main.RootedLocalBound`, 8 seconds); the slowest module
+  took 42 seconds (`HigherDimLQGMetric.ConvField.RateIntegral`), the slowest new one 38 seconds
+  (`CriticalCase.CD.Radial.ThinBand`). The 2,667 modules took 3.1 compiler-hours (25 minutes on eight cores), the 151
+  new ones 20 compiler-minutes.
+- **Focused certificate:** `results/critical-case/Check.lean`, compiled at `-M12288` against that build, **passed**. Both axiom
+  reports list only `propext`, `Classical.choice` and `Quot.sound`. The whole-declaration audit covered 50,410 project
+  declarations (141,894 reachable), with the three standard axioms only. Peak memory was 7.9 GB (12 seconds).
+- **Combined certificate:** `Certificate.lean` and every module of its import closure are byte-identical to the previous
+  release, on whose staged tree it passed at `-M12288`; no `CriticalCase` module is in that closure. It was not compiled
+  again here.
+- **Public workflow:** it performs the fresh rebuild of all 25,725 modules, the twelve focused certificates and the
+  combined certificate. The new library adds 151 modules, about 20 compiler-minutes (an estimated ten minutes on
+  the two CI compilers), none of which needs the alone retry. The last complete record (the run for the release before
+  the small-parameter one) compiled all its modules within the first four of the six build jobs, with the fourth at 137
+  of its 270 minutes; the small-parameter release added about half an hour, so six build jobs remain enough.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build CriticalCase
+lake env lean results/critical-case/Check.lean
+lake env leanchecker --fresh CriticalCase.Frozen.MK.Theorem11Crit
+lake env leanchecker --fresh CriticalCase.Frozen.CD.Theorem12Crit
+```

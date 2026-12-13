@@ -295,7 +295,8 @@
     "ConformalDimension.AllTargets",
     "MinkowskiContent.AllTargets",
     "PositiveQMetric",
-    "SmallParameterAllDim"
+    "SmallParameterAllDim",
+    "CriticalCase"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -431263,6 +431264,2761 @@
         "SmallParameterAllDim.Frozen.G.TightSeparationUpper"
       ],
       "bytes": 6235
+    },
+    "CriticalCase.CD.Assembly.Final": {
+      "path": "CriticalCase/CD/Assembly/Final.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Assembly/Final.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e047181b765f8e928fe7fbfd18c9918b95f6126a5e75272118727344b3eeb0ed",
+      "imports": [
+        "CriticalCase.CD.Assembly.Main",
+        "CriticalCase.CD.BallMass.Prop62Plug",
+        "CriticalCase.CD.Main.Prop72",
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Prop51",
+        "CriticalCase.CD.Radial.ThinBand",
+        "CriticalCase.CD.Radial.RadialCritPlug",
+        "CriticalCase.CD.Radial.EnvMeasurable",
+        "CriticalCase.CD.Radial.EnvFamily",
+        "CriticalCase.CD.Radial.EnvFamilyMarks",
+        "CriticalCase.CD.Radial.RootCompletionPlug",
+        "CriticalCase.CD.Rooting.RootedTransfer"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Assembly.Main",
+        "CriticalCase.CD.BallMass.Prop62Plug",
+        "CriticalCase.CD.Main.Prop72",
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Prop51",
+        "CriticalCase.CD.Radial.ThinBand",
+        "CriticalCase.CD.Radial.RadialCritPlug",
+        "CriticalCase.CD.Radial.EnvMeasurable",
+        "CriticalCase.CD.Radial.EnvFamily",
+        "CriticalCase.CD.Radial.EnvFamilyMarks",
+        "CriticalCase.CD.Radial.RootCompletionPlug",
+        "CriticalCase.CD.Rooting.RootedTransfer"
+      ],
+      "bytes": 16062
+    },
+    "CriticalCase.CD.Assembly.FinalPlug": {
+      "path": "CriticalCase/CD/Assembly/FinalPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Assembly/FinalPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "21f41b6d3dbae8ce5ef61de755b451c4beffa7dc8d567b4c60081b966ce6f904",
+      "imports": [
+        "CriticalCase.CD.Assembly.Final",
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "CriticalCase.CD.Rooting.RootedPlug",
+        "CriticalCase.CD.Rooting.RootIdentification",
+        "CriticalCase.CD.Main.RootedLocalBound"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Assembly.Final",
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "CriticalCase.CD.Rooting.RootedPlug",
+        "CriticalCase.CD.Rooting.RootIdentification",
+        "CriticalCase.CD.Main.RootedLocalBound"
+      ],
+      "bytes": 2540
+    },
+    "CriticalCase.CD.Assembly.Main": {
+      "path": "CriticalCase/CD/Assembly/Main.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Assembly/Main.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f74c3ffaec23753304c5b0365f7bda5eb5847bd066bb26b41c45c7fbbad8ea40",
+      "imports": [
+        "ConformalDimension.Main.Theorem12Assembly",
+        "ConformalDimension.Main.Prop51Input",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Covariant.Consequences",
+        "ConformalDimension.Radial.Functionals",
+        "ConformalDimension.Field.Env",
+        "ConformalDimension.Field.ProjP",
+        "CriticalCase.CD.Assembly.Transfer",
+        "CriticalCase.CD.Relax.Prop11",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "local_imports": [
+        "ConformalDimension.Main.Theorem12Assembly",
+        "ConformalDimension.Main.Prop51Input",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Covariant.Consequences",
+        "ConformalDimension.Radial.Functionals",
+        "ConformalDimension.Field.Env",
+        "ConformalDimension.Field.ProjP",
+        "CriticalCase.CD.Assembly.Transfer",
+        "CriticalCase.CD.Relax.Prop11",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "bytes": 45633
+    },
+    "CriticalCase.CD.Assembly.Transfer": {
+      "path": "CriticalCase/CD/Assembly/Transfer.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Assembly/Transfer.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "71d1fada3b7ade033622fef09ad1772714e14922d24a4b3fba304f53b88a4257",
+      "imports": [
+        "ConformalDimension.Main.Theorem12Assembly",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Field.Env",
+        "HigherDimLQGMetric.WNSplit.LawUnique",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "Mathlib.Probability.Kernel.CondDistrib",
+        "Mathlib.Probability.Kernel.Composition.MeasureCompProd"
+      ],
+      "local_imports": [
+        "ConformalDimension.Main.Theorem12Assembly",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Field.Env",
+        "HigherDimLQGMetric.WNSplit.LawUnique",
+        "HigherDimLQGMetric.Field.StandardBorel"
+      ],
+      "bytes": 15058
+    },
+    "CriticalCase.CD.BallMass.GridBoundV": {
+      "path": "CriticalCase/CD/BallMass/GridBoundV.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/BallMass/GridBoundV.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "9fecaabc81fd87b86a5dae701078b46b78af03baf7dfe2dacdbd268d73b89ce9",
+      "imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.DecompPlug",
+        "CriticalCase.Chaos.CDFactsPlug",
+        "CriticalCase.Chaos.GridPlug",
+        "CriticalCase.Chaos.NegMoment",
+        "CriticalCase.CD.Relax.Prop11",
+        "ConformalDimension.BallMass.Tails",
+        "ConformalDimension.BallMass.Grid",
+        "MinkowskiContent.Moments.Hull",
+        "MinkowskiContent.Moments.Chain",
+        "LBMHigherDim.GMC.Mart.GaussLimit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.DecompPlug",
+        "CriticalCase.Chaos.CDFactsPlug",
+        "CriticalCase.Chaos.GridPlug",
+        "CriticalCase.Chaos.NegMoment",
+        "CriticalCase.CD.Relax.Prop11",
+        "ConformalDimension.BallMass.Tails",
+        "ConformalDimension.BallMass.Grid",
+        "MinkowskiContent.Moments.Hull",
+        "MinkowskiContent.Moments.Chain",
+        "LBMHigherDim.GMC.Mart.GaussLimit"
+      ],
+      "bytes": 77209
+    },
+    "CriticalCase.CD.BallMass.Prop62": {
+      "path": "CriticalCase/CD/BallMass/Prop62.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/BallMass/Prop62.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "50d830b0c7eee52d7471971cfaa66c30ef952b152122648b3a4658aa5db1a6ae",
+      "imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.CDFactsPlug",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "ConformalDimension.BallMass.Perturb",
+        "ConformalDimension.Chaos.NormCov",
+        "HigherDimLQGMetric.Sharp.W3Geom"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.CDFactsPlug",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "ConformalDimension.BallMass.Perturb",
+        "ConformalDimension.Chaos.NormCov",
+        "HigherDimLQGMetric.Sharp.W3Geom"
+      ],
+      "bytes": 78432
+    },
+    "CriticalCase.CD.BallMass.Prop62Plug": {
+      "path": "CriticalCase/CD/BallMass/Prop62Plug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/BallMass/Prop62Plug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a6a562493e421e612ca98de8f062ca26407edcd0f4d957a71e1cddff1b86df5b",
+      "imports": [
+        "CriticalCase.CD.BallMass.Prop62",
+        "CriticalCase.CD.BallMass.GridBoundV"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.BallMass.Prop62",
+        "CriticalCase.CD.BallMass.GridBoundV"
+      ],
+      "bytes": 11075
+    },
+    "CriticalCase.CD.Deficit.JX": {
+      "path": "CriticalCase/CD/Deficit/JX.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/JX.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "d9151a0f58e362b4626808bfb393f90a5834788857bae2ddcf1da24b9380fbaf",
+      "imports": [
+        "CriticalCase.CD.Deficit.Sum",
+        "ConformalDimension.Chaos.InwardIntegral"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Sum",
+        "ConformalDimension.Chaos.InwardIntegral"
+      ],
+      "bytes": 12122
+    },
+    "CriticalCase.CD.Deficit.Osc": {
+      "path": "CriticalCase/CD/Deficit/Osc.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/Osc.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a493d20eeef74ced4a2e410fc1ab2aaf4f1a00873d7967f2e8eb1c46fc2cb680",
+      "imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "bytes": 70394
+    },
+    "CriticalCase.CD.Deficit.Sum": {
+      "path": "CriticalCase/CD/Deficit/Sum.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/Sum.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "bf6f3f604a3c33a6c164c2ba58fa8dfd437d86be328b8d6f8968fac1eef7d085",
+      "imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.GridPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Chaos.GridPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "bytes": 36957
+    },
+    "CriticalCase.CD.Deficit.SumPlug": {
+      "path": "CriticalCase/CD/Deficit/SumPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/SumPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "306075c12b29b9d1cea0373eaa135d1bfd224883d54c79e880d4892f2141d8ed",
+      "imports": [
+        "CriticalCase.CD.Deficit.Sum",
+        "CriticalCase.CD.Deficit.JX",
+        "CriticalCase.CD.Deficit.Osc",
+        "CriticalCase.CD.Deficit.VisitsPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Sum",
+        "CriticalCase.CD.Deficit.JX",
+        "CriticalCase.CD.Deficit.Osc",
+        "CriticalCase.CD.Deficit.VisitsPlug"
+      ],
+      "bytes": 7983
+    },
+    "CriticalCase.CD.Deficit.Tilt": {
+      "path": "CriticalCase/CD/Deficit/Tilt.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/Tilt.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c9ffa1bd7fb87969f0ca1bc34c6f2a9069a81ace6930d51263de3732fab143bf",
+      "imports": [
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection",
+        "ConformalDimension.Rooting.Instance"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection",
+        "ConformalDimension.Rooting.Instance"
+      ],
+      "bytes": 37543
+    },
+    "CriticalCase.CD.Deficit.Visits": {
+      "path": "CriticalCase/CD/Deficit/Visits.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/Visits.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c8f0e7bd56cc667b857bc1d02e3aa31e87dcfb5db52e8a3261055293fb11c2a2",
+      "imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Prob.BarrierVisits",
+        "CriticalCase.Chaos.BarrierPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Tilt",
+        "CriticalCase.Prob.BarrierVisits",
+        "CriticalCase.Chaos.BarrierPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "bytes": 27502
+    },
+    "CriticalCase.CD.Deficit.VisitsPlug": {
+      "path": "CriticalCase/CD/Deficit/VisitsPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Deficit/VisitsPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "4f772f08e92d938c83f33fa5d34effd8ee11f0e7d56c49bc0f991f313a0b9b56",
+      "imports": [
+        "CriticalCase.CD.Deficit.Visits",
+        "CriticalCase.CD.Deficit.Osc"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Deficit.Visits",
+        "CriticalCase.CD.Deficit.Osc"
+      ],
+      "bytes": 3072
+    },
+    "CriticalCase.CD.Main.Prop72": {
+      "path": "CriticalCase/CD/Main/Prop72.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Main/Prop72.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "39c68a99362f3531dbcc8d91ef59d6b6092672890e9dbd2bfc35419742829c97",
+      "imports": [
+        "ConformalDimension.Main.Prop72Proof",
+        "ConformalDimension.Graph.TheoremACorollary",
+        "ConformalDimension.Field.ProjP",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Chaos.Defs",
+        "CriticalCase.CD.Relax.Prop11"
+      ],
+      "local_imports": [
+        "ConformalDimension.Main.Prop72Proof",
+        "ConformalDimension.Graph.TheoremACorollary",
+        "ConformalDimension.Field.ProjP",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Chaos.Defs",
+        "CriticalCase.CD.Relax.Prop11"
+      ],
+      "bytes": 43039
+    },
+    "CriticalCase.CD.Main.RootedLocalBound": {
+      "path": "CriticalCase/CD/Main/RootedLocalBound.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Main/RootedLocalBound.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "899f0b0fb7d1740c5058933d0722077dd68a66786864ea6bbc321de27de92cc4",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Main.Prop72",
+        "CriticalCase.CD.Rooting.Localization",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvProper",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.LimitPlug",
+        "CriticalCase.Chaos.KilledPlug",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "HigherDimLQGMetric.Metric.WeylCompose"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Main.Prop72",
+        "CriticalCase.CD.Rooting.Localization",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvProper",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.LimitPlug",
+        "CriticalCase.Chaos.KilledPlug",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "HigherDimLQGMetric.Metric.WeylCompose"
+      ],
+      "bytes": 50909
+    },
+    "CriticalCase.CD.Radial.Anchors": {
+      "path": "CriticalCase/CD/Radial/Anchors.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Anchors.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "4f414277069259b5b62051545f9cce825c25a83f22762bd3d9e45446e4bc698f",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.AnchorsMain",
+        "ConformalDimension.Marks.Residual"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.AnchorsMain",
+        "ConformalDimension.Marks.Residual"
+      ],
+      "bytes": 74319
+    },
+    "CriticalCase.CD.Radial.Buffers": {
+      "path": "CriticalCase/CD/Radial/Buffers.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Buffers.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "9bd79f0ab9f28045c4bd95bc10c22defe800f48f4a30bbaa7d611e10d726421b",
+      "imports": [
+        "CriticalCase.CD.Radial.Stationary"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Stationary"
+      ],
+      "bytes": 17519
+    },
+    "CriticalCase.CD.Radial.BuffersPlug": {
+      "path": "CriticalCase/CD/Radial/BuffersPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/BuffersPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "cdeb1c5bb6449f063a1cd6642fe12a35724618e48fde8e11bf725294040af548",
+      "imports": [
+        "CriticalCase.CD.Radial.Buffers",
+        "CriticalCase.CD.Radial.Durations",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "CriticalCase.CD.Radial.FreshStartPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Buffers",
+        "CriticalCase.CD.Radial.Durations",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "CriticalCase.CD.Radial.FreshStartPlug"
+      ],
+      "bytes": 5204
+    },
+    "CriticalCase.CD.Radial.CritLaw": {
+      "path": "CriticalCase/CD/Radial/CritLaw.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/CritLaw.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c0d5b29b7b8419c6715f113e00642d945e570ccc53c7ee339107348ad6b416fc",
+      "imports": [
+        "ConformalDimension.Radial.FreshStartHitting",
+        "ConformalDimension.Radial.FreshStartMartingale",
+        "MinkowskiContent.Killed.Reflection",
+        "LBMHigherDim.Frozen.CopyTwoSidedPath",
+        "LBMHigherDim.DMS.RealWiener",
+        "Mathlib.Probability.Distributions.Exponential"
+      ],
+      "local_imports": [
+        "ConformalDimension.Radial.FreshStartHitting",
+        "ConformalDimension.Radial.FreshStartMartingale",
+        "MinkowskiContent.Killed.Reflection",
+        "LBMHigherDim.Frozen.CopyTwoSidedPath",
+        "LBMHigherDim.DMS.RealWiener"
+      ],
+      "bytes": 65234
+    },
+    "CriticalCase.CD.Radial.Durations": {
+      "path": "CriticalCase/CD/Radial/Durations.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Durations.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ef5541410f1cdff2e9e4e2749c6e41f90144d11eb250431853decdfcf7b990fc",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.ReversiblePlug",
+        "ConformalDimension.Radial.DecayProduct"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.ReversiblePlug",
+        "ConformalDimension.Radial.DecayProduct"
+      ],
+      "bytes": 79994
+    },
+    "CriticalCase.CD.Radial.DurationsPlug": {
+      "path": "CriticalCase/CD/Radial/DurationsPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/DurationsPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "15b9ff0a49950c66aab688df9178aac931c128a8019e839659905556d1ff113f",
+      "imports": [
+        "CriticalCase.CD.Radial.Durations",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Durations",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "bytes": 2416
+    },
+    "CriticalCase.CD.Radial.EnvFamily": {
+      "path": "CriticalCase/CD/Radial/EnvFamily.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvFamily.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "76a588ad6083049edeaf81c7dcaed9a5af115f6bbe6b2e0effbe10648ab2b598",
+      "imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvProper",
+        "ConformalDimension.Radial.PB12Limit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvProper",
+        "ConformalDimension.Radial.PB12Limit"
+      ],
+      "bytes": 9128
+    },
+    "CriticalCase.CD.Radial.EnvFamilyMarks": {
+      "path": "CriticalCase/CD/Radial/EnvFamilyMarks.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvFamilyMarks.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "37c8fcb17fd21ad09871b29de319346a6da957f99fe1200f1ad76cf9b1f40b9f",
+      "imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "ConformalDimension.Marks.Link"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "ConformalDimension.Marks.Link"
+      ],
+      "bytes": 31939
+    },
+    "CriticalCase.CD.Radial.EnvField": {
+      "path": "CriticalCase/CD/Radial/EnvField.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvField.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "513a021de496a1f14519ff17a538fc1056ee8358999a07fae5ba955232a0bec4",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "ConformalDimension.Radial.Interfaces",
+        "ConformalDimension.Marks.EnvMoments"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "ConformalDimension.Radial.Interfaces",
+        "ConformalDimension.Marks.EnvMoments"
+      ],
+      "bytes": 67413
+    },
+    "CriticalCase.CD.Radial.EnvMeasurable": {
+      "path": "CriticalCase/CD/Radial/EnvMeasurable.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvMeasurable.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "bc822654e7ae73ff71a186609180497db96f1b7b10dcd6eb4f8d39344fe3eaee",
+      "imports": [
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.RootCompletion"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.RootCompletion"
+      ],
+      "bytes": 12720
+    },
+    "CriticalCase.CD.Radial.EnvProper": {
+      "path": "CriticalCase/CD/Radial/EnvProper.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvProper.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "88c50d24a5aa5f30a2c866ee56a6a76390d24a6816742fac32afdd4340424798",
+      "imports": [
+        "ConformalDimension.Main.EnvProper",
+        "ConformalDimension.Inputs.MetricTails",
+        "ConformalDimension.Field.FieldShift",
+        "ConformalDimension.Marks.EnvMoments",
+        "ConformalDimension.Radial.FreshStartDoob",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "local_imports": [
+        "ConformalDimension.Main.EnvProper",
+        "ConformalDimension.Inputs.MetricTails",
+        "ConformalDimension.Field.FieldShift",
+        "ConformalDimension.Marks.EnvMoments",
+        "ConformalDimension.Radial.FreshStartDoob",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "bytes": 45719
+    },
+    "CriticalCase.CD.Radial.Envelope": {
+      "path": "CriticalCase/CD/Radial/Envelope.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Envelope.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "9105151123abdc5e146e0344254379cb97474218c4bba5574e89ee36476a0b32",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.CD.Radial.PathMeasure",
+        "ConformalDimension.Radial.PB10Main"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.CD.Radial.PathMeasure",
+        "ConformalDimension.Radial.PB10Main"
+      ],
+      "bytes": 62792
+    },
+    "CriticalCase.CD.Radial.EnvelopeCrit": {
+      "path": "CriticalCase/CD/Radial/EnvelopeCrit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/EnvelopeCrit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a6b459b159a55d2100a0fa0649bd9468b4bdf15ff9ce462a8d70301462012000",
+      "imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Envelope"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Envelope"
+      ],
+      "bytes": 5814
+    },
+    "CriticalCase.CD.Radial.FreshStart": {
+      "path": "CriticalCase/CD/Radial/FreshStart.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/FreshStart.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "9ca88fab70f7c59b03dfb16cae3de59f4009fbbc652ccc38e6bc7f7fdb988c24",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.DecayProduct"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.DecayProduct"
+      ],
+      "bytes": 52558
+    },
+    "CriticalCase.CD.Radial.FreshStartPlug": {
+      "path": "CriticalCase/CD/Radial/FreshStartPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/FreshStartPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f29cfc2cb7c95998ad090202c385b9491c979359f2763810c27c437668403e0c",
+      "imports": [
+        "CriticalCase.CD.Radial.FreshStart",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.FreshStart",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "bytes": 2772
+    },
+    "CriticalCase.CD.Radial.Interfaces": {
+      "path": "CriticalCase/CD/Radial/Interfaces.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Interfaces.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "b8212af62540d45141f81e48465357f0171e0cfd7165bfddf55367a120a0d0f7",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.Interfaces"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Radial.Interfaces"
+      ],
+      "bytes": 6515
+    },
+    "CriticalCase.CD.Radial.InterfacesMark": {
+      "path": "CriticalCase/CD/Radial/InterfacesMark.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/InterfacesMark.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "931087e532ecb03b25aa60f0203dc79b50647a66b960ad99ef353348c9020dad",
+      "imports": [
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Interfaces",
+        "ConformalDimension.Radial.PB10Main"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Interfaces",
+        "ConformalDimension.Radial.PB10Main"
+      ],
+      "bytes": 7425
+    },
+    "CriticalCase.CD.Radial.Lemma71": {
+      "path": "CriticalCase/CD/Radial/Lemma71.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Lemma71.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f35f8ef01a9676eba8935ecf8e5d89741d8fbca30763fe62c645ef78d1b99aff",
+      "imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.Prob.BesselLaw"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.Prob.BesselLaw"
+      ],
+      "bytes": 36151
+    },
+    "CriticalCase.CD.Radial.Lemma71Plug": {
+      "path": "CriticalCase/CD/Radial/Lemma71Plug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Lemma71Plug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "22659dd7c79359f97c1849bd61f75290b3867769e0e074c9f4018ab5e5cc44b4",
+      "imports": [
+        "CriticalCase.CD.Radial.Lemma71",
+        "CriticalCase.CD.Radial.LinearPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Lemma71",
+        "CriticalCase.CD.Radial.LinearPlug"
+      ],
+      "bytes": 5531
+    },
+    "CriticalCase.CD.Radial.Linear": {
+      "path": "CriticalCase/CD/Radial/Linear.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Linear.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "928aaa4fd681dffca597c7ea6405dd9aa2994b03f181dcf2ba107cec78e9a9d0",
+      "imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.Prob.LaplaceFwdY",
+        "MinkowskiContent.Killed.Semigroup"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.Prob.LaplaceFwdY",
+        "MinkowskiContent.Killed.Semigroup"
+      ],
+      "bytes": 93617
+    },
+    "CriticalCase.CD.Radial.LinearPlug": {
+      "path": "CriticalCase/CD/Radial/LinearPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/LinearPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "d3f958f05f9eca7450d134587ad219d0927a5c84d07aff62bdd1ebe53f9faa42",
+      "imports": [
+        "CriticalCase.CD.Radial.Linear",
+        "CriticalCase.CD.Radial.PathMeasurePlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Linear",
+        "CriticalCase.CD.Radial.PathMeasurePlug"
+      ],
+      "bytes": 3519
+    },
+    "CriticalCase.CD.Radial.Markov": {
+      "path": "CriticalCase/CD/Radial/Markov.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Markov.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "babbd0a436e256915186bf6199d80597b9f8f510e0dd66f6623aba83365b6180",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "LBMHigherDim.DMS.LastExit",
+        "Mathlib.MeasureTheory.Constructions.Projective",
+        "Mathlib.Probability.CDF"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "LBMHigherDim.DMS.LastExit"
+      ],
+      "bytes": 57312
+    },
+    "CriticalCase.CD.Radial.MarkovPlug": {
+      "path": "CriticalCase/CD/Radial/MarkovPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/MarkovPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "18645b8cdbbbf89a84da3e3cdd5b708175e703b199d6893ea3044dc8d1af3c3b",
+      "imports": [
+        "CriticalCase.CD.Radial.Markov",
+        "CriticalCase.Prob.ReversiblePlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Markov",
+        "CriticalCase.Prob.ReversiblePlug"
+      ],
+      "bytes": 5237
+    },
+    "CriticalCase.CD.Radial.Marks": {
+      "path": "CriticalCase/CD/Radial/Marks.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Marks.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f36fbfb0de59ffcbfcbb3c861ceaeab2c4698cc3e3938f721538c29f6ab6ffab",
+      "imports": [
+        "CriticalCase.CD.Radial.Stationary",
+        "CriticalCase.CD.Radial.Anchors",
+        "CriticalCase.CD.Radial.MarkovPlug",
+        "ConformalDimension.Radial.PB9Cause"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Stationary",
+        "CriticalCase.CD.Radial.Anchors",
+        "CriticalCase.CD.Radial.MarkovPlug",
+        "ConformalDimension.Radial.PB9Cause"
+      ],
+      "bytes": 75797
+    },
+    "CriticalCase.CD.Radial.MarksCrit": {
+      "path": "CriticalCase/CD/Radial/MarksCrit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/MarksCrit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "46fed5a0138cd76e9360677bad9acb55425d6c872ecf790bc291ce16f730109d",
+      "imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Marks",
+        "CriticalCase.CD.Radial.DurationsPlug",
+        "CriticalCase.CD.Radial.BuffersPlug",
+        "ConformalDimension.Radial.PB9Decouple"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.Marks",
+        "CriticalCase.CD.Radial.DurationsPlug",
+        "CriticalCase.CD.Radial.BuffersPlug",
+        "ConformalDimension.Radial.PB9Decouple"
+      ],
+      "bytes": 6455
+    },
+    "CriticalCase.CD.Radial.Occupation": {
+      "path": "CriticalCase/CD/Radial/Occupation.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Occupation.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "cce90cd1153ed788dcc4b82a16c296cada606e76605930758c7a480514c424cf",
+      "imports": [
+        "CriticalCase.CD.Radial.FreshStart",
+        "CriticalCase.CD.Radial.Anchors",
+        "CriticalCase.CD.Radial.Markov",
+        "CriticalCase.Prob.ReversiblePlug",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.FreshStart",
+        "CriticalCase.CD.Radial.Anchors",
+        "CriticalCase.CD.Radial.Markov",
+        "CriticalCase.Prob.ReversiblePlug"
+      ],
+      "bytes": 44757
+    },
+    "CriticalCase.CD.Radial.OccupationPlug": {
+      "path": "CriticalCase/CD/Radial/OccupationPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/OccupationPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "bb62106063a46bee53d0f2bd98212767df93001057a3984c18d0616631e611e4",
+      "imports": [
+        "CriticalCase.CD.Radial.Occupation",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "CriticalCase.CD.Radial.FreshStartPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Occupation",
+        "CriticalCase.CD.Radial.StationaryPlug",
+        "CriticalCase.CD.Radial.FreshStartPlug"
+      ],
+      "bytes": 2448
+    },
+    "CriticalCase.CD.Radial.PastSup": {
+      "path": "CriticalCase/CD/Radial/PastSup.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/PastSup.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "794398147dddcb54bc8f46bb9522c3a6b3e8f60da081bf2a85d6f66c1308ceda",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "bytes": 18248
+    },
+    "CriticalCase.CD.Radial.PathMeasure": {
+      "path": "CriticalCase/CD/Radial/PathMeasure.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/PathMeasure.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "95aaba189b006d7265f8b0af7fedaa9850b3775ddc5814a57b03cadba08fa41b",
+      "imports": [
+        "ConformalDimension.Radial.Cocycles",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.InversePalm",
+        "MinkowskiContent.Filtration.Brownian"
+      ],
+      "local_imports": [
+        "ConformalDimension.Radial.Cocycles",
+        "CriticalCase.CD.Radial.CritLaw",
+        "CriticalCase.Prob.InversePalm",
+        "MinkowskiContent.Filtration.Brownian"
+      ],
+      "bytes": 39460
+    },
+    "CriticalCase.CD.Radial.PathMeasurePlug": {
+      "path": "CriticalCase/CD/Radial/PathMeasurePlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/PathMeasurePlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "26e8f8d9e993f54d203f22e562ab0bf2df149716e9bffc5fdbdd1fa9016e7be8",
+      "imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.PathMeasure",
+        "CriticalCase.CD.Radial.StationaryPlug"
+      ],
+      "bytes": 3152
+    },
+    "CriticalCase.CD.Radial.Prop51": {
+      "path": "CriticalCase/CD/Radial/Prop51.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Prop51.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2e791979dd3a9024927cb2a04ab349a28afbc66831c698a3e6cc1a0d78da8948",
+      "imports": [
+        "CriticalCase.CD.Radial.FreshStartPlug",
+        "ConformalDimension.Radial.PB12Core"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.FreshStartPlug",
+        "ConformalDimension.Radial.PB12Core"
+      ],
+      "bytes": 76540
+    },
+    "CriticalCase.CD.Radial.RadialCritPlug": {
+      "path": "CriticalCase/CD/Radial/RadialCritPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/RadialCritPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "8960c7628677c9122d19fcc8afddf7fc115a90e5016f6f02d6662eb17db0e37a",
+      "imports": [
+        "CriticalCase.CD.Radial.MarksCrit",
+        "CriticalCase.CD.Radial.EnvelopeCrit",
+        "CriticalCase.CD.Radial.ThinBandCrit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.MarksCrit",
+        "CriticalCase.CD.Radial.EnvelopeCrit",
+        "CriticalCase.CD.Radial.ThinBandCrit"
+      ],
+      "bytes": 1788
+    },
+    "CriticalCase.CD.Radial.ReverseAC": {
+      "path": "CriticalCase/CD/Radial/ReverseAC.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/ReverseAC.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "011c01c2e4978d4d91e7ccd71e0f47a57246813700469063c082c4bdc17d420c",
+      "imports": [
+        "CriticalCase.CD.Radial.Lemma71Plug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Lemma71Plug"
+      ],
+      "bytes": 7266
+    },
+    "CriticalCase.CD.Radial.ReverseACPlug": {
+      "path": "CriticalCase/CD/Radial/ReverseACPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/ReverseACPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c2e3f23c9d7b0928a6b3ad69d5e30e8af13486c08acdf0d8aba0bd91c7c25058",
+      "imports": [
+        "CriticalCase.CD.Radial.PastSup",
+        "CriticalCase.CD.Radial.ReverseAC"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.PastSup",
+        "CriticalCase.CD.Radial.ReverseAC"
+      ],
+      "bytes": 1220
+    },
+    "CriticalCase.CD.Radial.RootCompletion": {
+      "path": "CriticalCase/CD/Radial/RootCompletion.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/RootCompletion.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2a442f7e8c66e06dfc619eff9c852a169b516ff7eec7a953730971336f4613a4",
+      "imports": [
+        "CriticalCase.CD.Radial.Markov",
+        "ConformalDimension.Rooting.SingularWeylApprox",
+        "ConformalDimension.Main.Prop51Input",
+        "ConformalDimension.Radial.PB12Limit"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Markov",
+        "ConformalDimension.Rooting.SingularWeylApprox",
+        "ConformalDimension.Main.Prop51Input",
+        "ConformalDimension.Radial.PB12Limit"
+      ],
+      "bytes": 53299
+    },
+    "CriticalCase.CD.Radial.RootCompletionPlug": {
+      "path": "CriticalCase/CD/Radial/RootCompletionPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/RootCompletionPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e4e2a334d3b67ba294f9895780c56a8d5dd0f1d54b254433b4c5107f7486c663",
+      "imports": [
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Radial.ReverseACPlug",
+        "CriticalCase.CD.Rooting.RootedField",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "ConformalDimension.Field.Env"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Radial.ReverseACPlug",
+        "CriticalCase.CD.Rooting.RootedField",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "ConformalDimension.Field.Env"
+      ],
+      "bytes": 22754
+    },
+    "CriticalCase.CD.Radial.Stationary": {
+      "path": "CriticalCase/CD/Radial/Stationary.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/Stationary.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "309f99aecd3dd889afd47dc8b4b86cf75905acd8bade1c92868ff99fc0408569",
+      "imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap",
+        "ConformalDimension.Field.FieldShift"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.CritLaw",
+        "ConformalDimension.Field.FieldShift"
+      ],
+      "bytes": 79698
+    },
+    "CriticalCase.CD.Radial.StationaryPlug": {
+      "path": "CriticalCase/CD/Radial/StationaryPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/StationaryPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f5b1bbcfcdb3ac501c0d390a41fd1d9f8bd5b6592677a87dc337851e7b224d33",
+      "imports": [
+        "CriticalCase.CD.Radial.Stationary",
+        "CriticalCase.CD.Radial.MarkovPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Stationary",
+        "CriticalCase.CD.Radial.MarkovPlug"
+      ],
+      "bytes": 10490
+    },
+    "CriticalCase.CD.Radial.ThinBand": {
+      "path": "CriticalCase/CD/Radial/ThinBand.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/ThinBand.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f4f35cb6d68af6c597d9db3a7aebf7def4599ffeccdb4132067aef39bfa5d490",
+      "imports": [
+        "CriticalCase.CD.Radial.Interfaces",
+        "CriticalCase.CD.Radial.BuffersPlug",
+        "CriticalCase.CD.Radial.OccupationPlug",
+        "CriticalCase.CD.Radial.Stationary",
+        "ConformalDimension.Radial.PB11Main"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.Interfaces",
+        "CriticalCase.CD.Radial.BuffersPlug",
+        "CriticalCase.CD.Radial.OccupationPlug",
+        "CriticalCase.CD.Radial.Stationary",
+        "ConformalDimension.Radial.PB11Main"
+      ],
+      "bytes": 122412
+    },
+    "CriticalCase.CD.Radial.ThinBandCrit": {
+      "path": "CriticalCase/CD/Radial/ThinBandCrit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Radial/ThinBandCrit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "21e076252c048f8bf308482ae200251d44a779e2eda0de1735748ef958a96cb2",
+      "imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.ThinBand"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Radial.InterfacesMark",
+        "CriticalCase.CD.Radial.ThinBand"
+      ],
+      "bytes": 3186
+    },
+    "CriticalCase.CD.Relax.Prop11": {
+      "path": "CriticalCase/CD/Relax/Prop11.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Relax/Prop11.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2c8d19e48cbb53e9c9ad8a25836b9fe8a29f8e22fb907c87374b46693b09605d",
+      "imports": [
+        "CriticalCase.CD.Relax.Proper",
+        "ConformalDimension.Inputs.MetricTails",
+        "ConformalDimension.Covariant.Consequences",
+        "HigherDimLQGMetric.Proper.Scale",
+        "HigherDimLQGMetric.Metric.WeylAxioms",
+        "Mathlib.Probability.Distributions.Gaussian.Real"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Relax.Proper",
+        "ConformalDimension.Inputs.MetricTails",
+        "ConformalDimension.Covariant.Consequences",
+        "HigherDimLQGMetric.Proper.Scale",
+        "HigherDimLQGMetric.Metric.WeylAxioms"
+      ],
+      "bytes": 68793
+    },
+    "CriticalCase.CD.Relax.Proper": {
+      "path": "CriticalCase/CD/Relax/Proper.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Relax/Proper.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ed29e2d099de8d5804847c8c173df3c779c591d6ea8230dff50515f224de9fc0",
+      "imports": [
+        "HigherDimLQGMetric.Proper.Proper",
+        "HigherDimLQGMetric.Sec10.Lemma101"
+      ],
+      "local_imports": [
+        "HigherDimLQGMetric.Proper.Proper",
+        "HigherDimLQGMetric.Sec10.Lemma101"
+      ],
+      "bytes": 10590
+    },
+    "CriticalCase.CD.Rooting.FieldRooting": {
+      "path": "CriticalCase/CD/Rooting/FieldRooting.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/FieldRooting.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "9626bbcff4e52b804ece3260a38b7176e4e99eb91180eae726d991b8e8bc21b3",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Rooting.RootedWeyl",
+        "CriticalCase.Chaos.RootingPlug",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "HigherDimLQGMetric.Thm13.DenseExtension",
+        "HigherDimLQGMetric.WNSplit.Split",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Field.StochFubini",
+        "ConformalDimension.Rooting.RFieldCoarse",
+        "LBMHigherDim.DMS.RealWiener"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Rooting.RootedWeyl",
+        "CriticalCase.Chaos.RootingPlug",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "HigherDimLQGMetric.Thm13.DenseExtension",
+        "HigherDimLQGMetric.WNSplit.Split",
+        "ConformalDimension.Chaos.NormCov",
+        "ConformalDimension.Field.StochFubini",
+        "ConformalDimension.Rooting.RFieldCoarse",
+        "LBMHigherDim.DMS.RealWiener"
+      ],
+      "bytes": 60973
+    },
+    "CriticalCase.CD.Rooting.Localization": {
+      "path": "CriticalCase/CD/Rooting/Localization.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/Localization.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "581c805786fb7e37d6c18893b09b9539a36af1f950aad7e9980084496fdb5236",
+      "imports": [
+        "CriticalCase.Chaos.Exact",
+        "CriticalCase.Chaos.Rooting",
+        "CriticalCase.Chaos.KilledPlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Deficit.JX",
+        "CriticalCase.CD.Deficit.VisitsPlug",
+        "CriticalCase.CD.Radial.Lemma71",
+        "ConformalDimension.Rooting.Localization"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Exact",
+        "CriticalCase.Chaos.Rooting",
+        "CriticalCase.Chaos.KilledPlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Deficit.JX",
+        "CriticalCase.CD.Deficit.VisitsPlug",
+        "CriticalCase.CD.Radial.Lemma71",
+        "ConformalDimension.Rooting.Localization"
+      ],
+      "bytes": 30075
+    },
+    "CriticalCase.CD.Rooting.RootConst": {
+      "path": "CriticalCase/CD/Rooting/RootConst.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootConst.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f416e0b33d2df9012f72cba4b0e9cfcf1a8c06dd2193d1767481747cd6961771",
+      "imports": [
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "ConformalDimension.Rooting.Instance"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "ConformalDimension.Rooting.Instance"
+      ],
+      "bytes": 11747
+    },
+    "CriticalCase.CD.Rooting.RootIdentification": {
+      "path": "CriticalCase/CD/Rooting/RootIdentification.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootIdentification.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ff9520f24785e43b83fbee15af029ef1a67ed4b72a463c90279d131a8bfbeb2b",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootSampler",
+        "CriticalCase.CD.Rooting.RootedWeyl",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvMeasurable",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "ConformalDimension.Rooting.RFieldIdentity",
+        "ConformalDimension.Rooting.RootTranslate",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "HigherDimLQGMetric.Metric.WeylCompose",
+        "HigherDimLQGMetric.Sharp.ScaledMetric",
+        "CriticalCase.CD.Rooting.RootedPlug",
+        "CriticalCase.CD.Rooting.RootConst"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootSampler",
+        "CriticalCase.CD.Rooting.RootedWeyl",
+        "CriticalCase.CD.Radial.RootCompletion",
+        "CriticalCase.CD.Radial.EnvMeasurable",
+        "CriticalCase.CD.Deficit.SumPlug",
+        "ConformalDimension.Rooting.RFieldIdentity",
+        "ConformalDimension.Rooting.RootTranslate",
+        "ConformalDimension.Rooting.LocalComparisonTranslate",
+        "HigherDimLQGMetric.Metric.WeylCompose",
+        "HigherDimLQGMetric.Sharp.ScaledMetric",
+        "CriticalCase.CD.Rooting.RootedPlug",
+        "CriticalCase.CD.Rooting.RootConst"
+      ],
+      "bytes": 68641
+    },
+    "CriticalCase.CD.Rooting.RootSampler": {
+      "path": "CriticalCase/CD/Rooting/RootSampler.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootSampler.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "aee2756b0404305f24a15399aae2e981ed348dfde48609fbd8b21827198f9599",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Rooting.RootedTopology"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Radial.EnvField",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "CriticalCase.CD.Rooting.RootedTopology"
+      ],
+      "bytes": 11317
+    },
+    "CriticalCase.CD.Rooting.RootedField": {
+      "path": "CriticalCase/CD/Rooting/RootedField.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootedField.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "30edd7ea0d52d3701a0114b07afeaf7f617c8aa10dc242d6f0762c7d67cf2d01",
+      "imports": [
+        "CriticalCase.CD.Rooting.Shift",
+        "CriticalCase.Chaos.RootingPlug",
+        "HigherDimLQGMetric.Frozen.DistRd",
+        "CriticalCase.CD.Assembly.Main"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.Shift",
+        "CriticalCase.Chaos.RootingPlug",
+        "HigherDimLQGMetric.Frozen.DistRd",
+        "CriticalCase.CD.Assembly.Main"
+      ],
+      "bytes": 1942
+    },
+    "CriticalCase.CD.Rooting.RootedPlug": {
+      "path": "CriticalCase/CD/Rooting/RootedPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootedPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "025dabbc951c8090e94c3be72a1287a0893ce5a32e4a12822d4b1d8377ecb66c",
+      "imports": [
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedWeyl"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.FieldRooting",
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedWeyl"
+      ],
+      "bytes": 2589
+    },
+    "CriticalCase.CD.Rooting.RootedTopology": {
+      "path": "CriticalCase/CD/Rooting/RootedTopology.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootedTopology.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "47aae3c24dceeb9bd7b891af6d75072ad2c422304c809ea807a38714fd1a66aa",
+      "imports": [
+        "CriticalCase.Chaos.Rooting"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Rooting"
+      ],
+      "bytes": 18741
+    },
+    "CriticalCase.CD.Rooting.RootedTransfer": {
+      "path": "CriticalCase/CD/Rooting/RootedTransfer.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootedTransfer.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "5386b847312cd22e514feeedef99cd71d573c0f3d0994d7fe549cfcb195d7d0b",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.Chaos.KilledPlug",
+        "HigherDimLQGMetric.Field.Measurable"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.Chaos.KilledPlug",
+        "HigherDimLQGMetric.Field.Measurable"
+      ],
+      "bytes": 14185
+    },
+    "CriticalCase.CD.Rooting.RootedWeyl": {
+      "path": "CriticalCase/CD/Rooting/RootedWeyl.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/RootedWeyl.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "695d26efb40800e6847128fc3ae79d50cedc556f8ef9c81ff414fed659c9d257",
+      "imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Relax.Prop11",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "ConformalDimension.Rooting.RootLocality",
+        "ConformalDimension.Rooting.SingularWeylIdent",
+        "LBMHigherDim.DMS.RealWiener"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Rooting.RootedField",
+        "CriticalCase.CD.Rooting.RootedTransfer",
+        "CriticalCase.CD.Rooting.RootedTopology",
+        "CriticalCase.CD.Relax.Prop11",
+        "CriticalCase.CD.Radial.Lemma71Plug",
+        "ConformalDimension.Rooting.RootLocality",
+        "ConformalDimension.Rooting.SingularWeylIdent",
+        "LBMHigherDim.DMS.RealWiener"
+      ],
+      "bytes": 38588
+    },
+    "CriticalCase.CD.Rooting.Shift": {
+      "path": "CriticalCase/CD/Rooting/Shift.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/CD/Rooting/Shift.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "bfdd82eef81ad339a6fc26ab74d9bc3be574364ba1930610df9d23eb2540fae9",
+      "imports": [
+        "ConformalDimension.Chaos.BandKernel",
+        "ConformalDimension.Rooting.RFieldCoarse"
+      ],
+      "local_imports": [
+        "ConformalDimension.Chaos.BandKernel",
+        "ConformalDimension.Rooting.RFieldCoarse"
+      ],
+      "bytes": 27319
+    },
+    "CriticalCase.Chaos.Barrier": {
+      "path": "CriticalCase/Chaos/Barrier.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Barrier.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "62bb495b59e938104f7457b7b1463b911f5828868fa03e5485ec150ca2f810aa",
+      "imports": [
+        "MinkowskiContent.Chaos.Barrier",
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Field.Filtration",
+        "HigherDimLQGContinuity.ConvTransfer.Moments",
+        "Mathlib.Probability.Independence.Integration",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Chaos.Barrier",
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Field.Filtration",
+        "HigherDimLQGContinuity.ConvTransfer.Moments"
+      ],
+      "bytes": 44577
+    },
+    "CriticalCase.Chaos.BarrierPlug": {
+      "path": "CriticalCase/Chaos/BarrierPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/BarrierPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2dd919be371e0c7f88846a70c4bb8e68909a231ec038e6cb111feab56bf670f7",
+      "imports": [
+        "CriticalCase.Chaos.Barrier",
+        "CriticalCase.MK.Crit.GreenPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Barrier",
+        "CriticalCase.MK.Crit.GreenPlug"
+      ],
+      "bytes": 2399
+    },
+    "CriticalCase.Chaos.CDFacts": {
+      "path": "CriticalCase/Chaos/CDFacts.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/CDFacts.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "4db306adf3eca76189541002db142f2daf435fad6ef2d839932acecf184f6064",
+      "imports": [
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Chaos.Version",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.KilledPlug",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.Scaling",
+        "HigherDimLFPP.Field.LawTransfer"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Chaos.Version",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.KilledPlug",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.Scaling",
+        "HigherDimLFPP.Field.LawTransfer"
+      ],
+      "bytes": 15747
+    },
+    "CriticalCase.Chaos.CDFactsPlug": {
+      "path": "CriticalCase/Chaos/CDFactsPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/CDFactsPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "924132198bc686c5c849cb31657171fa341b5daeb5dff1620d9f9aaa6cde01a3",
+      "imports": [
+        "CriticalCase.Chaos.CDFacts",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.CDFacts",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "bytes": 5461
+    },
+    "CriticalCase.Chaos.Decomp": {
+      "path": "CriticalCase/Chaos/Decomp.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Decomp.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "7258d9a6d501f4cb709c1f40b610026eab3a962db844cf820647cafd4fe7c504",
+      "imports": [
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.Version",
+        "CriticalCase.Chaos.BarrierPlug",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.Scaling"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.Version",
+        "CriticalCase.Chaos.BarrierPlug",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.Scaling"
+      ],
+      "bytes": 32455
+    },
+    "CriticalCase.Chaos.DecompPlug": {
+      "path": "CriticalCase/Chaos/DecompPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/DecompPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "00916164c685db3a7440bdc341404ae3ea3b932de9966f5bb6581a925f991be5",
+      "imports": [
+        "CriticalCase.Chaos.Decomp",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Decomp",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "bytes": 6470
+    },
+    "CriticalCase.Chaos.Defs": {
+      "path": "CriticalCase/Chaos/Defs.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Defs.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c09a3eac5434e55f503acb5ec4fe5b36895b0eb27bab79596db682a1a5383588",
+      "imports": [
+        "MinkowskiContent.Filtration.Defs",
+        "ConformalDimension.Chaos.BandField"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Filtration.Defs",
+        "ConformalDimension.Chaos.BandField"
+      ],
+      "bytes": 16763
+    },
+    "CriticalCase.Chaos.Exact": {
+      "path": "CriticalCase/Chaos/Exact.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Exact.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "1fd6bf39ccdd9db0c86ddbf645f24a73ac9a448c2fe08ee87fd68543a582e706",
+      "imports": [
+        "CriticalCase.Chaos.LimitPlug",
+        "CriticalCase.Chaos.GridPlug",
+        "CriticalCase.MK.Crit.Good"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.LimitPlug",
+        "CriticalCase.Chaos.GridPlug",
+        "CriticalCase.MK.Crit.Good"
+      ],
+      "bytes": 7443
+    },
+    "CriticalCase.Chaos.Grid": {
+      "path": "CriticalCase/Chaos/Grid.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Grid.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e4f109c0017b372ab632c683b2c9eea88c89413abfb41eb65dabb0e4a101bbb6",
+      "imports": [
+        "CriticalCase.Chaos.Barrier",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection",
+        "ConformalDimension.Chaos.Deficit",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.Analysis.PSeries"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Barrier",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "bytes": 50376
+    },
+    "CriticalCase.Chaos.GridPlug": {
+      "path": "CriticalCase/Chaos/GridPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/GridPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "925483b701beb21a8a55f3dd28655132c4e9e81e8257907babd1e245f27cd1ae",
+      "imports": [
+        "CriticalCase.Chaos.Grid",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Grid",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "bytes": 2551
+    },
+    "CriticalCase.Chaos.Killed": {
+      "path": "CriticalCase/Chaos/Killed.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Killed.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "4ff78ba8aafd5926b4fd3d7dbdb20bd577de627041e88f657af2665e6e3258fd",
+      "imports": [
+        "CriticalCase.Chaos.Defs",
+        "LBMHigherDim.GMC.VagueSeq"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Defs",
+        "LBMHigherDim.GMC.VagueSeq"
+      ],
+      "bytes": 36400
+    },
+    "CriticalCase.Chaos.KilledPlug": {
+      "path": "CriticalCase/Chaos/KilledPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/KilledPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "7c60c4e2d6fdf48b28b153193ecf2cb34bfe24efb460220caf69b6d0f60c5b10",
+      "imports": [
+        "CriticalCase.Chaos.Killed",
+        "CriticalCase.Chaos.Martingale"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Killed",
+        "CriticalCase.Chaos.Martingale"
+      ],
+      "bytes": 1734
+    },
+    "CriticalCase.Chaos.Limit": {
+      "path": "CriticalCase/Chaos/Limit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Limit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "cc6f44effe3263288d06e23b94eb64782baf3e7e48b40f67af9f023add4eba0e",
+      "imports": [
+        "CriticalCase.Chaos.KilledPlug",
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Chaos.Barrier",
+        "MinkowskiContent.Chaos.Approx"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.KilledPlug",
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Chaos.Barrier",
+        "MinkowskiContent.Chaos.Approx"
+      ],
+      "bytes": 95743
+    },
+    "CriticalCase.Chaos.LimitPlug": {
+      "path": "CriticalCase/Chaos/LimitPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/LimitPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "3e4601211211b06bfef538869f580da1e98faa90c89622486db96bbfd20e4b29",
+      "imports": [
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "bytes": 12675
+    },
+    "CriticalCase.Chaos.Martingale": {
+      "path": "CriticalCase/Chaos/Martingale.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Martingale.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "0398b3948e2c0d9d76038c4bc0071e07e04e59c4cdd43ceb20d14b6228ff733a",
+      "imports": [
+        "CriticalCase.MK.Filtration.HarmonicH0",
+        "MinkowskiContent.Filtration.Decorrelation",
+        "Mathlib.Probability.Martingale.Basic",
+        "CriticalCase.Prob.ContMart"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Filtration.HarmonicH0",
+        "MinkowskiContent.Filtration.Decorrelation",
+        "CriticalCase.Prob.ContMart"
+      ],
+      "bytes": 43868
+    },
+    "CriticalCase.Chaos.NegMoment": {
+      "path": "CriticalCase/Chaos/NegMoment.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/NegMoment.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f0004b7696a0cf1ff388afa64b6d69d56c9ef9c80b7de9aeeb222a792b2403d5",
+      "imports": [
+        "CriticalCase.Chaos.DecompPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.DecompPlug",
+        "ConformalDimension.Chaos.Deficit"
+      ],
+      "bytes": 58137
+    },
+    "CriticalCase.Chaos.Rooting": {
+      "path": "CriticalCase/Chaos/Rooting.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Rooting.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "fb39cade111309d77f6cc2121be2bf97f083c9c7ff7affb5232b9ddde687c0c8",
+      "imports": [
+        "CriticalCase.Chaos.Defs",
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Prob.BesselLaw",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "ConformalDimension.Field.StochFubini",
+        "ConformalDimension.Chaos.BandKernel",
+        "HigherDimLFPP.Field.FiniteRange"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Defs",
+        "CriticalCase.Chaos.Vague",
+        "CriticalCase.Prob.BesselLaw",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "ConformalDimension.Field.StochFubini",
+        "ConformalDimension.Chaos.BandKernel",
+        "HigherDimLFPP.Field.FiniteRange"
+      ],
+      "bytes": 85599
+    },
+    "CriticalCase.Chaos.RootingPlug": {
+      "path": "CriticalCase/Chaos/RootingPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/RootingPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ea2b8388e97997f82c4025a47ecc64e9db23327bf5a4f3f85f8dcb1de0def019",
+      "imports": [
+        "CriticalCase.Chaos.Rooting",
+        "CriticalCase.Chaos.KilledPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Rooting",
+        "CriticalCase.Chaos.KilledPlug"
+      ],
+      "bytes": 2521
+    },
+    "CriticalCase.Chaos.Vague": {
+      "path": "CriticalCase/Chaos/Vague.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Vague.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c285a5a3d36c630de612b27682c6d0ec909eff1083e788fa7a9961ac467b0b3e",
+      "imports": [
+        "CriticalCase.Chaos.Defs",
+        "GMCTilings.GMC.Vague"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Defs",
+        "GMCTilings.GMC.Vague"
+      ],
+      "bytes": 24937
+    },
+    "CriticalCase.Chaos.Version": {
+      "path": "CriticalCase/Chaos/Version.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Chaos/Version.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "18a638049a6a1b5eeb5464d64b5c818220d9d0202be539762a4b0adfaed4d560",
+      "imports": [
+        "ConformalDimension.Chaos.BandField",
+        "MinkowskiContent.Field.Scaling"
+      ],
+      "local_imports": [
+        "ConformalDimension.Chaos.BandField",
+        "MinkowskiContent.Field.Scaling"
+      ],
+      "bytes": 5739
+    },
+    "CriticalCase.Frozen.CD.Theorem12Crit": {
+      "path": "CriticalCase/Frozen/CD/Theorem12Crit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Frozen/CD/Theorem12Crit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "728011fc34270ed41b6e89c90fdf467fcf40dd8a045b33921d63bbdbb86da6c1",
+      "imports": [
+        "ConformalDimension.Frozen.ConfDim",
+        "HigherDimLQGMetric.Frozen.IsStrongExpMetric",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "HigherDimLQGMetric.Frozen.ContMetricInstMetricSpace",
+        "CriticalCase.Frozen.Provider.CD.Theorem12Crit"
+      ],
+      "local_imports": [
+        "ConformalDimension.Frozen.ConfDim",
+        "HigherDimLQGMetric.Frozen.IsStrongExpMetric",
+        "HigherDimLQGMetric.Frozen.IsWholeSpaceLGF",
+        "HigherDimLQGMetric.Frozen.ContMetricInstMetricSpace",
+        "CriticalCase.Frozen.Provider.CD.Theorem12Crit"
+      ],
+      "bytes": 3597
+    },
+    "CriticalCase.Frozen.MK.Theorem11Crit": {
+      "path": "CriticalCase/Frozen/MK/Theorem11Crit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Frozen/MK/Theorem11Crit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e98e4a952cc6acacdabff30d5e44b7429adad6b498fff686688dd3cd84171f28",
+      "imports": [
+        "MinkowskiContent.Frozen.CoverNum",
+        "MinkowskiContent.Frozen.OpenCoverNum",
+        "HigherDimLQGMetric.Frozen.IsStrongExpMetric",
+        "HigherDimLQGMetric.Frozen.AddFun",
+        "MinkowskiContent.Field.Coupling",
+        "CriticalCase.Frozen.Provider.MK.Theorem11Crit"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Frozen.CoverNum",
+        "MinkowskiContent.Frozen.OpenCoverNum",
+        "HigherDimLQGMetric.Frozen.IsStrongExpMetric",
+        "HigherDimLQGMetric.Frozen.AddFun",
+        "MinkowskiContent.Field.Coupling",
+        "CriticalCase.Frozen.Provider.MK.Theorem11Crit"
+      ],
+      "bytes": 5147
+    },
+    "CriticalCase.Frozen.Provider.CD.Theorem12Crit": {
+      "path": "CriticalCase/Frozen/Provider/CD/Theorem12Crit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Frozen/Provider/CD/Theorem12Crit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "87e682045eb188681105c8c84bbc2a176de0a60f63606136b844ecdef496384d",
+      "imports": [
+        "CriticalCase.CD.Assembly.FinalPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.CD.Assembly.FinalPlug"
+      ],
+      "bytes": 1529
+    },
+    "CriticalCase.Frozen.Provider.MK.Theorem11Crit": {
+      "path": "CriticalCase/Frozen/Provider/MK/Theorem11Crit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Frozen/Provider/MK/Theorem11Crit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "711f327b47b70357e93f79aa66de9c368b3df7d59f160a2e65a7b3229e423224",
+      "imports": [
+        "CriticalCase.MK.Assembly.Theorem11CritPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Assembly.Theorem11CritPlug"
+      ],
+      "bytes": 2689
+    },
+    "CriticalCase.MK.Assembly.Theorem11Crit": {
+      "path": "CriticalCase/MK/Assembly/Theorem11Crit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Assembly/Theorem11Crit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "895267318bcdf8c6014a2af113d34f0937e8ad78de6365a35f488b1954706cde",
+      "imports": [
+        "CriticalCase.MK.Final.Chain",
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.Martingale",
+        "CriticalCase.MK.Crit.ShrinkPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Final.Chain",
+        "CriticalCase.Chaos.Limit",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.Chaos.Martingale",
+        "CriticalCase.MK.Crit.ShrinkPlug"
+      ],
+      "bytes": 12330
+    },
+    "CriticalCase.MK.Assembly.Theorem11CritPlug": {
+      "path": "CriticalCase/MK/Assembly/Theorem11CritPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Assembly/Theorem11CritPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "17e864df6c3dbfdf57871dba083e78e552f4f0a6ab337b202b1f5df12bf08de9",
+      "imports": [
+        "CriticalCase.MK.Assembly.Theorem11Crit",
+        "CriticalCase.MK.Crit.Lemma81Plug",
+        "CriticalCase.MK.Crit.FracPlug",
+        "CriticalCase.MK.CoarseOcc.BOcc",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Assembly.Theorem11Crit",
+        "CriticalCase.MK.Crit.Lemma81Plug",
+        "CriticalCase.MK.Crit.FracPlug",
+        "CriticalCase.MK.CoarseOcc.BOcc",
+        "CriticalCase.Chaos.LimitPlug"
+      ],
+      "bytes": 3006
+    },
+    "CriticalCase.MK.CoarseOcc.BOcc": {
+      "path": "CriticalCase/MK/CoarseOcc/BOcc.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/CoarseOcc/BOcc.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "1dd72c3f4a2c91d185cf00d7ecb7de0c3915dee8e5df473434667bb3391ed0ab",
+      "imports": [
+        "CriticalCase.MK.CoarseOcc.Theorem",
+        "CriticalCase.MK.CoarseOcc.Window",
+        "CriticalCase.MK.Cube.Interfaces",
+        "CriticalCase.MK.Occupation.TheoremPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.CoarseOcc.Theorem",
+        "CriticalCase.MK.CoarseOcc.Window",
+        "CriticalCase.MK.Cube.Interfaces",
+        "CriticalCase.MK.Occupation.TheoremPlug"
+      ],
+      "bytes": 37464
+    },
+    "CriticalCase.MK.CoarseOcc.Theorem": {
+      "path": "CriticalCase/MK/CoarseOcc/Theorem.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/CoarseOcc/Theorem.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a4be87af4835a8755aa7ed1ed5ae31db4d74ef8281872a217d6205a4cca00eca",
+      "imports": [
+        "CriticalCase.MK.CoarseOcc.Window124",
+        "CriticalCase.Chaos.Defs"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.CoarseOcc.Window124",
+        "CriticalCase.Chaos.Defs"
+      ],
+      "bytes": 34511
+    },
+    "CriticalCase.MK.CoarseOcc.Window": {
+      "path": "CriticalCase/MK/CoarseOcc/Window.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/CoarseOcc/Window.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c8382f73b5f039412db17a3e14ce287c93daf73302eb5df77cae04a00553039d",
+      "imports": [
+        "MinkowskiContent.CoarseOcc.Assembly"
+      ],
+      "local_imports": [
+        "MinkowskiContent.CoarseOcc.Assembly"
+      ],
+      "bytes": 69405
+    },
+    "CriticalCase.MK.CoarseOcc.Window124": {
+      "path": "CriticalCase/MK/CoarseOcc/Window124.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/CoarseOcc/Window124.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "6d9d4565091ffe69ff4ef210f37b3f8a2cbc9163c9cfcb5f6417e107640386b5",
+      "imports": [
+        "CriticalCase.MK.Crit.OscTilt",
+        "CriticalCase.MK.Gauss.Comparison",
+        "CriticalCase.MK.Killed.Sampled",
+        "MinkowskiContent.CoarseOcc.Weights"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.OscTilt",
+        "CriticalCase.MK.Gauss.Comparison",
+        "CriticalCase.MK.Killed.Sampled",
+        "MinkowskiContent.CoarseOcc.Weights"
+      ],
+      "bytes": 81704
+    },
+    "CriticalCase.MK.Crit.BToll": {
+      "path": "CriticalCase/MK/Crit/BToll.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/BToll.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "11ab821b89cae952c1419518449b42fe40fdebae31559993f7098ead9d672636",
+      "imports": [
+        "CriticalCase.MK.Crit.Prop92",
+        "MinkowskiContent.Prop92.BToll"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Prop92",
+        "MinkowskiContent.Prop92.BToll"
+      ],
+      "bytes": 36607
+    },
+    "CriticalCase.MK.Crit.Defs": {
+      "path": "CriticalCase/MK/Crit/Defs.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Defs.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "dea3fe8aa7c549e00d6e67ed4ec765a251baac69b84c95e8c706114d283ac7ae",
+      "imports": [
+        "MinkowskiContent.Scale.Shrink",
+        "MinkowskiContent.Filtration.Defs",
+        "ConformalDimension.Chaos.BandField"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Scale.Shrink",
+        "MinkowskiContent.Filtration.Defs",
+        "ConformalDimension.Chaos.BandField"
+      ],
+      "bytes": 5583
+    },
+    "CriticalCase.MK.Crit.FixedSide": {
+      "path": "CriticalCase/MK/Crit/FixedSide.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/FixedSide.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "177a2fe467691314bb5a03b0885ae7cea5a86e8adea0b0960bb965e1701bb5a3",
+      "imports": [
+        "CriticalCase.MK.Crit.Frac",
+        "CriticalCase.MK.Cube.Interfaces",
+        "MinkowskiContent.Cube.Borel",
+        "MinkowskiContent.Coarse.Lemma31"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Frac",
+        "CriticalCase.MK.Cube.Interfaces",
+        "MinkowskiContent.Cube.Borel",
+        "MinkowskiContent.Coarse.Lemma31"
+      ],
+      "bytes": 46407
+    },
+    "CriticalCase.MK.Crit.Frac": {
+      "path": "CriticalCase/MK/Crit/Frac.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Frac.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "fdba7cdeca19eab8d089daced1b800b5edd8a288a74b02f922b2a590651a622e",
+      "imports": [
+        "CriticalCase.MK.Crit.Trimmed",
+        "CriticalCase.MK.Params.Boundary",
+        "MinkowskiContent.Chaos.Barrier",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.Coarse.ScalingTilt",
+        "MinkowskiContent.Coarse.Joint",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Scale.FieldMoments",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Toll.CubeGeom",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Trimmed",
+        "CriticalCase.MK.Params.Boundary",
+        "MinkowskiContent.Chaos.Barrier",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.Coarse.ScalingTilt",
+        "MinkowskiContent.Coarse.Joint",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Scale.FieldMoments",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Toll.CubeGeom"
+      ],
+      "bytes": 97303
+    },
+    "CriticalCase.MK.Crit.FracPlug": {
+      "path": "CriticalCase/MK/Crit/FracPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/FracPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2e27bfcd6996ce57174b671099eb3a4e65f85ee9483ea80bd697d2981d101f9a",
+      "imports": [
+        "CriticalCase.MK.Crit.FixedSide",
+        "CriticalCase.MK.Crit.TreePlug",
+        "CriticalCase.MK.Crit.GreenPlug",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.FixedSide",
+        "CriticalCase.MK.Crit.TreePlug",
+        "CriticalCase.MK.Crit.GreenPlug",
+        "CriticalCase.Chaos.BarrierPlug"
+      ],
+      "bytes": 2678
+    },
+    "CriticalCase.MK.Crit.Good": {
+      "path": "CriticalCase/MK/Crit/Good.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Good.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "b42bee33e830e87176c1e157ac8591d6cfd3fc1ea6d49316fe19f990820b1233",
+      "imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Toll.Defs",
+        "MinkowskiContent.Coarse.Joint"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Field.Filtration",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Toll.Defs",
+        "MinkowskiContent.Coarse.Joint"
+      ],
+      "bytes": 26801
+    },
+    "CriticalCase.MK.Crit.Green": {
+      "path": "CriticalCase/MK/Crit/Green.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Green.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e32f8641ce486ce06e05e35adf955c2776095ce639c5021d26283716b7e19e83",
+      "imports": [
+        "CriticalCase.MK.Crit.OscTilt",
+        "MinkowskiContent.Killed.Sampled"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.OscTilt",
+        "MinkowskiContent.Killed.Sampled"
+      ],
+      "bytes": 27314
+    },
+    "CriticalCase.MK.Crit.GreenPlug": {
+      "path": "CriticalCase/MK/Crit/GreenPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/GreenPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "fc9608e5924f159bfb1e27179fc8e7d248ecdac0f9bcc04abd734d195cd9b64c",
+      "imports": [
+        "CriticalCase.MK.Crit.Green",
+        "CriticalCase.MK.Gauss.Comparison",
+        "CriticalCase.MK.Killed.Potential"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Green",
+        "CriticalCase.MK.Gauss.Comparison",
+        "CriticalCase.MK.Killed.Potential"
+      ],
+      "bytes": 2216
+    },
+    "CriticalCase.MK.Crit.Lemma81": {
+      "path": "CriticalCase/MK/Crit/Lemma81.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Lemma81.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "b3b6ffb4d0bcaa6caf24fb227560630fd15941fb4ae8387b77d4abe8606692b1",
+      "imports": [
+        "MinkowskiContent.Coarse.ScalingTilt",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Boundary.Lemma51",
+        "MinkowskiContent.Scale.FieldMoments",
+        "MinkowskiContent.Scale.Moments",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Neighbour.Lemma81",
+        "MinkowskiContent.Positivity.FreeCore",
+        "MinkowskiContent.Identify.Indep",
+        "CriticalCase.MK.Params.Boundary"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Coarse.ScalingTilt",
+        "MinkowskiContent.Cube.Scaling",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Boundary.Lemma51",
+        "MinkowskiContent.Scale.FieldMoments",
+        "MinkowskiContent.Scale.Moments",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Neighbour.Lemma81",
+        "MinkowskiContent.Positivity.FreeCore",
+        "MinkowskiContent.Identify.Indep",
+        "CriticalCase.MK.Params.Boundary"
+      ],
+      "bytes": 107305
+    },
+    "CriticalCase.MK.Crit.Lemma81Plug": {
+      "path": "CriticalCase/MK/Crit/Lemma81Plug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Lemma81Plug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e3a06b3789fe6af984e3c31fed8fdad0e2d666a084f644da87466d01dc61b8a6",
+      "imports": [
+        "CriticalCase.MK.Crit.Lemma81Side",
+        "CriticalCase.MK.Crit.BToll",
+        "CriticalCase.MK.Crit.FracPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Lemma81Side",
+        "CriticalCase.MK.Crit.BToll",
+        "CriticalCase.MK.Crit.FracPlug"
+      ],
+      "bytes": 2560
+    },
+    "CriticalCase.MK.Crit.Lemma81Side": {
+      "path": "CriticalCase/MK/Crit/Lemma81Side.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Lemma81Side.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "e2601f98a221ad1396425cb83f7b02d10c33734d61518b125eae218da4b69f2a",
+      "imports": [
+        "CriticalCase.MK.Crit.Lemma81"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Lemma81"
+      ],
+      "bytes": 37813
+    },
+    "CriticalCase.MK.Crit.OscTilt": {
+      "path": "CriticalCase/MK/Crit/OscTilt.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/OscTilt.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a4cc7b81172bf516906dba81455a9f3a97fb2e685f5110a25af639393b587559",
+      "imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection",
+        "Mathlib.Probability.BrownianMotion.Basic"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Filtration.Brownian",
+        "MinkowskiContent.Killed.Reflection"
+      ],
+      "bytes": 36210
+    },
+    "CriticalCase.MK.Crit.Prop92": {
+      "path": "CriticalCase/MK/Crit/Prop92.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Prop92.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a5eac80479f9c17d1599fec17a7f02cda5398f7f9cb09458c90dae5fe7606316",
+      "imports": [
+        "CriticalCase.MK.Params.Boundary",
+        "MinkowskiContent.Toll.Measurable",
+        "MinkowskiContent.Toll.CapMoment",
+        "MinkowskiContent.Prop92.Lip",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Scale.Shrink"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Params.Boundary",
+        "MinkowskiContent.Toll.Measurable",
+        "MinkowskiContent.Toll.CapMoment",
+        "MinkowskiContent.Prop92.Lip",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Scale.Shrink"
+      ],
+      "bytes": 76224
+    },
+    "CriticalCase.MK.Crit.Shrink": {
+      "path": "CriticalCase/MK/Crit/Shrink.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Shrink.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "2d35c49f5204b25bfa86cd4704c09bdb2bbbd848a52ccf291c401306bf141d0a",
+      "imports": [
+        "CriticalCase.MK.Crit.Good",
+        "CriticalCase.MK.Crit.Tree",
+        "CriticalCase.MK.Crit.OscTilt",
+        "CriticalCase.MK.Cube.Interfaces",
+        "CriticalCase.Chaos.Barrier",
+        "CriticalCase.Chaos.Version",
+        "MinkowskiContent.Killed.Reflection"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Good",
+        "CriticalCase.MK.Crit.Tree",
+        "CriticalCase.MK.Crit.OscTilt",
+        "CriticalCase.MK.Cube.Interfaces",
+        "CriticalCase.Chaos.Barrier",
+        "CriticalCase.Chaos.Version",
+        "MinkowskiContent.Killed.Reflection"
+      ],
+      "bytes": 77506
+    },
+    "CriticalCase.MK.Crit.ShrinkPlug": {
+      "path": "CriticalCase/MK/Crit/ShrinkPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/ShrinkPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "8ae76c1fb07565111b3d5f9fe8d6c66c055e582b45a69e44e7a994b74ead96c8",
+      "imports": [
+        "CriticalCase.MK.Crit.Shrink",
+        "CriticalCase.MK.Crit.TreePlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.MK.Gauss.Comparison"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Shrink",
+        "CriticalCase.MK.Crit.TreePlug",
+        "CriticalCase.Chaos.BarrierPlug",
+        "CriticalCase.MK.Gauss.Comparison"
+      ],
+      "bytes": 1443
+    },
+    "CriticalCase.MK.Crit.Tree": {
+      "path": "CriticalCase/MK/Crit/Tree.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Tree.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ed00838bdc5dca5c2e9fbae0735671611d0f46d56d4d9a5e98037f8e82b53663",
+      "imports": [
+        "CriticalCase.MK.Crit.Good",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Moments.Scale"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Good",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Moments.Scale"
+      ],
+      "bytes": 82827
+    },
+    "CriticalCase.MK.Crit.TreePlug": {
+      "path": "CriticalCase/MK/Crit/TreePlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/TreePlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "6cc75bb4ca7df4df32ebb3cf1e8f7f03f1e93521c19f43a87ce5e7737483a290",
+      "imports": [
+        "CriticalCase.MK.Crit.Tree",
+        "CriticalCase.MK.Crit.GreenPlug",
+        "CriticalCase.MK.Params.Boundary",
+        "CriticalCase.Chaos.Version"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Tree",
+        "CriticalCase.MK.Crit.GreenPlug",
+        "CriticalCase.MK.Params.Boundary",
+        "CriticalCase.Chaos.Version"
+      ],
+      "bytes": 1790
+    },
+    "CriticalCase.MK.Crit.Trimmed": {
+      "path": "CriticalCase/MK/Crit/Trimmed.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Crit/Trimmed.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "24ab2cdd9ade6a3ecf0da97a61db93bcf7a8f348a1fe0544adfd6af5664d28a4",
+      "imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Positivity.FreeCore",
+        "MinkowskiContent.Boundary.Chain",
+        "Mathlib.MeasureTheory.Measure.Count",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Crit.Defs",
+        "MinkowskiContent.Positivity.FreeCore",
+        "MinkowskiContent.Boundary.Chain"
+      ],
+      "bytes": 48300
+    },
+    "CriticalCase.MK.Cube.Average": {
+      "path": "CriticalCase/MK/Cube/Average.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Average.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "257c1d273f1baa363a6fbfa144b743bc9a6904f6ac67f69a59d370eed7102057",
+      "imports": [
+        "CriticalCase.MK.Cube.Interfaces"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Interfaces"
+      ],
+      "bytes": 6162
+    },
+    "CriticalCase.MK.Cube.Cubes": {
+      "path": "CriticalCase/MK/Cube/Cubes.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Cubes.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "acc7907db310644b57123a5e318dfcefeaf1b891b6b74f22aaff708d97eae72f",
+      "imports": [
+        "CriticalCase.MK.Cube.Limit"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Limit"
+      ],
+      "bytes": 7949
+    },
+    "CriticalCase.MK.Cube.Final": {
+      "path": "CriticalCase/MK/Cube/Final.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Final.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "61cacaa5d3aaa0205ac062b29d482df6fe313f338de9e7a96fea8f6de708d9f7",
+      "imports": [
+        "CriticalCase.MK.Cube.Single",
+        "CriticalCase.MK.Positivity.Compare"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Single",
+        "CriticalCase.MK.Positivity.Compare"
+      ],
+      "bytes": 16478
+    },
+    "CriticalCase.MK.Cube.Interfaces": {
+      "path": "CriticalCase/MK/Cube/Interfaces.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Interfaces.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "835f17e34846f654e8c024b48f9742f538217c6377c1351cfce695f6e9f3d83a",
+      "imports": [
+        "MinkowskiContent.Positivity.Main",
+        "MinkowskiContent.Field.Coupling",
+        "MinkowskiContent.Prop92.BToll",
+        "MinkowskiContent.Scale.Shrink",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Chaos.Barrier",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Killed.Sampled",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.CoarseOcc.Mellin",
+        "MinkowskiContent.Cube.Interfaces"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Positivity.Main",
+        "MinkowskiContent.Field.Coupling",
+        "MinkowskiContent.Prop92.BToll",
+        "MinkowskiContent.Scale.Shrink",
+        "MinkowskiContent.Boundary.Cubes",
+        "MinkowskiContent.Chaos.Barrier",
+        "MinkowskiContent.Coarse.Lemma31",
+        "MinkowskiContent.Killed.Sampled",
+        "MinkowskiContent.Filtration.Independence",
+        "MinkowskiContent.Field.MetricScaling",
+        "MinkowskiContent.CoarseOcc.Mellin",
+        "MinkowskiContent.Cube.Interfaces"
+      ],
+      "bytes": 7622
+    },
+    "CriticalCase.MK.Cube.Limit": {
+      "path": "CriticalCase/MK/Cube/Limit.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Limit.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "694ee099319d3155462bb36a742fae851072ae5484314b2692782fe1569b268b",
+      "imports": [
+        "CriticalCase.MK.Cube.Average"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Average"
+      ],
+      "bytes": 8901
+    },
+    "CriticalCase.MK.Cube.Single": {
+      "path": "CriticalCase/MK/Cube/Single.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Cube/Single.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "a709d5fb72158c0571c41d810572e5c8b8ebf464d6c35e9bf94c85b77d2a5a3a",
+      "imports": [
+        "CriticalCase.MK.Cube.Cubes"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Cubes"
+      ],
+      "bytes": 12962
+    },
+    "CriticalCase.MK.Filtration.HarmonicH0": {
+      "path": "CriticalCase/MK/Filtration/HarmonicH0.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Filtration/HarmonicH0.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c426df4e864444b52d02696e433f93826b77eb3631c4eeac577e7698b9aae31d",
+      "imports": [
+        "CriticalCase.Chaos.Defs",
+        "MinkowskiContent.Filtration.Kernel"
+      ],
+      "local_imports": [
+        "CriticalCase.Chaos.Defs",
+        "MinkowskiContent.Filtration.Kernel"
+      ],
+      "bytes": 16568
+    },
+    "CriticalCase.MK.Final.Chain": {
+      "path": "CriticalCase/MK/Final/Chain.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Final/Chain.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f74c4dfae2ad9dbec9d22a0556c0d22b0a22bb777a1a868e2a648453f814d700",
+      "imports": [
+        "CriticalCase.MK.Cube.Final",
+        "CriticalCase.Chaos.Defs"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Cube.Final",
+        "CriticalCase.Chaos.Defs"
+      ],
+      "bytes": 13549
+    },
+    "CriticalCase.MK.Gauss.Chaining": {
+      "path": "CriticalCase/MK/Gauss/Chaining.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Gauss/Chaining.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ed1f80ad23c2edb804991e30f434b64ad499d322433489d7e0f36fb1dce6ae70",
+      "imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Order.Interval.Finset.Defs",
+        "Mathlib.Topology.Instances.ENNReal.Lemmas"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.Rd"
+      ],
+      "bytes": 16863
+    },
+    "CriticalCase.MK.Gauss.Comparison": {
+      "path": "CriticalCase/MK/Gauss/Comparison.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Gauss/Comparison.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f6b1f6e850956d7f701355442619124fc5a3225b666763a36827c19d6dd06573",
+      "imports": [
+        "CriticalCase.MK.Gauss.Chaining",
+        "CriticalCase.MK.Gauss.Tilt",
+        "Mathlib.Probability.BrownianMotion.Basic"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Gauss.Chaining",
+        "CriticalCase.MK.Gauss.Tilt"
+      ],
+      "bytes": 51374
+    },
+    "CriticalCase.MK.Gauss.Tilt": {
+      "path": "CriticalCase/MK/Gauss/Tilt.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Gauss/Tilt.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "3cbbd09d690fdfa929ced9862056b8e7ae6a232684a28f8f06a6ecd4d037ac11",
+      "imports": [
+        "LBMHigherDim.GMC.L1Phase.Tilt",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities"
+      ],
+      "local_imports": [
+        "LBMHigherDim.GMC.L1Phase.Tilt"
+      ],
+      "bytes": 24619
+    },
+    "CriticalCase.MK.Killed.Defs": {
+      "path": "CriticalCase/MK/Killed/Defs.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Killed/Defs.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ceb988f300a1ce29281f7b4f2662fd847934a63b7818a33ffa26226deae3ed93",
+      "imports": [
+        "MinkowskiContent.Killed.Defs"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Killed.Defs"
+      ],
+      "bytes": 4760
+    },
+    "CriticalCase.MK.Killed.Lemma111": {
+      "path": "CriticalCase/MK/Killed/Lemma111.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Killed/Lemma111.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "cf194d9aa9c07f0d4a03de56c9581b09fa5ef82edacd70352e0f5b942adfcaf4",
+      "imports": [
+        "CriticalCase.MK.Killed.Sampled",
+        "MinkowskiContent.Killed.PoissonSampled"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Killed.Sampled",
+        "MinkowskiContent.Killed.PoissonSampled"
+      ],
+      "bytes": 10523
+    },
+    "CriticalCase.MK.Killed.Potential": {
+      "path": "CriticalCase/MK/Killed/Potential.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Killed/Potential.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "d99a803707e156d6d42e1426da50338ab818765e33db09a1377329b581cdfcd2",
+      "imports": [
+        "CriticalCase.MK.Killed.Defs",
+        "MinkowskiContent.Killed.Drift",
+        "MinkowskiContent.Killed.Laplace"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Killed.Defs",
+        "MinkowskiContent.Killed.Drift",
+        "MinkowskiContent.Killed.Laplace"
+      ],
+      "bytes": 12098
+    },
+    "CriticalCase.MK.Killed.Sampled": {
+      "path": "CriticalCase/MK/Killed/Sampled.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Killed/Sampled.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "6020ba82df4732582907a20a3304e5802d8cfd608e936288fcdba5f72b2c35b3",
+      "imports": [
+        "CriticalCase.MK.Killed.Potential",
+        "MinkowskiContent.Killed.Sampled",
+        "MinkowskiContent.Killed.Green"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Killed.Potential",
+        "MinkowskiContent.Killed.Sampled",
+        "MinkowskiContent.Killed.Green"
+      ],
+      "bytes": 14610
+    },
+    "CriticalCase.MK.Occupation.Centering": {
+      "path": "CriticalCase/MK/Occupation/Centering.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/Centering.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ab740db7e501b9f2b5ec4d45a25a3032785cf26c100eef5614ad17822c1a066b",
+      "imports": [
+        "MinkowskiContent.Occupation.Centering"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Occupation.Centering"
+      ],
+      "bytes": 19049
+    },
+    "CriticalCase.MK.Occupation.Killed": {
+      "path": "CriticalCase/MK/Occupation/Killed.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/Killed.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "48363fa6acb2b3b399e4fce51296bd586d79b4e2c850b650bcdcf49656a3d93c",
+      "imports": [
+        "MinkowskiContent.Occupation.Absolute",
+        "MinkowskiContent.Killed.Laplace",
+        "MinkowskiContent.Killed.Drift"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Occupation.Absolute",
+        "MinkowskiContent.Killed.Laplace",
+        "MinkowskiContent.Killed.Drift"
+      ],
+      "bytes": 20719
+    },
+    "CriticalCase.MK.Occupation.Martingale": {
+      "path": "CriticalCase/MK/Occupation/Martingale.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/Martingale.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "ca74895ae8cfe8cb2fc0c59783affd99f82f75ce3e3fb3c1d166c49e9d8f8014",
+      "imports": [
+        "CriticalCase.MK.Occupation.Potential"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Occupation.Potential"
+      ],
+      "bytes": 74312
+    },
+    "CriticalCase.MK.Occupation.MartingalePlug": {
+      "path": "CriticalCase/MK/Occupation/MartingalePlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/MartingalePlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "3294d3de35fa1323d86905cf1260afab440abe35ae1630499529e4d7c76cbe5b",
+      "imports": [
+        "CriticalCase.MK.Occupation.Martingale",
+        "CriticalCase.MK.Killed.Potential",
+        "CriticalCase.Chaos.Martingale",
+        "CriticalCase.Chaos.KilledPlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Occupation.Martingale",
+        "CriticalCase.MK.Killed.Potential",
+        "CriticalCase.Chaos.Martingale",
+        "CriticalCase.Chaos.KilledPlug"
+      ],
+      "bytes": 2610
+    },
+    "CriticalCase.MK.Occupation.Potential": {
+      "path": "CriticalCase/MK/Occupation/Potential.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/Potential.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c1f6486c719d4c2a380bbcc8575354eac4a6c1bbde1ef352e727dc65b62c4b68",
+      "imports": [
+        "CriticalCase.MK.Killed.Lemma111",
+        "CriticalCase.MK.Occupation.UnitWindow",
+        "CriticalCase.MK.Filtration.HarmonicH0",
+        "MinkowskiContent.Occupation.Martingale"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Killed.Lemma111",
+        "CriticalCase.MK.Occupation.UnitWindow",
+        "CriticalCase.MK.Filtration.HarmonicH0",
+        "MinkowskiContent.Occupation.Martingale"
+      ],
+      "bytes": 99008
+    },
+    "CriticalCase.MK.Occupation.Theorem": {
+      "path": "CriticalCase/MK/Occupation/Theorem.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/Theorem.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "c792479776dd717b9a9f2f318b6e76545c552ab22be970962ebe0fc7748e866c",
+      "imports": [
+        "CriticalCase.MK.Occupation.UnitWindow",
+        "CriticalCase.Chaos.Defs",
+        "MinkowskiContent.Occupation.Theorem"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Occupation.UnitWindow",
+        "CriticalCase.Chaos.Defs",
+        "MinkowskiContent.Occupation.Theorem"
+      ],
+      "bytes": 73740
+    },
+    "CriticalCase.MK.Occupation.TheoremPlug": {
+      "path": "CriticalCase/MK/Occupation/TheoremPlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/TheoremPlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f8789f507d73c07ae351b6ed556d759ec9107a424408dc7609412f488f115d00",
+      "imports": [
+        "CriticalCase.MK.Occupation.Theorem",
+        "CriticalCase.MK.Occupation.MartingalePlug"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Occupation.Theorem",
+        "CriticalCase.MK.Occupation.MartingalePlug"
+      ],
+      "bytes": 7264
+    },
+    "CriticalCase.MK.Occupation.UnitWindow": {
+      "path": "CriticalCase/MK/Occupation/UnitWindow.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Occupation/UnitWindow.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "8371ddb1eebf63dca5800c27d9ca22db1be64ebe4d5d4a35713cbccdea832252",
+      "imports": [
+        "CriticalCase.MK.Occupation.Killed",
+        "CriticalCase.MK.Occupation.Centering"
+      ],
+      "local_imports": [
+        "CriticalCase.MK.Occupation.Killed",
+        "CriticalCase.MK.Occupation.Centering"
+      ],
+      "bytes": 53180
+    },
+    "CriticalCase.MK.Params.Boundary": {
+      "path": "CriticalCase/MK/Params/Boundary.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Params/Boundary.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "230b364cce4668aad58515ab81fab42f37a2351c1fcc093394587451c5e87ba9",
+      "imports": [
+        "MinkowskiContent.Moments.Scale"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Moments.Scale"
+      ],
+      "bytes": 20110
+    },
+    "CriticalCase.MK.Positivity.Compare": {
+      "path": "CriticalCase/MK/Positivity/Compare.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Positivity/Compare.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "f80997be470dd0431843ef43d817be0eb870006433d18d545a0fe03a6a21e4f0",
+      "imports": [
+        "MinkowskiContent.Positivity.Compare",
+        "CriticalCase.MK.Cube.Cubes",
+        "CriticalCase.MK.Positivity.ProfChar"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Positivity.Compare",
+        "CriticalCase.MK.Cube.Cubes",
+        "CriticalCase.MK.Positivity.ProfChar"
+      ],
+      "bytes": 13542
+    },
+    "CriticalCase.MK.Positivity.ProfChar": {
+      "path": "CriticalCase/MK/Positivity/ProfChar.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/MK/Positivity/ProfChar.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "7bcc061c0b2bca502fb5df7545c5709fabf3eddbbdd731edba45b9e8f9363cbb",
+      "imports": [
+        "MinkowskiContent.Positivity.Constant",
+        "CriticalCase.MK.Cube.Interfaces"
+      ],
+      "local_imports": [
+        "MinkowskiContent.Positivity.Constant",
+        "CriticalCase.MK.Cube.Interfaces"
+      ],
+      "bytes": 20029
+    },
+    "CriticalCase.Prob.BarrierVisits": {
+      "path": "CriticalCase/Prob/BarrierVisits.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/BarrierVisits.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "b047a1e62a0dbb3fa3d649f5d277872d78132f07d35fb413c041042864d2f311",
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.Probability.Independence.Basic",
+        "Mathlib.Analysis.Complex.ExponentialBounds"
+      ],
+      "local_imports": [],
+      "bytes": 21685
+    },
+    "CriticalCase.Prob.BesselLaw": {
+      "path": "CriticalCase/Prob/BesselLaw.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/BesselLaw.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "4823239abb4b080728afcdbcfec4dc0f58f327dd7726525dcf8d6711ee8371bd",
+      "imports": [
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap",
+        "Mathlib.MeasureTheory.Constructions.Cylinders",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.Finite",
+        "BouRabeeGwynne.BrownianContinuousLaw"
+      ],
+      "local_imports": [
+        "BouRabeeGwynne.BrownianContinuousLaw"
+      ],
+      "bytes": 8145
+    },
+    "CriticalCase.Prob.ContMart": {
+      "path": "CriticalCase/Prob/ContMart.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/ContMart.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "b44eb046e3b45662117149a45a250dc669b07742df0c83c8c1200233429706cf",
+      "imports": [
+        "Mathlib.Probability.Martingale.OptionalStopping",
+        "Mathlib.Probability.Martingale.Centering",
+        "Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut",
+        "Mathlib.MeasureTheory.Function.LpSpace.Complete",
+        "Mathlib.Probability.Moments.Variance",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ],
+      "local_imports": [],
+      "bytes": 37621
+    },
+    "CriticalCase.Prob.InversePalm": {
+      "path": "CriticalCase/Prob/InversePalm.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/InversePalm.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "41e827a51a99ec1e1032670880f9ace4bc852650e0e371ff6aaf8a2054e95dc0",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.MeasureTheory.Group.LIntegral",
+        "Mathlib.MeasureTheory.Measure.Haar.Unique",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar"
+      ],
+      "local_imports": [],
+      "bytes": 18080
+    },
+    "CriticalCase.Prob.LaplaceFwdY": {
+      "path": "CriticalCase/Prob/LaplaceFwdY.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/LaplaceFwdY.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "670ed789a3ba60f532235e79529c2e299c78c8087cab1f5cddef4377e71754ee",
+      "imports": [
+        "InteractingSLE.Spec.Ito.Localize",
+        "ConformalDimension.Radial.FreshStartHitting",
+        "LBMHigherDim.DMS.Hitting",
+        "CriticalCase.CD.Radial.CritLaw"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Ito.Localize",
+        "ConformalDimension.Radial.FreshStartHitting",
+        "LBMHigherDim.DMS.Hitting",
+        "CriticalCase.CD.Radial.CritLaw"
+      ],
+      "bytes": 35336
+    },
+    "CriticalCase.Prob.Reversible": {
+      "path": "CriticalCase/Prob/Reversible.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/Reversible.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "57d77990116307f032f7903f78f66e6df47210495f483542bbe2324d0afd2863",
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.FiniteMeasureExt",
+        "Mathlib.Probability.Distributions.Exponential",
+        "Mathlib.Probability.Kernel.Invariance",
+        "BouRabeeGwynne.BrownianContinuousLaw",
+        "ConformalDimension.Radial.FreshStartHitting"
+      ],
+      "local_imports": [
+        "BouRabeeGwynne.BrownianContinuousLaw",
+        "ConformalDimension.Radial.FreshStartHitting"
+      ],
+      "bytes": 52798
+    },
+    "CriticalCase.Prob.ReversiblePlug": {
+      "path": "CriticalCase/Prob/ReversiblePlug.lean",
+      "source_path": "formalizations/critical_case/CriticalCase/Prob/ReversiblePlug.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "sha256": "fbae62f4abfb907579f3a0bd17bb375f72ba76b595f151d7f585ea71270eb3a4",
+      "imports": [
+        "CriticalCase.Prob.Reversible",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "local_imports": [
+        "CriticalCase.Prob.Reversible",
+        "CriticalCase.Prob.LaplaceFwdY"
+      ],
+      "bytes": 5513
+    },
+    "CriticalCase": {
+      "path": "CriticalCase.lean",
+      "source_commit": "cd70979aca55623771ce4ca05de94be28eebe560",
+      "release_transform": "library root written for this release",
+      "sha256": "698b02964860b77b38ef9274dfaf59f0941e036706281f6ff881281b8642205c",
+      "imports": [
+        "CriticalCase.Frozen.MK.Theorem11Crit",
+        "CriticalCase.Frozen.CD.Theorem12Crit"
+      ],
+      "local_imports": [
+        "CriticalCase.Frozen.MK.Theorem11Crit",
+        "CriticalCase.Frozen.CD.Theorem12Crit"
+      ],
+      "bytes": 1201
     }
   }
 }

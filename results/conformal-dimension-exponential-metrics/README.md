@@ -1,7 +1,8 @@
 # Conformal dimension of subcritical exponential metrics
 
 > **Subcritical case only.** This release formalizes the paper in the subcritical case 0 < γ < √(2d). The critical case
-> γ = √(2d) will be added later.
+> γ = √(2d) (Theorem 1.2) is formalized in the [critical-case release](../critical-case/), conditionally on the existence
+> of the continuous critical metric, which is not constructed in Lean.
 
 Lean formalization of **Theorem 1.2, Corollary 1.3 and the planar part of Corollary 1.4** of *Conformal dimension of subcritical and critical
 exponential metrics* (PDF of 23 November 2026, 32 pages; SHA-256
@@ -53,7 +54,7 @@ The field, the strong and weak metric classes and the planar LQG metric are the 
 (`IsWholeSpaceLGF`, `IsStrongExpMetric`, `IsWeakExpMetric`, `LQGMetric.IsStrongLQGMetric`,
 `LQGMetric.IsWeakLQGMetric`, `LQGMetric.IsWholePlaneGFF`); they are not redefined here.
 
-**Not covered.** The critical case γ = √(2d). The sentence of Corollary 1.4 about the γ-LQG sphere: its proof in the
+**Not covered.** The critical case γ = √(2d) (Theorem 1.2 there is in the [critical-case release](../critical-case/)). The sentence of Corollary 1.4 about the γ-LQG sphere: its proof in the
 paper is a sketch based on the three-insertion representation of the sphere, whose objects are not available in Lean.
 
 **Stronger than printed.** Theorem 1.2 holds for every strong metric at (ξ, d/γ + γ/2) and every ξ > 0; the relation

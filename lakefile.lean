@@ -43,3 +43,4 @@ lean_lib ConformalDimension
 lean_lib MinkowskiContent
 lean_lib PositiveQMetric
 lean_lib SmallParameterAllDim
+lean_lib CriticalCase

@@ -1,7 +1,8 @@
 # Almost sure Minkowski content of subcritical exponential metrics
 
 > **Subcritical case only.** This release formalizes the paper in the subcritical case 0 < γ < √(2d). The critical case
-> γ = √(2d) will be added later.
+> γ = √(2d) (Theorem 1.1 with the critical derivative measure) is formalized in the [critical-case release](../critical-case/),
+> conditionally on the existence of the continuous critical metric, which is not constructed in Lean.
 
 Lean formalization of **Theorem 1.1** of *Almost sure Minkowski content for subcritical and critical exponential metrics
 in every dimension* (PDF of 23 November 2026, 40 pages; SHA-256
@@ -61,7 +62,7 @@ function of the field. On the white-noise space, where the normalized field is X
 the canonical chaos equals c_K e^{γF} M_X with a deterministic c_K ∈ (0, ∞) (`Identify.canonGMC_hbar_eq`,
 `Identify.cK_pos`), so the constant of `theorem11` is c = c_*/c_K, as in the paper.
 
-**Not covered.** The critical case γ = √(2d), with its derivative measure.
+**Not covered.** The critical case γ = √(2d), with its derivative measure (in the [critical-case release](../critical-case/)).
 
 **Stronger than printed.** The open-ball limit holds for every bounded Borel continuity set; the paper states it on
 compact sets. Every ξ > 0 is allowed, with no relation between Q_d(ξ) and Q.
