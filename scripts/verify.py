@@ -9,7 +9,7 @@ Default: rebuild all project modules into a separate output directory.
 The certificate runs alone after all modules, with a memory limit of 12288 MB (-M12288); each
 module is compiled with -M8192, and a module that stops at that limit is compiled once more, alone, with -M12288.
 Each module has 1800 seconds.
-After all modules, the focused certificates of the results run one at a time (RELEASE_AUDITS lists those added on
+After all modules, the focused certificates of the results run one at a time (RELEASE_AUDITS lists those added since
 11 December 2026), then Certificate.lean.
 Mathlib and its pinned dependencies must already be available: `lake exe cache get`.
 """
@@ -25,8 +25,9 @@ RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.l
   ('ParameterizedWalk.Check','results/parameterized-walk/Check.lean','PARAMETERIZED_WALK_AUDIT'),
   ('ConformalDimension.Check','results/conformal-dimension-exponential-metrics/Check.lean','CONFORMAL_DIMENSION_AUDIT'),
   ('MinkowskiContent.Check','results/minkowski-content/Check.lean','MINKOWSKI_CONTENT_AUDIT'),
-  ('PositiveQMetric.Check','results/positive-q-metric/Check.lean','POSITIVE_Q_METRIC_AUDIT')]
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric']
+  ('PositiveQMetric.Check','results/positive-q-metric/Check.lean','POSITIVE_Q_METRIC_AUDIT'),
+  ('SmallParameterAllDim.Check','results/small-parameter-every-dimension/Check.lean','SMALL_PARAMETER_ALL_DIM_AUDIT')]
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):

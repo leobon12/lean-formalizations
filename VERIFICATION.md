@@ -738,3 +738,69 @@ lake build PositiveQMetric
 lake env lean results/positive-q-metric/Check.lean
 lake env leanchecker --fresh PositiveQMetric.Frozen.Theorem12
 ```
+
+## Small-parameter exponential metrics in every dimension d ≥ 2 (2026-12-13)
+
+**What was added.** `SmallParameterAllDim`: Theorems 1.1 and 1.2 and Corollary 8.2 of *Almost sure and L<sup>p</sup>
+first-order fluctuations of exponential metrics in every dimension* and Theorems A, B and C of *The transverse scale of
+small-parameter exponential geodesics*, **in full**, for every d ≥ 2, with no assumptions
+([guide](results/small-parameter-every-dimension/), with the
+[list of the papers' gaps and imprecisions](results/small-parameter-every-dimension/PAPER-FLAWS.md)).
+
+The new root is `SmallParameterAllDim`, a library root written for this release that imports the 97 frozen modules of
+`SmallParameterAllDim/Frozen/` (76 theorems and 21 definitions). Its import closure has 5,842 local modules. Of these,
+5,505 were already released (2,362 `LQGMetric`, 1,302 `HigherDimLQGMetric`, 931 `QuantumZipper`, 434
+`HigherDimLQGContinuity`, 169 `GaussianLQG`, 110 `LQGDimension`, 97 `HigherDimLFPP`, 78 `SmallGammaGeodesics`, 21
+`ConformalDimension`, 1 `PositiveQMetric`) and are unchanged, so the export adds 337 files without changing any
+previously released file. The 336 library files are copied byte-for-byte from source commit
+`6aff6072950b85de21ecfc780c6cfe3aa7c3d0a4` (the commit of the final kernel replay). The development's unused routes,
+which no frozen module imports, are not included.
+
+Against the development build, 5,504 of the 5,505 released dependencies are byte-identical. The other,
+`ConformalDimension.Inputs.Dim2.Proper`, differs in one comment line and is token-identical with comments removed. No
+vendored `BrownianMotion` module is in the closure. Lean and all dependency revisions match the existing release. The
+lakefile gains `lean_lib SmallParameterAllDim`, the manifest one root. `scripts/verify.py` compiles the focused
+certificate `results/small-parameter-every-dimension/Check.lean` after the existing ones (`RELEASE_AUDITS`), with the
+certificate memory limit (`-M12288`), and requires its whole-declaration audit to finish. As in the previous releases,
+the theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed: the added
+modules fit in the remaining capacity of its six chained build jobs (see below).
+
+**Checks before export (development records).**
+- **Frozen statements.** F's statements were audited against the paper by two independent audits and a confirmation,
+  G's likewise; all 97 were frozen on 12 December 2026. A guard checked at every later step that no frozen statement and
+  none of the 67 pinned inputs changed.
+- **Seals.** All 76 frozen theorems are sealed with two keys: only the body changed (`by exact` the provider), the
+  statement hash is unchanged, `propext`, `Classical.choice`, `Quot.sound` only; independent second-key audits of the
+  route and of the seal's mechanics, in five batches.
+- **Kernel replay from an empty environment**, on the Lean sources exported here:
+  `lake env leanchecker --fresh SmallParameterAllDim.FrozenAll`, a development module importing exactly the 97 frozen
+  modules, the same imports as the release root (exit 0, 47 min, 12 December 2026).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 25,574 files (`scripts/verify.py --scan-only`).
+- **Fresh compile:** in the staged clone, the whole import closure of `SmallParameterAllDim` (5,842 modules) was compiled
+  from the exported files with the verifier's per-module command (`lean -j1 -M8192`, and `-M12288` alone for a module
+  that stops at that limit), without lake. No errors, no `sorry`. No module stopped at `-M8192`, so none needed the
+  retry at `-M12288`. The peak was 7.8 GB (`LQGMetric.Papers.CONF.S3D114T3`, 118 seconds); among the new modules
+  6.1 GB (`SmallParameterAllDim.G.Path.Lemma81`, 79 seconds). The 5,842 modules took 8.7 compiler-hours (68 minutes on
+  eight cores), the 337 new ones 62 compiler-minutes.
+- **Focused certificate:** `results/small-parameter-every-dimension/Check.lean`, compiled at `-M12288` against that
+  build, **passed**. All 76 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. The
+  whole-declaration audit covered 81,131 project declarations (168,950 reachable), with the three standard axioms only.
+  Peak memory was 6.7 GB (39 seconds).
+- **Combined certificate:** `Certificate.lean` and every module of its import closure are byte-identical to the previous
+  release, on whose staged tree it passed at `-M12288`; no `SmallParameterAllDim` module is in that closure. It was not
+  compiled again here.
+- **Public workflow:** it performs the fresh rebuild of all 25,574 modules, the eleven focused certificates and the
+  combined certificate. The new library adds 337 modules, about one compiler-hour (an estimated half hour on the two
+  CI compilers), none of which needs the alone retry. The last full run compiled all 25,237 previous modules within the
+  first four of the six build jobs (the fourth needed 137 of its 270 minutes), so six build jobs remain enough.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build SmallParameterAllDim
+lake env lean results/small-parameter-every-dimension/Check.lean
+lake env leanchecker --fresh SmallParameterAllDim
+```
