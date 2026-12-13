@@ -960,3 +960,49 @@ lake env lean results/local-measure-nonexistence/Check.lean
 lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.RepIndep
 lake env leanchecker --fresh LocalMeasureNonexistence.Frozen.Theorem12
 ```
+
+## The small-disorder constant of whole-space LFPP in every dimension d ≥ 2 (2026-12-13)
+
+**What was added.** `LFPPSmallDisorder`: Theorem 1.1 of *The small-disorder constant for exponential metrics of the whole-space
+log-correlated field*, **in full**, for every d ≥ 2, with no assumptions ([guide](results/lfpp-small-disorder/), with the
+[list of the paper's gaps and imprecisions](results/lfpp-small-disorder/PAPER-FLAWS.md)).
+
+The new root is `LFPPSmallDisorder`, a library root written for this release that imports the frozen theorem module (which
+imports its provider). Its import closure has 511 local modules. Of these, 435 were already released (152 `HigherDimLFPP`, 110
+`HigherDimLQGMetric`, 65 `LQGMetric`, 59 `QuantumZipper`, 47 `LQGDimension`, 2 `GaussianLQG`) and are unchanged, so the export
+adds 77 files without changing any previously released file. The 76 library files are copied byte-for-byte from source commit
+`ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a` (the commit of the seal and of the kernel replay). The development's superseded and
+unused modules, which the frozen module does not import, are not included.
+
+Against the development build, all 435 released dependencies are byte-identical. No vendored `BrownianMotion` module is in the
+closure. Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains `lean_lib LFPPSmallDisorder`,
+the manifest one root. `scripts/verify.py` compiles the focused certificate `results/lfpp-small-disorder/Check.lean` after the
+existing ones (`RELEASE_AUDITS`). As in the previous releases, the theorem is not imported by `Certificate.lean`, which is
+unchanged, and the workflow is not changed (77 modules; two numerical certificates evaluated by `decide +kernel` take a few
+seconds each).
+
+**Checks before export (development records).**
+- **Frozen statement.** Two statement audits; the author approved the exact Lean code on 12 December 2026, before any proof work.
+  A guard checked at every later step that the frozen statement and none of the 25 pinned inputs changed.
+- **Seal.** Two keys: only the body changed (`by exact` the provider), the statement hash is unchanged, `propext`,
+  `Classical.choice`, `Quot.sound` only; an independent refute-first second-key audit (closure of 77,991 constants).
+- **Kernel replay from an empty environment:** `lake env leanchecker --fresh LFPPSmallDisorder.Frozen.Theorem11` (exit 0,
+  13 December 2026).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 25,847 files (`scripts/verify.py --scan-only`).
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` or heartbeat option in the 77 files
+  (two finite `maxRecDepth` options in the certificate files); no private paths, machine names or e-mail addresses.
+- **Focused certificate:** `results/lfpp-small-disorder/Check.lean`, compiled against the development build (whose files are
+  byte-identical to the export), **passed**. All axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. The
+  whole-declaration audit covered 15,688 project declarations (92,208 reachable), with the three standard axioms only.
+- **Fresh compile:** not repeated on the staged tree; the public workflow compiles the 77 new modules from the exported files.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build LFPPSmallDisorder
+lake env lean results/lfpp-small-disorder/Check.lean
+lake env leanchecker --fresh LFPPSmallDisorder.Frozen.Theorem11
+```

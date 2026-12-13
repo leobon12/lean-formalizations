@@ -45,3 +45,4 @@ lean_lib PositiveQMetric
 lean_lib SmallParameterAllDim
 lean_lib CriticalCase
 lean_lib LocalMeasureNonexistence
+lean_lib LFPPSmallDisorder

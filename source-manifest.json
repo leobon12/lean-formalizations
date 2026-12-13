@@ -297,7 +297,8 @@
     "PositiveQMetric",
     "SmallParameterAllDim",
     "CriticalCase",
-    "LocalMeasureNonexistence"
+    "LocalMeasureNonexistence",
+    "LFPPSmallDisorder"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -434772,6 +434773,1434 @@
         "LocalMeasureNonexistence.Frozen.RepIndep"
       ],
       "bytes": 1151
+    },
+    "LFPPSmallDisorder.Assembly.Theorem11": {
+      "path": "LFPPSmallDisorder/Assembly/Theorem11.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Assembly/Theorem11.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "28aac7690422835bf9e4646b7170a03afc6090cf0aa822d7c896e043769090c4",
+      "imports": [
+        "LFPPSmallDisorder.S1.Main",
+        "LFPPSmallDisorder.Bridge.MedianExponent",
+        "LFPPSmallDisorder.Lower.KappaTwo",
+        "HigherDimLFPP.Frozen.DimensionComparison",
+        "HigherDimLFPP.Var.Theorem11",
+        "HigherDimLFPP.Var.PSD"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.S1.Main",
+        "LFPPSmallDisorder.Bridge.MedianExponent",
+        "LFPPSmallDisorder.Lower.KappaTwo",
+        "HigherDimLFPP.Frozen.DimensionComparison",
+        "HigherDimLFPP.Var.Theorem11",
+        "HigherDimLFPP.Var.PSD"
+      ],
+      "bytes": 10205
+    },
+    "LFPPSmallDisorder.Asym.Embedding": {
+      "path": "LFPPSmallDisorder/Asym/Embedding.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/Embedding.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "ccfcba3fcb9808604e091519a77caff5e57be4f7ef493b6c7544e294cf329058",
+      "imports": [
+        "LFPPSmallDisorder.Asym.Nodal",
+        "LFPPSmallDisorder.Asym.Evaluation",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "HigherDimLFPP.Var.Ag"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Asym.Nodal",
+        "LFPPSmallDisorder.Asym.Evaluation",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "HigherDimLFPP.Var.Ag"
+      ],
+      "bytes": 41342
+    },
+    "LFPPSmallDisorder.Asym.Evaluation": {
+      "path": "LFPPSmallDisorder/Asym/Evaluation.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/Evaluation.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "1040a8a2a1cc3543429ba28c938746fd592d92d86e480a4283be59611b12e5ce",
+      "imports": [
+        "LFPPSmallDisorder.Asym.ResolventLower",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Asym.ResolventLower"
+      ],
+      "bytes": 33905
+    },
+    "LFPPSmallDisorder.Asym.Nodal": {
+      "path": "LFPPSmallDisorder/Asym/Nodal.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/Nodal.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "9c1768399dfe31f59dc87170f9818dd21e3ddac93c80093bcf756cc6558de10b",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Nodal",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.S1.Split",
+        "LFPPSmallDisorder.Profile.PSD",
+        "HigherDimLFPP.Var.Basic",
+        "HigherDimLFPP.Var.Scaling",
+        "HigherDimLFPP.Var.Theorem11",
+        "HigherDimLFPP.Var.PSD",
+        "HigherDimLFPP.Var.Subadditive",
+        "LQGDimension.Gaussian.MaxInequality",
+        "LQGDimension.Gaussian.Basic",
+        "LQGDimension.Gaussian.SudakovFernique",
+        "LQGDimension.Section2.Subadditive",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule",
+        "Mathlib.Analysis.InnerProductSpace.Calculus"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Nodal",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.S1.Split",
+        "LFPPSmallDisorder.Profile.PSD",
+        "HigherDimLFPP.Var.Basic",
+        "HigherDimLFPP.Var.Scaling",
+        "HigherDimLFPP.Var.Theorem11",
+        "HigherDimLFPP.Var.PSD",
+        "HigherDimLFPP.Var.Subadditive",
+        "LQGDimension.Gaussian.MaxInequality",
+        "LQGDimension.Gaussian.Basic",
+        "LQGDimension.Gaussian.SudakovFernique",
+        "LQGDimension.Section2.Subadditive"
+      ],
+      "bytes": 34001
+    },
+    "LFPPSmallDisorder.Asym.Prop41": {
+      "path": "LFPPSmallDisorder/Asym/Prop41.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/Prop41.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "6be87dec9b3658b229347ec26d92b10c60b533742dc767a7ff879bceffef3cdb",
+      "imports": [
+        "LFPPSmallDisorder.Lower.BlockPath",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Var.Coord",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Lower.BlockPath",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Var.Coord",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "bytes": 23197
+    },
+    "LFPPSmallDisorder.Asym.ResolventLower": {
+      "path": "LFPPSmallDisorder/Asym/ResolventLower.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/ResolventLower.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "d63b8a7b2d9211e24a1d5b1ef49bcef1a5692456eed161de5c7a1c3120292df8",
+      "imports": [
+        "LFPPSmallDisorder.Hess.Edge"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.Edge"
+      ],
+      "bytes": 27181
+    },
+    "LFPPSmallDisorder.Asym.Transfer": {
+      "path": "LFPPSmallDisorder/Asym/Transfer.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Asym/Transfer.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "7153c79639ae53d90db0e57bb4e0d4d6271e0929a1732d6b26309d13066bb7aa",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Asym.Prop41",
+        "LFPPSmallDisorder.Entropy.Moments"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Asym.Prop41",
+        "LFPPSmallDisorder.Entropy.Moments"
+      ],
+      "bytes": 35178
+    },
+    "LFPPSmallDisorder.Bridge.Coupling": {
+      "path": "LFPPSmallDisorder/Bridge/Coupling.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Bridge/Coupling.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "b75a05e17c587f9ba2f0be7adbc58f5640ec4f43b60a9a585a760e703abaa133",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.LGF.Normalized",
+        "HigherDimLQGMetric.Sphere.Conv",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.LGF.Normalized",
+        "HigherDimLQGMetric.Sphere.Conv",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "bytes": 5538
+    },
+    "LFPPSmallDisorder.Bridge.Difference": {
+      "path": "LFPPSmallDisorder/Bridge/Difference.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Bridge/Difference.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "9be6e1408ebde30ab723be29af312070c4d7d1c7b46051a012b590d1ea93d6d8",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.WNSplit.Vectors",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLFPP.Field.BandVec"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.WNSplit.Vectors",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLFPP.Field.BandVec"
+      ],
+      "bytes": 46380
+    },
+    "LFPPSmallDisorder.Bridge.Measurable": {
+      "path": "LFPPSmallDisorder/Bridge/Measurable.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Bridge/Measurable.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "e777fc8d00c33bf1b70ae16a09a5668fe4ce627936750c35b8bccc4551b7d8cb",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.Field.Bump",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLQGMetric.Field.Measurable",
+        "HigherDimLFPP.Paths.Measurable"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Bridge",
+        "HigherDimLQGMetric.Field.Bump",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLQGMetric.Field.Measurable",
+        "HigherDimLFPP.Paths.Measurable"
+      ],
+      "bytes": 7844
+    },
+    "LFPPSmallDisorder.Bridge.MedianExponent": {
+      "path": "LFPPSmallDisorder/Bridge/MedianExponent.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Bridge/MedianExponent.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "fd4cd2294308b5c9670e571c72d6d37be9a1d47ef1b8673524456cd29dffcea6",
+      "imports": [
+        "LFPPSmallDisorder.Bridge.SupTail",
+        "HigherDimLQGMetric.Frozen.DistExpSpec",
+        "HigherDimLQGMetric.Main.ExponentBridge",
+        "HigherDimLFPP.Frozen.MainTheorem",
+        "HigherDimLFPP.Frozen.FieldExists",
+        "HigherDimLFPP.Exist.Quantile",
+        "GaussianLQG.Probability.Medians"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Bridge.SupTail",
+        "HigherDimLQGMetric.Frozen.DistExpSpec",
+        "HigherDimLQGMetric.Main.ExponentBridge",
+        "HigherDimLFPP.Frozen.MainTheorem",
+        "HigherDimLFPP.Frozen.FieldExists",
+        "HigherDimLFPP.Exist.Quantile",
+        "GaussianLQG.Probability.Medians"
+      ],
+      "bytes": 22873
+    },
+    "LFPPSmallDisorder.Bridge.SupTail": {
+      "path": "LFPPSmallDisorder/Bridge/SupTail.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Bridge/SupTail.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "41b1a5432fce6dedb9d0bb6cac48609d683fd33fd02bd6de691844a78e6a721d",
+      "imports": [
+        "LFPPSmallDisorder.Bridge.Difference",
+        "LFPPSmallDisorder.Bridge.Coupling",
+        "LFPPSmallDisorder.Bridge.Measurable",
+        "HigherDimLQGMetric.KernelIndep.GenericSup",
+        "HigherDimLQGMetric.KernelIndep.Asymptotic",
+        "HigherDimLQGMetric.KernelIndep.KernelIndep"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Bridge.Difference",
+        "LFPPSmallDisorder.Bridge.Coupling",
+        "LFPPSmallDisorder.Bridge.Measurable",
+        "HigherDimLQGMetric.KernelIndep.GenericSup",
+        "HigherDimLQGMetric.KernelIndep.Asymptotic",
+        "HigherDimLQGMetric.KernelIndep.KernelIndep"
+      ],
+      "bytes": 17485
+    },
+    "LFPPSmallDisorder.Cycle.Resolvent": {
+      "path": "LFPPSmallDisorder/Cycle/Resolvent.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Cycle/Resolvent.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "425e905b7ea58e53d50f5ba319162e905a18ed3044e3e87fa7f832232511678d",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Cycle",
+        "Mathlib.Analysis.Matrix.Spectrum",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.Convex.Deriv"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Cycle"
+      ],
+      "bytes": 28166
+    },
+    "LFPPSmallDisorder.Defs.Action": {
+      "path": "LFPPSmallDisorder/Defs/Action.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Action.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "98ed424cfec3ae867dd3dadee17968bd94a1d774459fb495b8332abf0c071e71",
+      "imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "LQGDimension.Statement.Defs",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Data.EReal.Operations"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "LQGDimension.Statement.Defs"
+      ],
+      "bytes": 2055
+    },
+    "LFPPSmallDisorder.Defs.Bridge": {
+      "path": "LFPPSmallDisorder/Defs/Bridge.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Bridge.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "124dcf715574b6f4b0e7f89c9da1d423b32dcc5cf837de6077f8ecff3c7a380c",
+      "imports": [
+        "HigherDimLQGMetric.Frozen.TestRd",
+        "HigherDimLQGMetric.Frozen.DistRd",
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.TestAffinePull",
+        "HigherDimLQGMetric.LGF.Exists",
+        "HigherDimLFPP.Frozen.WN",
+        "HigherDimLFPP.Frozen.IsWhiteNoise",
+        "LQGDimension.Existence.AssemblyAux1"
+      ],
+      "local_imports": [
+        "HigherDimLQGMetric.Frozen.TestRd",
+        "HigherDimLQGMetric.Frozen.DistRd",
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.TestAffinePull",
+        "HigherDimLQGMetric.LGF.Exists",
+        "HigherDimLFPP.Frozen.WN",
+        "HigherDimLFPP.Frozen.IsWhiteNoise",
+        "LQGDimension.Existence.AssemblyAux1"
+      ],
+      "bytes": 1942
+    },
+    "LFPPSmallDisorder.Defs.Cycle": {
+      "path": "LFPPSmallDisorder/Defs/Cycle.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Cycle.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "65306297a2d86986abaad257fffcbd13c21fa95e3310631bca74c6f4458b3ded",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Logic.Equiv.Fin.Rotate",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.Order.Archimedean.Real.Basic"
+      ],
+      "local_imports": [],
+      "bytes": 1980
+    },
+    "LFPPSmallDisorder.Defs.Guerra": {
+      "path": "LFPPSmallDisorder/Defs/Guerra.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Guerra.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "f22b2db853702c310ff0d07fe50b845c00cf104bc6a84cdcb7e9f0e5197fe0bb",
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+        "Mathlib.Logic.Equiv.Fin.Rotate",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+      ],
+      "local_imports": [],
+      "bytes": 2097
+    },
+    "LFPPSmallDisorder.Defs.Hess": {
+      "path": "LFPPSmallDisorder/Defs/Hess.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Hess.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "97b7f5a6c84474e78634933811c205eafbda333170324d66f06d0c1eeacafca8",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Cycle",
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.LinearAlgebra.Dimension.Finrank",
+        "Mathlib.LinearAlgebra.Matrix.DotProduct"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Cycle"
+      ],
+      "bytes": 2170
+    },
+    "LFPPSmallDisorder.Defs.Lower": {
+      "path": "LFPPSmallDisorder/Defs/Lower.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Lower.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "b39f3f5c50ebee724471084c5180f306647c69a97e3a62248cc2ad2be39b102a",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "HigherDimLFPP.Frozen.Vg",
+        "HigherDimLFPP.Frozen.GCov",
+        "HigherDimLFPP.Frozen.Energy",
+        "LQGDimension.Statement.Defs",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Topology.Algebra.InfiniteSum.Real"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "HigherDimLFPP.Frozen.Vg",
+        "HigherDimLFPP.Frozen.GCov",
+        "HigherDimLFPP.Frozen.Energy",
+        "LQGDimension.Statement.Defs"
+      ],
+      "bytes": 3190
+    },
+    "LFPPSmallDisorder.Defs.Nodal": {
+      "path": "LFPPSmallDisorder/Defs/Nodal.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Nodal.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "14ee3ce5fb502d9af2130509f13e79d84c0cb1969b33bbed3f99cc8fe34e09e0",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "HigherDimLFPP.Frozen.Vg",
+        "HigherDimLFPP.Frozen.Energy",
+        "LQGDimension.Statement.Defs",
+        "Mathlib.Data.EReal.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "HigherDimLFPP.Frozen.Vg",
+        "HigherDimLFPP.Frozen.Energy",
+        "LQGDimension.Statement.Defs"
+      ],
+      "bytes": 1360
+    },
+    "LFPPSmallDisorder.Defs.Parisi": {
+      "path": "LFPPSmallDisorder/Defs/Parisi.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Parisi.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "c503e5e82206bbbbe42404898873f62c32d3a267965f84f4061b031a612bf83f",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Cycle",
+        "Mathlib.Analysis.Calculus.Deriv.Basic",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Cycle"
+      ],
+      "bytes": 3538
+    },
+    "LFPPSmallDisorder.Defs.Periodic": {
+      "path": "LFPPSmallDisorder/Defs/Periodic.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Periodic.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "a39a21e0db2958edd2d2fe8318d91033b78e54751c4ad91404bc17de9c3784f4",
+      "imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Logic.Equiv.Fin.Rotate"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.Rd"
+      ],
+      "bytes": 2088
+    },
+    "LFPPSmallDisorder.Defs.Profile": {
+      "path": "LFPPSmallDisorder/Defs/Profile.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Defs/Profile.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "fed93f410c7516a5c6e9e5e2f8bb4fee26341b79f06f6a7929dd797aafca20ab",
+      "imports": [
+        "HigherDimLFPP.Frozen.Rd",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Analysis.Calculus.ContDiff.Defs",
+        "Mathlib.Analysis.Convex.Function"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.Rd"
+      ],
+      "bytes": 2385
+    },
+    "LFPPSmallDisorder.Entropy.Modulus": {
+      "path": "LFPPSmallDisorder/Entropy/Modulus.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Entropy/Modulus.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "9e45a238a326bd19fca13b0e0758d1ff44d2c68f3d4aef3a789609dc2aa8a583",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "LFPPSmallDisorder.Entropy.Packing",
+        "HigherDimLFPP.Var.EnergyBall",
+        "HigherDimLFPP.Var.Lemma22Family",
+        "LQGDimension.Section2.Lemma23Aux",
+        "LQGDimension.Gaussian.Concentration",
+        "Mathlib.Analysis.Complex.ExponentialBounds"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "LFPPSmallDisorder.Entropy.Packing",
+        "HigherDimLFPP.Var.EnergyBall",
+        "HigherDimLFPP.Var.Lemma22Family",
+        "LQGDimension.Section2.Lemma23Aux",
+        "LQGDimension.Gaussian.Concentration"
+      ],
+      "bytes": 35519
+    },
+    "LFPPSmallDisorder.Entropy.Moments": {
+      "path": "LFPPSmallDisorder/Entropy/Moments.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Entropy/Moments.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "1343ff78b8297b9e026e349ea2e73c774741d19a0b41b9dd716c5e66bb1aea52",
+      "imports": [
+        "LFPPSmallDisorder.Entropy.Modulus",
+        "HigherDimLFPP.Var.Lemma22",
+        "HigherDimLFPP.Var.Theorem11"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Entropy.Modulus",
+        "HigherDimLFPP.Var.Lemma22",
+        "HigherDimLFPP.Var.Theorem11"
+      ],
+      "bytes": 12306
+    },
+    "LFPPSmallDisorder.Entropy.Packing": {
+      "path": "LFPPSmallDisorder/Entropy/Packing.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Entropy/Packing.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "a0a47717aadf177e085460cece90fa1979bc1639d886fb7ddfd517fe6983ecda",
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Analysis.InnerProductSpace.PiL2"
+      ],
+      "local_imports": [],
+      "bytes": 3543
+    },
+    "LFPPSmallDisorder.Frozen.Provider.Theorem11": {
+      "path": "LFPPSmallDisorder/Frozen/Provider/Theorem11.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Frozen/Provider/Theorem11.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "1de8db1dd9c4a8bba13eef70a36307ff31e111ab9777afc234978368c398d16a",
+      "imports": [
+        "LFPPSmallDisorder.Assembly.Theorem11",
+        "LFPPSmallDisorder.Plug.RouteU",
+        "LFPPSmallDisorder.Plug.Hessian"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Assembly.Theorem11",
+        "LFPPSmallDisorder.Plug.RouteU",
+        "LFPPSmallDisorder.Plug.Hessian"
+      ],
+      "bytes": 2389
+    },
+    "LFPPSmallDisorder.Frozen.Theorem11": {
+      "path": "LFPPSmallDisorder/Frozen/Theorem11.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Frozen/Theorem11.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "ab4c80465f1670ab444e7cd7797baf3e51941e7a148829cf53e7bf5e3ac79b7a",
+      "imports": [
+        "HigherDimLFPP.Frozen.LfppDistance",
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.TestAffinePull",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "LFPPSmallDisorder.Frozen.Provider.Theorem11"
+      ],
+      "local_imports": [
+        "HigherDimLFPP.Frozen.LfppDistance",
+        "HigherDimLQGMetric.Frozen.NormLGFLaw",
+        "HigherDimLQGMetric.Frozen.TestAffinePull",
+        "LFPPSmallDisorder.Frozen.Provider.Theorem11"
+      ],
+      "bytes": 4481
+    },
+    "LFPPSmallDisorder.Guerra.Cavity": {
+      "path": "LFPPSmallDisorder/Guerra/Cavity.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Guerra/Cavity.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "fb99df86de96fbd89979207b714b7733ab1759fdf6898271da6f89ac4b404cb2",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Guerra",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.Analysis.Matrix.Spectrum"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Guerra"
+      ],
+      "bytes": 54933
+    },
+    "LFPPSmallDisorder.Guerra.Finite": {
+      "path": "LFPPSmallDisorder/Guerra/Finite.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Guerra/Finite.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "6b6cdf345737958b1df13397e33890661eec7169b078d98ef1cc671bc04e7905",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Guerra",
+        "LQGDimension.Gaussian.SteinIBP",
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.Analysis.Calculus.FDeriv.Measurable",
+        "Mathlib.Probability.Distributions.Gaussian.Fernique",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Inner",
+        "Mathlib.Analysis.Matrix.Order"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Guerra",
+        "LQGDimension.Gaussian.SteinIBP"
+      ],
+      "bytes": 96766
+    },
+    "LFPPSmallDisorder.Guerra.Shell": {
+      "path": "LFPPSmallDisorder/Guerra/Shell.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Guerra/Shell.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "73c1c246038c188e7e61b9f0a3c837e2726c2de0fcca13bb8dacede619903aac",
+      "imports": [
+        "LFPPSmallDisorder.Guerra.Finite",
+        "LFPPSmallDisorder.Guerra.Cavity",
+        "LFPPSmallDisorder.Parisi.Pointwise",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.Analysis.Matrix.Order"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Guerra.Finite",
+        "LFPPSmallDisorder.Guerra.Cavity",
+        "LFPPSmallDisorder.Parisi.Pointwise",
+        "LFPPSmallDisorder.Profile.Mixture"
+      ],
+      "bytes": 32694
+    },
+    "LFPPSmallDisorder.Hess.Ascent": {
+      "path": "LFPPSmallDisorder/Hess/Ascent.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/Ascent.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "51b8857fb5738365a30977c7febcbf701cd7eb4535e8695bee84545f626a3748",
+      "imports": [
+        "LFPPSmallDisorder.Hess.AscentPath",
+        "LFPPSmallDisorder.Hess.HessLawRestricted",
+        "LFPPSmallDisorder.Hess.SiteBalance"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.AscentPath",
+        "LFPPSmallDisorder.Hess.HessLawRestricted",
+        "LFPPSmallDisorder.Hess.SiteBalance"
+      ],
+      "bytes": 13502
+    },
+    "LFPPSmallDisorder.Hess.AscentAssembly": {
+      "path": "LFPPSmallDisorder/Hess/AscentAssembly.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/AscentAssembly.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "a2302ca7343119f20ada6dc90251cbc3b424f6a99f93c15a73e15556967701db",
+      "imports": [
+        "LFPPSmallDisorder.Hess.Tensor",
+        "LFPPSmallDisorder.Hess.Edge",
+        "LQGDimension.Gaussian.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.Tensor",
+        "LFPPSmallDisorder.Hess.Edge",
+        "LQGDimension.Gaussian.Basic"
+      ],
+      "bytes": 33715
+    },
+    "LFPPSmallDisorder.Hess.AscentEvent": {
+      "path": "LFPPSmallDisorder/Hess/AscentEvent.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/AscentEvent.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "8e18192ef123378a3328524d6b40c5510cdf82403000a58a822c6b90aad7c708",
+      "imports": [
+        "LFPPSmallDisorder.Hess.AscentStep",
+        "LFPPSmallDisorder.Hess.HessLaw",
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Cycle.Resolvent"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.AscentStep",
+        "LFPPSmallDisorder.Hess.HessLaw",
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Cycle.Resolvent"
+      ],
+      "bytes": 23217
+    },
+    "LFPPSmallDisorder.Hess.AscentPath": {
+      "path": "LFPPSmallDisorder/Hess/AscentPath.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/AscentPath.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "d9d6584166a26d27742c330683295454fff5f243336efaa510cf3662cbafd8a2",
+      "imports": [
+        "LFPPSmallDisorder.Hess.AscentEvent"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.AscentEvent"
+      ],
+      "bytes": 8019
+    },
+    "LFPPSmallDisorder.Hess.AscentStep": {
+      "path": "LFPPSmallDisorder/Hess/AscentStep.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/AscentStep.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "a7814583a599f2a6a2d9601155d883f3f9fb3e7cc6edd84c70af1c4282d08560",
+      "imports": [
+        "LFPPSmallDisorder.Hess.Tensor"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.Tensor"
+      ],
+      "bytes": 31247
+    },
+    "LFPPSmallDisorder.Hess.Edge": {
+      "path": "LFPPSmallDisorder/Hess/Edge.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/Edge.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "80b405b5a4152e575ed04ead20acd465b8bbf724184711edb4b5bbfe9b15830b",
+      "imports": [
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "Mathlib.Analysis.Convex.Continuous"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Profile.Mixture"
+      ],
+      "bytes": 21606
+    },
+    "LFPPSmallDisorder.Hess.HessLaw": {
+      "path": "LFPPSmallDisorder/Hess/HessLaw.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/HessLaw.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "4a56a3172b204fbea95d7fdf87a0bf825ed0b68056017510fdc904fe1fdb3406",
+      "imports": [
+        "LFPPSmallDisorder.Hess.PolyField"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.PolyField"
+      ],
+      "bytes": 14540
+    },
+    "LFPPSmallDisorder.Hess.HessLawRestricted": {
+      "path": "LFPPSmallDisorder/Hess/HessLawRestricted.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/HessLawRestricted.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "9ad2ef6d0ae69013033b3187ecb46652d765e81651e6fc59835507c2f0882a0d",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Hess.Tensor",
+        "LFPPSmallDisorder.Hess.HessLaw"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Hess.Tensor",
+        "LFPPSmallDisorder.Hess.HessLaw"
+      ],
+      "bytes": 17753
+    },
+    "LFPPSmallDisorder.Hess.Main": {
+      "path": "LFPPSmallDisorder/Hess/Main.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/Main.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "ec8e2560270cca8413c1d63ff99501cbe73a3cc2690daddec8f28eece48918b5",
+      "imports": [
+        "LFPPSmallDisorder.Hess.Edge",
+        "LFPPSmallDisorder.Hess.Sphere",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.Edge",
+        "LFPPSmallDisorder.Hess.Sphere"
+      ],
+      "bytes": 12835
+    },
+    "LFPPSmallDisorder.Hess.PolyField": {
+      "path": "LFPPSmallDisorder/Hess/PolyField.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/PolyField.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "30777333e15e4e657a835b2c1a5fb17ede83c601b19573c48ca0a33c272cf61a",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Periodic",
+        "Mathlib.Analysis.Calculus.ContDiff.WithLp",
+        "Mathlib.Analysis.Calculus.ContDiff.Operations",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Probability.Distributions.Gaussian.Multivariate"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Periodic"
+      ],
+      "bytes": 8337
+    },
+    "LFPPSmallDisorder.Hess.RMT.Dyson": {
+      "path": "LFPPSmallDisorder/Hess/RMT/Dyson.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/Dyson.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "15cddfa0f7f1e912e654e19e650795bc1760572055104074259941b4f09c9ad6",
+      "imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein",
+        "LFPPSmallDisorder.Hess.RMT.Variance",
+        "LFPPSmallDisorder.Hess.Edge",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.Algebra.Order.Chebyshev",
+        "Mathlib.Probability.Moments.Variance"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein",
+        "LFPPSmallDisorder.Hess.RMT.Variance",
+        "LFPPSmallDisorder.Hess.Edge"
+      ],
+      "bytes": 49355
+    },
+    "LFPPSmallDisorder.Hess.RMT.EdgeCount": {
+      "path": "LFPPSmallDisorder/Hess/RMT/EdgeCount.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/EdgeCount.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "f192c37f550b701f1b6b6fb159815b47ce04cd48a553029da241de4fe56af0cf",
+      "imports": [
+        "LFPPSmallDisorder.Hess.RMT.Dyson",
+        "LFPPSmallDisorder.Hess.RMT.OpNorm",
+        "Mathlib.Analysis.Matrix.Spectrum",
+        "Mathlib.Algebra.Order.Chebyshev"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.RMT.Dyson",
+        "LFPPSmallDisorder.Hess.RMT.OpNorm"
+      ],
+      "bytes": 43490
+    },
+    "LFPPSmallDisorder.Hess.RMT.OpNorm": {
+      "path": "LFPPSmallDisorder/Hess/RMT/OpNorm.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/OpNorm.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "d4d0f6b8a856ee2babdf7f24145c1848e6df00ed0e94e1a13ef88d4385f5ad25",
+      "imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.Probability.Moments.Variance"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein"
+      ],
+      "bytes": 12343
+    },
+    "LFPPSmallDisorder.Hess.RMT.Resolvent": {
+      "path": "LFPPSmallDisorder/Hess/RMT/Resolvent.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/Resolvent.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "fa773ee2ad3642466b02985cdae5d48ee4c4d470ae1a510644394bf769afc26b",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "Mathlib.Analysis.Matrix.Spectrum",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Topology.Instances.Matrix"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Cycle.Resolvent"
+      ],
+      "bytes": 28401
+    },
+    "LFPPSmallDisorder.Hess.RMT.Stein": {
+      "path": "LFPPSmallDisorder/Hess/RMT/Stein.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/Stein.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "73dd92e5511d62d334133fd9d9714208bfdbaa917cf42ee3578bcbbcd5995ede",
+      "imports": [
+        "LFPPSmallDisorder.Hess.RMT.Resolvent",
+        "LQGDimension.Gaussian.SteinIBP"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.RMT.Resolvent",
+        "LQGDimension.Gaussian.SteinIBP"
+      ],
+      "bytes": 33397
+    },
+    "LFPPSmallDisorder.Hess.RMT.Variance": {
+      "path": "LFPPSmallDisorder/Hess/RMT/Variance.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/RMT/Variance.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "241ee6c3e7c8bf4aea3f56423a70eaff861434c6e63366e4356ad1e013230b6a",
+      "imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein",
+        "LQGMetric.Papers.DDDF.L23Gauss"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.RMT.Stein",
+        "LQGMetric.Papers.DDDF.L23Gauss"
+      ],
+      "bytes": 23900
+    },
+    "LFPPSmallDisorder.Hess.SiteBalance": {
+      "path": "LFPPSmallDisorder/Hess/SiteBalance.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/SiteBalance.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "44f6e8a3f27d244c3e755c27f2441cb74678b0fa12a57b33245937c1dd1f6345",
+      "imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceConc",
+        "LFPPSmallDisorder.Hess.RMT.EdgeCount"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceConc",
+        "LFPPSmallDisorder.Hess.RMT.EdgeCount"
+      ],
+      "bytes": 29843
+    },
+    "LFPPSmallDisorder.Hess.SiteBalanceConc": {
+      "path": "LFPPSmallDisorder/Hess/SiteBalanceConc.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/SiteBalanceConc.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "b6bf341b3c81169d04d3130f57d9e5f70bfb3156498f1874c092034a4e6ec618",
+      "imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceSpectral",
+        "LFPPSmallDisorder.Hess.RMT.Resolvent"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceSpectral",
+        "LFPPSmallDisorder.Hess.RMT.Resolvent"
+      ],
+      "bytes": 10704
+    },
+    "LFPPSmallDisorder.Hess.SiteBalanceSigns": {
+      "path": "LFPPSmallDisorder/Hess/SiteBalanceSigns.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/SiteBalanceSigns.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "2dbc5389dcc182744839af563c6f0d4b07c46f09acac5e77109792bcb0fd1197",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.DotProduct",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.Matrix.Spectrum",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "local_imports": [],
+      "bytes": 16339
+    },
+    "LFPPSmallDisorder.Hess.SiteBalanceSpectral": {
+      "path": "LFPPSmallDisorder/Hess/SiteBalanceSpectral.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/SiteBalanceSpectral.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "4d1ca48226738f90c45cc3eb6a8b3409cf522e058e13152a207459cc3fd83ab4",
+      "imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceSigns",
+        "LFPPSmallDisorder.Hess.SpectralPoint"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.SiteBalanceSigns",
+        "LFPPSmallDisorder.Hess.SpectralPoint"
+      ],
+      "bytes": 22767
+    },
+    "LFPPSmallDisorder.Hess.SpectralPoint": {
+      "path": "LFPPSmallDisorder/Hess/SpectralPoint.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/SpectralPoint.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "dfcd80abc52d800e6b5ab6cbb202c0fdbfdf2bc92fd04bb9c0e4e4b562af158d",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Hess.RMT.EdgeCount",
+        "LQGMetric.Gaussian.ConcentrationLip",
+        "Mathlib.Analysis.Matrix.Spectrum"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Hess",
+        "LFPPSmallDisorder.Hess.RMT.EdgeCount",
+        "LQGMetric.Gaussian.ConcentrationLip"
+      ],
+      "bytes": 27183
+    },
+    "LFPPSmallDisorder.Hess.Sphere": {
+      "path": "LFPPSmallDisorder/Hess/Sphere.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/Sphere.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "5d43a8f01299073466251708cad485e4895b3d019b5ef33a5a409f1e2bcbf34f",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Hess.PolyField",
+        "LQGDimension.Gaussian.SudakovFernique",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Analysis.SpecificLimits.Normed"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Hess.PolyField",
+        "LQGDimension.Gaussian.SudakovFernique"
+      ],
+      "bytes": 20149
+    },
+    "LFPPSmallDisorder.Hess.Tensor": {
+      "path": "LFPPSmallDisorder/Hess/Tensor.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Hess/Tensor.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "fcef2a181d23b4af6d1407ac69ae806396f28b5e49f3f27ac18d34ea4b4671b2",
+      "imports": [
+        "LFPPSmallDisorder.Hess.PolyField",
+        "LFPPSmallDisorder.Entropy.Packing",
+        "LQGMetric.Gaussian.ConcentrationLip",
+        "Mathlib.Analysis.Calculus.ContDiff.CPolynomial",
+        "Mathlib.Analysis.Calculus.Taylor"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.PolyField",
+        "LFPPSmallDisorder.Entropy.Packing",
+        "LQGMetric.Gaussian.ConcentrationLip"
+      ],
+      "bytes": 49965
+    },
+    "LFPPSmallDisorder.Lower.Atom": {
+      "path": "LFPPSmallDisorder/Lower/Atom.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/Atom.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "8e6202c53241a5d123266009c909d4c80c25e3d3165b577c66e1e8eecff39c45",
+      "imports": [
+        "LFPPSmallDisorder.Lower.Prop31",
+        "HigherDimLFPP.Var.Coord"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Lower.Prop31",
+        "HigherDimLFPP.Var.Coord"
+      ],
+      "bytes": 73297
+    },
+    "LFPPSmallDisorder.Lower.BlockPath": {
+      "path": "LFPPSmallDisorder/Lower/BlockPath.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/BlockPath.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "89e952035e889f6492d6d7ca6935a099c26a863456a0025ca6afb0c68a1026e0",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "HigherDimLFPP.Var.SubadditiveAux"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "HigherDimLFPP.Var.SubadditiveAux"
+      ],
+      "bytes": 37208
+    },
+    "LFPPSmallDisorder.Lower.CellCert": {
+      "path": "LFPPSmallDisorder/Lower/CellCert.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/CellCert.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "78fb17dad3d3bdabe69b543ddd9465caa5ddb5253923c447f9dd177cab07c48d",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "Mathlib.MeasureTheory.Function.Floor",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecificLimits.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Lower"
+      ],
+      "bytes": 15937
+    },
+    "LFPPSmallDisorder.Lower.J2": {
+      "path": "LFPPSmallDisorder/Lower/J2.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/J2.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "f7f2ee58fef0795ea87e118441ef2262c3c796839e1768fc5991f21c148c2769",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Lower",
+        "Mathlib.Analysis.Convex.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.Complex.ExponentialBounds",
+        "Mathlib.MeasureTheory.Integral.Layercake",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.Probability.CDF",
+        "Mathlib.Probability.Distributions.Gaussian.Real",
+        "Mathlib.Probability.Independence.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Lower"
+      ],
+      "bytes": 44512
+    },
+    "LFPPSmallDisorder.Lower.J2Cert": {
+      "path": "LFPPSmallDisorder/Lower/J2Cert.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/J2Cert.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "64d7164744b0c778f8576a46d82affc9d9e2ef59cce695f13f11f7428a097c42",
+      "imports": [
+        "LFPPSmallDisorder.Lower.J2"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Lower.J2"
+      ],
+      "bytes": 23560
+    },
+    "LFPPSmallDisorder.Lower.KappaTwo": {
+      "path": "LFPPSmallDisorder/Lower/KappaTwo.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/KappaTwo.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "411b701157ca0d676b864735f69e095c5062b1b9bbda35c8785fc18a71036a89",
+      "imports": [
+        "LFPPSmallDisorder.Lower.CellCert",
+        "LFPPSmallDisorder.Lower.Atom",
+        "LFPPSmallDisorder.Lower.J2Cert",
+        "HigherDimLFPP.Frozen.Kappa",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.Complex.ExponentialBounds"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Lower.CellCert",
+        "LFPPSmallDisorder.Lower.Atom",
+        "LFPPSmallDisorder.Lower.J2Cert",
+        "HigherDimLFPP.Frozen.Kappa"
+      ],
+      "bytes": 4817
+    },
+    "LFPPSmallDisorder.Lower.Prop31": {
+      "path": "LFPPSmallDisorder/Lower/Prop31.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Lower/Prop31.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "b5d4e513f48950460cf9ddc4644d52ecb57256db6b9a0892b11dd1a018b9db56",
+      "imports": [
+        "LFPPSmallDisorder.Lower.BlockPath",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Lower.BlockPath",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "bytes": 19181
+    },
+    "LFPPSmallDisorder.Parisi.Approx": {
+      "path": "LFPPSmallDisorder/Parisi/Approx.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Parisi/Approx.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "d46b85202e280cf7acb59529a27a03a0b6bc0341a447af9e80bc30b8fed0ccac",
+      "imports": [
+        "LFPPSmallDisorder.Parisi.Pointwise",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Parisi.Pointwise"
+      ],
+      "bytes": 32262
+    },
+    "LFPPSmallDisorder.Parisi.Pointwise": {
+      "path": "LFPPSmallDisorder/Parisi/Pointwise.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Parisi/Pointwise.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "f31edd6fb03683943f450008529042d44e2a2180e5de8868c2cd94284719dfd0",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Parisi",
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Profile.Mixture"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Parisi",
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Profile.Mixture"
+      ],
+      "bytes": 13017
+    },
+    "LFPPSmallDisorder.Plug.Hessian": {
+      "path": "LFPPSmallDisorder/Plug/Hessian.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Plug/Hessian.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "cdc0b7c56ab4e338a51ba3e08096072e5ec79fc7ee19a64c11e91d77197a32b3",
+      "imports": [
+        "LFPPSmallDisorder.Hess.Ascent",
+        "LFPPSmallDisorder.Hess.AscentAssembly",
+        "LFPPSmallDisorder.Hess.Main",
+        "LFPPSmallDisorder.Asym.Embedding",
+        "LFPPSmallDisorder.Asym.Transfer"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Hess.Ascent",
+        "LFPPSmallDisorder.Hess.AscentAssembly",
+        "LFPPSmallDisorder.Hess.Main",
+        "LFPPSmallDisorder.Asym.Embedding",
+        "LFPPSmallDisorder.Asym.Transfer"
+      ],
+      "bytes": 3004
+    },
+    "LFPPSmallDisorder.Plug.RouteU": {
+      "path": "LFPPSmallDisorder/Plug/RouteU.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Plug/RouteU.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "8d4342d909eea9d018c835b3913d53015f4b49d66cccf383eb8bf9fa88846ecd",
+      "imports": [
+        "LFPPSmallDisorder.RouteU.Finite",
+        "LFPPSmallDisorder.Upper.Trial",
+        "LFPPSmallDisorder.Upper.ZeroMode",
+        "LFPPSmallDisorder.Upper.Prop21",
+        "LFPPSmallDisorder.Upper.Evaluation"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.RouteU.Finite",
+        "LFPPSmallDisorder.Upper.Trial",
+        "LFPPSmallDisorder.Upper.ZeroMode",
+        "LFPPSmallDisorder.Upper.Prop21",
+        "LFPPSmallDisorder.Upper.Evaluation"
+      ],
+      "bytes": 3866
+    },
+    "LFPPSmallDisorder.Profile.Mixture": {
+      "path": "LFPPSmallDisorder/Profile/Mixture.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Profile/Mixture.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "5c7bdfc42abf1b799f55c517de5a7afb3b6abda2293df8c2b598eb55682ca9ab",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas",
+        "Mathlib.Analysis.Convex.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Profile"
+      ],
+      "bytes": 15533
+    },
+    "LFPPSmallDisorder.Profile.PSD": {
+      "path": "LFPPSmallDisorder/Profile/PSD.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Profile/PSD.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "0dc6c6c0758e623af16910a032e4d2a380faedd0aea3ad668681d5e3cf359124",
+      "imports": [
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.Defs.Nodal",
+        "LQGDimension.Blueprint.Gaussian",
+        "Mathlib.Probability.Distributions.Gaussian.Multivariate"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.Defs.Nodal",
+        "LQGDimension.Blueprint.Gaussian"
+      ],
+      "bytes": 13143
+    },
+    "LFPPSmallDisorder.RouteU.Finite": {
+      "path": "LFPPSmallDisorder/RouteU/Finite.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/RouteU/Finite.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "48918ed8341a4d144d17a7e5a052864ceb9d8db8ffd77c9b6ba54e2bca708d49",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Parisi",
+        "LFPPSmallDisorder.Defs.Guerra",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Guerra.Shell",
+        "LQGDimension.Statement.Defs",
+        "LQGMetric.Papers.DDDF.L23Gauss"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Parisi",
+        "LFPPSmallDisorder.Defs.Guerra",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Guerra.Shell",
+        "LQGDimension.Statement.Defs",
+        "LQGMetric.Papers.DDDF.L23Gauss"
+      ],
+      "bytes": 68397
+    },
+    "LFPPSmallDisorder.S1.Main": {
+      "path": "LFPPSmallDisorder/S1/Main.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/S1/Main.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "11e522a35b9c387ac01ae4a8d37a41e3d3af8099395e867fb460d67dc3884307",
+      "imports": [
+        "LFPPSmallDisorder.S1.SF",
+        "LFPPSmallDisorder.S1.Net",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.S1.SF",
+        "LFPPSmallDisorder.S1.Net",
+        "HigherDimLFPP.Frozen.MainTheorem"
+      ],
+      "bytes": 27045
+    },
+    "LFPPSmallDisorder.S1.Net": {
+      "path": "LFPPSmallDisorder/S1/Net.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/S1/Net.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "ce1ba2a55ea4e3203f4381f0a9a8e98cd9959067059b3ac0e15827385c558240",
+      "imports": [
+        "LFPPSmallDisorder.Entropy.Modulus",
+        "HigherDimLFPP.Var.Lemma22"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Entropy.Modulus",
+        "HigherDimLFPP.Var.Lemma22"
+      ],
+      "bytes": 45602
+    },
+    "LFPPSmallDisorder.S1.SF": {
+      "path": "LFPPSmallDisorder/S1/SF.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/S1/SF.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "c7838200f6e501dfa4dfe66df10752fd36aab5f634f362f35433eac4a6be6e39",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.S1.Split",
+        "LFPPSmallDisorder.Profile.PSD",
+        "HigherDimLFPP.Var.PSD",
+        "HigherDimLFPP.Var.EnergyBall",
+        "HigherDimLFPP.Var.Ag",
+        "HigherDimLFPP.Var.Subadditive",
+        "LQGDimension.Gaussian.SudakovFernique",
+        "LQGDimension.Gaussian.MaxInequality",
+        "Mathlib.Analysis.Calculus.Deriv.CompMul",
+        "Mathlib.Data.EReal.Inv"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.S1.Split",
+        "LFPPSmallDisorder.Profile.PSD",
+        "HigherDimLFPP.Var.PSD",
+        "HigherDimLFPP.Var.EnergyBall",
+        "HigherDimLFPP.Var.Ag",
+        "HigherDimLFPP.Var.Subadditive",
+        "LQGDimension.Gaussian.SudakovFernique",
+        "LQGDimension.Gaussian.MaxInequality"
+      ],
+      "bytes": 26583
+    },
+    "LFPPSmallDisorder.S1.Split": {
+      "path": "LFPPSmallDisorder/S1/Split.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/S1/Split.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "627a2bf7e142114cf4bc53824c40dc63f13f03e1211cd98268dd5d843771dd77",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Profile",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Profile"
+      ],
+      "bytes": 17439
+    },
+    "LFPPSmallDisorder.Upper.Evaluation": {
+      "path": "LFPPSmallDisorder/Upper/Evaluation.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Upper/Evaluation.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "b1ed63d165cf47ce29c8320ab7a2d780268a302b83d8dd37b178d263b164cc2a",
+      "imports": [
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Defs.Action",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Profile.Mixture",
+        "LFPPSmallDisorder.Defs.Action"
+      ],
+      "bytes": 30377
+    },
+    "LFPPSmallDisorder.Upper.Prop21": {
+      "path": "LFPPSmallDisorder/Upper/Prop21.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Upper/Prop21.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "3725168e568333b8696b655168924aa964e29dfd87fb571af1d24f249d77078c",
+      "imports": [
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "HigherDimLFPP.Field.ExpectedSupDrift",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Var.EnergyBall",
+        "LQGDimension.LFPP.SegCombLaw"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Defs.Action",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Profile.PSD",
+        "LFPPSmallDisorder.Profile.Mixture",
+        "HigherDimLFPP.Field.ExpectedSupDrift",
+        "HigherDimLFPP.Var.Blocks",
+        "HigherDimLFPP.Var.EnergyBall",
+        "LQGDimension.LFPP.SegCombLaw"
+      ],
+      "bytes": 47162
+    },
+    "LFPPSmallDisorder.Upper.Trial": {
+      "path": "LFPPSmallDisorder/Upper/Trial.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Upper/Trial.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "8463df577ad0eaaf97209e23b44b968011795dffebbde23404fd6940df72dbff",
+      "imports": [
+        "LFPPSmallDisorder.Parisi.Approx",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LQGDimension.Statement.Defs",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Parisi.Approx",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LQGDimension.Statement.Defs"
+      ],
+      "bytes": 38004
+    },
+    "LFPPSmallDisorder.Upper.ZeroMode": {
+      "path": "LFPPSmallDisorder/Upper/ZeroMode.lean",
+      "source_path": "formalizations/lfpp_small_disorder/LFPPSmallDisorder/Upper/ZeroMode.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "sha256": "23756a73372797daf4703ef7a38e248f5b0bda2bada72f2af7987d4f08992292",
+      "imports": [
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LQGDimension.Statement.Defs",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Cycle.Resolvent",
+        "LFPPSmallDisorder.Defs.Profile",
+        "LFPPSmallDisorder.Defs.Periodic",
+        "LQGDimension.Statement.Defs"
+      ],
+      "bytes": 26326
+    },
+    "LFPPSmallDisorder": {
+      "path": "LFPPSmallDisorder.lean",
+      "source_commit": "ead9e4b7999773cb3cc3e387bcc7dfad1cc8f51a",
+      "release_transform": "library root written for this release",
+      "sha256": "97253908a33c3507aa9fe8f0158f65a479e8bda2f28c67ab88a220182290c1da",
+      "imports": [
+        "LFPPSmallDisorder.Frozen.Theorem11"
+      ],
+      "local_imports": [
+        "LFPPSmallDisorder.Frozen.Theorem11"
+      ],
+      "bytes": 889
     }
   }
 }
