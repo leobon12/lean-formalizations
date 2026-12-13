@@ -809,11 +809,12 @@ lake env leanchecker --fresh SmallParameterAllDim
 
 **What was added.** `CriticalCase`: Theorem 1.2 of *Conformal dimension of subcritical and critical exponential metrics*
 and Theorem 1.1 of *Almost sure Minkowski content for subcritical and critical exponential metrics in every dimension*,
-at the critical value γ = √(2d), for every d ≥ 2 and every ξ > 0 ([guide](results/critical-case/), with the
-[list of the papers' gaps and imprecisions](results/critical-case/PAPER-FLAWS.md)). **Both theorems are conditional on
-the existence of a continuous critical metric, which is not constructed in Lean**: they are proved for every metric with
-`IsStrongExpMetric d ξ (√(2d))`, and without such a metric they are vacuous (the guide's non-vacuity section). Apart from
-this hypothesis they assume nothing.
+at the critical value γ = √(2d), for every d ≥ 2 and every ξ > 0 (now documented in the guides of the two papers,
+[conformal dimension](results/conformal-dimension-exponential-metrics/) and [Minkowski content](results/minkowski-content/),
+each with its paper's list of gaps and imprecisions at criticality, `PAPER-FLAWS.md`; see the next section). **Both
+theorems are conditional on the existence of a continuous critical metric, which is not constructed in Lean**: they are
+proved for every metric with `IsStrongExpMetric d ξ (√(2d))`, and without such a metric they are vacuous (the guides'
+non-vacuity sections). Apart from this hypothesis they assume nothing.
 
 The new root is `CriticalCase`, a library root written for this release that imports the two frozen modules
 `CriticalCase.Frozen.MK.Theorem11Crit` and `CriticalCase.Frozen.CD.Theorem12Crit`. Its import closure has 2,666 local
@@ -830,9 +831,10 @@ the closure.
 Against the development build, 2,512 of the 2,516 released dependencies are byte-identical. The other four,
 `ConformalDimension.Inputs.Dim2.{Around, SetDist, Grid, Proper}`, differ in one comment line each (from an earlier
 release) and are token-identical with comments removed. Lean and all dependency revisions match the existing release.
-The lakefile gains `lean_lib CriticalCase`, the manifest one root. `scripts/verify.py` compiles the focused certificate
-`results/critical-case/Check.lean` after the existing ones (`RELEASE_AUDITS`), with the certificate memory limit
-(`-M12288`), and requires its whole-declaration audit to finish. As in the previous releases, the theorems are not
+The lakefile gains `lean_lib CriticalCase`, the manifest one root. `scripts/verify.py` compiled a separate focused
+certificate for the critical case after the existing ones (`RELEASE_AUDITS`), with the certificate memory limit
+(`-M12288`), and required its whole-declaration audit to finish; since the merge of the next section, the two theorems
+are checked by the focused certificates of the two papers' guides instead. As in the previous releases, the theorems are not
 imported by `Certificate.lean`, which is unchanged. The workflow is not changed: the added modules fit in the remaining
 capacity of its six chained build jobs (see below).
 
@@ -856,7 +858,8 @@ capacity of its six chained build jobs (see below).
   took 42 seconds (`HigherDimLQGMetric.ConvField.RateIntegral`), the slowest new one 38 seconds
   (`CriticalCase.CD.Radial.ThinBand`). The 2,667 modules took 3.1 compiler-hours (25 minutes on eight cores), the 151
   new ones 20 compiler-minutes.
-- **Focused certificate:** `results/critical-case/Check.lean`, compiled at `-M12288` against that build, **passed**. Both axiom
+- **Focused certificate:** the separate critical-case certificate (replaced by the next section's merged ones),
+  compiled at `-M12288` against that build, **passed**. Both axiom
   reports list only `propext`, `Classical.choice` and `Quot.sound`. The whole-declaration audit covered 50,410 project
   declarations (141,894 reachable), with the three standard axioms only. Peak memory was 7.9 GB (12 seconds).
 - **Combined certificate:** `Certificate.lean` and every module of its import closure are byte-identical to the previous
@@ -872,8 +875,33 @@ To reproduce:
 
 ```sh
 lake exe cache get
-lake build CriticalCase
-lake env lean results/critical-case/Check.lean
+lake build CriticalCase ConformalDimension.AllTargets MinkowskiContent.AllTargets
+lake env lean results/conformal-dimension-exponential-metrics/Check.lean
+lake env lean results/minkowski-content/Check.lean
 lake env leanchecker --fresh CriticalCase.Frozen.MK.Theorem11Crit
 lake env leanchecker --fresh CriticalCase.Frozen.CD.Theorem12Crit
 ```
+
+## One guide per paper: the critical case merged into the conformal-dimension and Minkowski-content guides (2026-12-13)
+
+**What changed.** No Lean library file changed. The critical-case guide (`results/critical-case/`) was merged into the
+guides of its two papers, at their existing paths:
+[conformal dimension](results/conformal-dimension-exponential-metrics/) (Theorem 1.2 at γ = √(2d),
+`CriticalCase.CD.theorem12_crit`) and [Minkowski content](results/minkowski-content/) (Theorem 1.1 at γ = √(2d),
+`CriticalCase.MK.theorem11_crit`). Each guide now covers the subcritical case and the critical case, carries the
+non-vacuity disclosure (the critical theorems are conditional on the existence of a continuous critical metric, which is
+not constructed in Lean), and has its paper's list of gaps and imprecisions at criticality (`PAPER-FLAWS.md`, the
+corresponding part of the former joint list). The repository index has one row per paper. `results/critical-case/` was
+removed.
+
+**Certificates.** Each paper's focused certificate (`Check.lean` in its guide) now also imports its critical frozen
+module, runs `assert_no_sorry` and `#print axioms` on the critical theorem and `assert_no_sorry` on its provider, and
+includes `CriticalCase` in its whole-declaration audit. The separate critical-case certificate is gone, so
+`scripts/verify.py` has one entry fewer in `RELEASE_AUDITS` (eleven focused certificates in all). The workflow is
+unchanged. The comment in the library root `CriticalCase.lean` that points to the former guide is part of the
+source-hashed release and was kept byte-identical.
+
+**Checks on the staged tree.**
+- **Source scan:** VERIF_SCAN
+- **Compile:** VERIF_COMPILE
+- **Focused certificates:** VERIF_CHECKS

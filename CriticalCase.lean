@@ -15,6 +15,6 @@ Library root written for the public release. It imports the two sealed frozen th
 
 Each anchor's body is `by exact` its provider in `CriticalCase/Frozen/Provider/`. Both theorems are proved for every
 strong exponential metric at Q = √(2d); no such continuous metric is constructed in Lean, so they are conditional on
-an existence result for the critical metric (see `results/critical-case/README.md`). Everything else in the
+an existence result for the critical metric (see `results/conformal-dimension-exponential-metrics/README.md` and `results/minkowski-content/README.md`). Everything else in the
 `CriticalCase` folder is exactly the import closure of these two modules.
 -/

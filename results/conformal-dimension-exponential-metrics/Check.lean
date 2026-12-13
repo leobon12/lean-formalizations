@@ -1,9 +1,15 @@
 import ConformalDimension.AllTargets
+import CriticalCase.Frozen.CD.Theorem12Crit
 import Mathlib.Util.AssertNoSorry
 
-/-! Release audit of the conformal-dimension formalization (subcritical case 0 < γ < √(2d), every d ≥ 2): the six
-sealed frozen theorems, the frozen definitions they use, and every declaration of the included project modules. Every
-`#print axioms` report must list only axioms among `propext`, `Classical.choice` and `Quot.sound`. -/
+/-! Release audit of the conformal-dimension formalization, every d ≥ 2: the six sealed frozen theorems of the
+subcritical case 0 < γ < √(2d), the frozen definitions they use, the sealed frozen Theorem 1.2 of the critical case
+γ = √(2d) and its provider, and every declaration of the included project modules. Every `#print axioms` report must
+list only axioms among `propext`, `Classical.choice` and `Quot.sound`.
+
+The critical theorem is proved for every strong exponential metric at Q = √(2d). No such continuous metric is
+constructed in Lean, so it is conditional on an existence result for the critical metric; see `README.md` in this
+folder. -/
 set_option autoImplicit false
 
 -- Theorem 1.2: for every d ≥ 2, 0 < γ < √(2d), every ξ > 0 and every strong exponential metric at (ξ, d/γ + γ/2),
@@ -29,6 +35,13 @@ assert_no_sorry ConformalDimension.strong_nonempty_ge_three
 assert_no_sorry ConformalDimension.strong_nonempty_two
 #print axioms ConformalDimension.strong_nonempty_two
 
+-- Critical case, Theorem 1.2 at γ = γ_c = √(2d) (Q = √(2d)), conditional on the existence of the critical metric:
+-- for every ξ > 0 and every strong exponential metric at (ξ, √(2d)), almost surely Cdim(ℝ^d, D_h) = d, and for each
+-- fixed p > d, almost surely some metric quasisymmetric to D_h has zero p-dimensional Hausdorff measure.
+assert_no_sorry CriticalCase.CD.theorem12_crit
+#print axioms CriticalCase.CD.theorem12_crit
+assert_no_sorry CriticalCase.Provider.CD.theorem12_crit
+
 -- The frozen definitions used by the statements.
 #print ConformalDimension.confDim
 #print ConformalDimension.IsQuasisymmetric
@@ -41,9 +54,9 @@ run_cmd do
   let env ← getEnv
   let moduleNames := env.header.moduleNames
   let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
-  let included : List Name := [`ConformalDimension, `LBMHigherDim, `GMCTilings, `ParameterizedWalk, `BouRabeeGwynne,
-    `ReflectedWalk, `HigherDimLQGMetric, `HigherDimLQGContinuity, `HigherDimLFPP, `LQGMetric, `QuantumZipper,
-    `LQGDimension, `GaussianLQG, `InteractingSLE]
+  let included : List Name := [`ConformalDimension, `CriticalCase, `LBMHigherDim, `GMCTilings, `ParameterizedWalk,
+    `BouRabeeGwynne, `ReflectedWalk, `HigherDimLQGMetric, `HigherDimLQGContinuity, `HigherDimLFPP, `LQGMetric,
+    `QuantumZipper, `LQGDimension, `GaussianLQG, `InteractingSLE]
   let mut roots : Array Name := #[]
   for (n, _) in env.constants.toList do
     let some idx := env.getModuleIdxFor? n | continue
