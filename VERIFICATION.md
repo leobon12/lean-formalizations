@@ -1006,3 +1006,67 @@ lake build LFPPSmallDisorder
 lake env lean results/lfpp-small-disorder/Check.lean
 lake env leanchecker --fresh LFPPSmallDisorder.Frozen.Theorem11
 ```
+
+## Existence and uniqueness of LQG metrics at nonpositive charge, in dimension d ≥ 3 (2026-12-23)
+
+**What was added.** `NonposCharge`: Theorems A and B of *Existence and uniqueness of LQG metrics at nonpositive charge*, **in
+full**, for every d ≥ 3, every ξ > 0, every white-noise kernel, and every pinning by a smooth compactly supported probability
+density or by the unit sphere, with no other assumptions ([guide](results/nonpositive-charge-metric/), with a
+[table of 165 numbered results](results/nonpositive-charge-metric/RESULTS.md)).
+
+The new root is `NonposCharge`, a library root written for this release that imports the module of the final theorems. Its import
+closure has 4,860 local modules. Of these, 4,325 were already released (938 `HigherDimLQGMetric`, 841 `LQGMetric`, 743
+`QuantumZipper`, 634 `PositiveQMetric`, 262 `ParameterizedWalk`, 250 `LBMHigherDim`, 148 `GMCTilings`, 144 `BouRabeeGwynne`, 124
+`HigherDimLFPP`, 98 `SupercriticalLQGUniqueness` with 6 `SLU*`/`BR1Bridges`/`NV1Evidence` modules, 38 `LQGDimension`, 31
+`ReflectedWalk`, 25 `ConformalDimension`, 21 `GaussianLQG`, 9 `MinkowskiContent`, 9 `HigherDimLQGContinuity`, 2
+`SupercriticalConformalCovariance`, 1 `InteractingSLE`, 1 `SmallGammaGeodesics`) and are unchanged. The export adds 535 files: the
+533 files of `NonposCharge` and two modules of the positive-Q development which the earlier release did not need,
+`PositiveQMetric.S03.ClusterTail` and `PositiveQMetric.Prelim.E21StationaryCouplingReal` (copied byte-for-byte from its source
+commit `cef45748405ac530e2c387acd5ec669c95224b2c`). No previously released file changes.
+
+**How the library files differ from the development files** (source commit `a80d431099278dd7d44536e62a5561959a767766`). 485 are
+byte-identical. 39 differ in comments only. Seven differ in imports and in a few declarations, one is new, and one is the library
+root. The reason is that four development files with the statements of intermediate results before they were proved, whose
+proofs are all in other files, were still imported by a few modules. They are not released. The one proved lemma of
+these files that is used is now in `Proofs/S02CM.lean`. Four hypotheses and one conclusion of
+`Proofs/S11BindMain.lean` (`exists_binding_profile_of_inputs`), which were named there by reference to such statements, are written out in
+`Proofs/S11BindDefs.lean`. Three lemmas of `Checks/S11.lean` which used such statements are left out; they are proved in
+`Proofs/S11CntAE.lean`. The manifest records these transformations file by file (`release_transform`). Theorems A and B and all
+definitions below them are unchanged.
+
+Against the development build, the 4,325 released dependencies and the two added modules have the same code as the files that the proofs were compiled with; 57 of them
+differ in comments. Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains `lean_lib
+NonposCharge`, the manifest one root. `scripts/verify.py` compiles the focused certificate
+`results/nonpositive-charge-metric/Check.lean` after the existing ones (`RELEASE_AUDITS`). As in the previous releases, the
+theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed: in the last public run, its fifth and
+sixth build jobs had nothing left to compile.
+
+**Checks before export (development records).**
+- **Statements.** Two independent audits by AI reviewers of the Lean statements of Theorems A and B and of all definitions below them, one for the
+  wording and one for the truth and for degenerate cases, before the proof work. The statement files were fixed by checksum, and
+  the types of the proved theorems were compared with them.
+- **Clean rebuild** of all modules of the library on 23 December 2026, without errors.
+- **Kernel:** `leanchecker` replayed all 535 modules of the development library without an error (each module against its
+  compiled imports; Mathlib and the previously released libraries were not replayed again).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 26,382 files (`scripts/verify.py --scan-only`).
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** all 533 files of `NonposCharge` were compiled from the exported text with the verifier's per-module command
+  (`lean -j1 -M8192`), against compiled dependencies with the same code. No errors.
+- **Kernel, exported text:** `leanchecker` replayed the 532 modules with declarations of this build without an error. The remaining file, the library
+  root `NonposCharge.lean`, contains only imports and was not replayed.
+- **Focused certificate:** `results/nonpositive-charge-metric/Check.lean`, compiled against that build, **passed**. All axiom
+  reports list only `propext`, `Classical.choice` and `Quot.sound`. The whole-declaration audit covered 76,753 project
+  declarations (177,472 reachable), with the three standard axioms only.
+- **Fresh compile of the dependencies:** not repeated on the staged tree; the public workflow compiles every module from the
+  exported files.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build NonposCharge
+lake env lean results/nonpositive-charge-metric/Check.lean
+```
