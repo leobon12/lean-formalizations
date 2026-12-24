@@ -299,7 +299,8 @@
     "CriticalCase",
     "LocalMeasureNonexistence",
     "LFPPSmallDisorder",
-    "NonposCharge"
+    "NonposCharge",
+    "AllChargeCovariance"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -444789,6 +444790,2069 @@
         "NonposCharge.Proofs.Final"
       ],
       "bytes": 908
+    },
+    "PositiveQMetric.Metric.PlanarBridge": {
+      "path": "PositiveQMetric/Metric/PlanarBridge.lean",
+      "source_path": "formalizations/positive_q_metric/PositiveQMetric/Metric/PlanarBridge.lean",
+      "source_commit": "cef45748405ac530e2c387acd5ec669c95224b2c",
+      "sha256": "37ae6f480d7a9314b88facf0d7341e87790f027f48379723d3101c83661db8db",
+      "imports": [
+        "PositiveQMetric.Metric.LowerSemicontinuous",
+        "PositiveQMetric.Metric.Internal",
+        "SLUMetricAPI2",
+        "SupercriticalLQGUniqueness.Frozen.LSCMetricInternalSetDist"
+      ],
+      "local_imports": [
+        "PositiveQMetric.Metric.LowerSemicontinuous",
+        "PositiveQMetric.Metric.Internal",
+        "SLUMetricAPI2",
+        "SupercriticalLQGUniqueness.Frozen.LSCMetricInternalSetDist"
+      ],
+      "bytes": 2408
+    },
+    "AllChargeCovariance.AdmCov": {
+      "path": "AllChargeCovariance/AdmCov.lean",
+      "source_path": "lean/AllChargeCovariance/AdmCov.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "109a46ab28a71fbc800fceeb84afdecd33ce5420af99e25984c1907f49a10be5",
+      "imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "AllChargeCovariance.StatementCheckMap",
+        "AllChargeCovariance.MoebiusFinal",
+        "HigherDimLQGMetric.Markov.LogPot"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "AllChargeCovariance.StatementCheckMap",
+        "AllChargeCovariance.MoebiusFinal",
+        "HigherDimLQGMetric.Markov.LogPot"
+      ],
+      "bytes": 8177
+    },
+    "AllChargeCovariance.AdmFinal": {
+      "path": "AllChargeCovariance/AdmFinal.lean",
+      "source_path": "lean/AllChargeCovariance/AdmFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "855ac9fb6a1c3e3a21aa26c766fd43f1d08f4de44b06c63602df53fe47a7d41a",
+      "imports": [
+        "AllChargeCovariance.AdmLaw",
+        "AllChargeCovariance.StatementDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.AdmLaw",
+        "AllChargeCovariance.StatementDefs"
+      ],
+      "bytes": 10444
+    },
+    "AllChargeCovariance.AdmLaw": {
+      "path": "AllChargeCovariance/AdmLaw.lean",
+      "source_path": "lean/AllChargeCovariance/AdmLaw.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "47ae33174f312529abbfac4b42a1916b0af0f8ade430e4cff460672538ee5653",
+      "imports": [
+        "AllChargeCovariance.AdmCov",
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.StatementCheckInternal",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "LQGMetric.Field.KilledHeatLaw"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.AdmCov",
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.StatementCheckInternal",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "LQGMetric.Field.KilledHeatLaw"
+      ],
+      "bytes": 10029
+    },
+    "AllChargeCovariance.CerCertA": {
+      "path": "AllChargeCovariance/CerCertA.lean",
+      "source_path": "lean/AllChargeCovariance/CerCertA.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "84166d09d59d9238afe293ee299e5fa2d7da64973404e9a9a2300e74c14c3bda",
+      "imports": [
+        "AllChargeCovariance.CerEdge",
+        "NonposCharge.Proofs.S08ConChain",
+        "NonposCharge.Proofs.S05CorA",
+        "NonposCharge.Proofs.S09ApxUp",
+        "NonposCharge.Proofs.S09LocB",
+        "NonposCharge.Proofs.S09StaA",
+        "NonposCharge.Proofs.S11BindBasic",
+        "NonposCharge.Proofs.S10SavB"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerEdge",
+        "NonposCharge.Proofs.S08ConChain",
+        "NonposCharge.Proofs.S05CorA",
+        "NonposCharge.Proofs.S09ApxUp",
+        "NonposCharge.Proofs.S09LocB",
+        "NonposCharge.Proofs.S09StaA",
+        "NonposCharge.Proofs.S11BindBasic",
+        "NonposCharge.Proofs.S10SavB"
+      ],
+      "bytes": 7618
+    },
+    "AllChargeCovariance.CerCertB": {
+      "path": "AllChargeCovariance/CerCertB.lean",
+      "source_path": "lean/AllChargeCovariance/CerCertB.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "0e3683049387700932b7a419259444933f99d4ebfd272cf0523b4c1f3049b643",
+      "imports": [
+        "AllChargeCovariance.CerCertA"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerCertA"
+      ],
+      "bytes": 14535
+    },
+    "AllChargeCovariance.CerCertC": {
+      "path": "AllChargeCovariance/CerCertC.lean",
+      "source_path": "lean/AllChargeCovariance/CerCertC.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "04311a8fc7df943200bee9bca4124b07f4620fb965988102a9783d97905ee4c0",
+      "imports": [
+        "AllChargeCovariance.CerCertB"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerCertB"
+      ],
+      "bytes": 15392
+    },
+    "AllChargeCovariance.CerCertD": {
+      "path": "AllChargeCovariance/CerCertD.lean",
+      "source_path": "lean/AllChargeCovariance/CerCertD.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "74633a6537bf11afd728ba071c3d86057593569f2ad03f84eac3b9ccc13072ab",
+      "imports": [
+        "AllChargeCovariance.CerCertC"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerCertC"
+      ],
+      "bytes": 7565
+    },
+    "AllChargeCovariance.CerDefs": {
+      "path": "AllChargeCovariance/CerDefs.lean",
+      "source_path": "lean/AllChargeCovariance/CerDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "aedd4c582fb202a024d8e82ab99900ec59147d4c22dba1177d7613ae171eb630",
+      "imports": [
+        "NonposCharge.Defs.S14",
+        "NonposCharge.Defs.S09Cert",
+        "AllChargeCovariance.StatementDefs"
+      ],
+      "local_imports": [
+        "NonposCharge.Defs.S14",
+        "NonposCharge.Defs.S09Cert",
+        "AllChargeCovariance.StatementDefs"
+      ],
+      "bytes": 3851
+    },
+    "AllChargeCovariance.CerEdge": {
+      "path": "AllChargeCovariance/CerEdge.lean",
+      "source_path": "lean/AllChargeCovariance/CerEdge.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "308047850f6742f6f3ae61f19daf30ae40e376034c56ff4beab3c14d5a636e3e",
+      "imports": [
+        "AllChargeCovariance.CerMesh",
+        "AllChargeCovariance.StatementCheckMetric",
+        "NonposCharge.Proofs.S11FinA",
+        "NonposCharge.Proofs.S14StrLoc",
+        "NonposCharge.Proofs.S16ShaPiece"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerMesh",
+        "AllChargeCovariance.StatementCheckMetric",
+        "NonposCharge.Proofs.S11FinA",
+        "NonposCharge.Proofs.S14StrLoc",
+        "NonposCharge.Proofs.S16ShaPiece"
+      ],
+      "bytes": 11511
+    },
+    "AllChargeCovariance.CerFamily": {
+      "path": "AllChargeCovariance/CerFamily.lean",
+      "source_path": "lean/AllChargeCovariance/CerFamily.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "c513b654b3d7f2006cf744347178ec83fa65fc1e7657bb49e8ae90a34ae5c7a0",
+      "imports": [
+        "AllChargeCovariance.CerNoise",
+        "AllChargeCovariance.CerLabel",
+        "NonposCharge.Proofs.S14Sys",
+        "NonposCharge.Proofs.S10Sys"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerNoise",
+        "AllChargeCovariance.CerLabel",
+        "NonposCharge.Proofs.S14Sys",
+        "NonposCharge.Proofs.S10Sys"
+      ],
+      "bytes": 8104
+    },
+    "AllChargeCovariance.CerFinal": {
+      "path": "AllChargeCovariance/CerFinal.lean",
+      "source_path": "lean/AllChargeCovariance/CerFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "324ae103a751be6a78a8b8dcba4974daf6f690b4fb943633f15634590cdcb809",
+      "imports": [
+        "AllChargeCovariance.CerTailR",
+        "AllChargeCovariance.CerCertD"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerTailR",
+        "AllChargeCovariance.CerCertD"
+      ],
+      "bytes": 1248
+    },
+    "AllChargeCovariance.CerLabel": {
+      "path": "AllChargeCovariance/CerLabel.lean",
+      "source_path": "lean/AllChargeCovariance/CerLabel.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "4a60b84ab73b8547b03bf75b400e21a3709bed6d0e935274ce96788aab841637",
+      "imports": [
+        "AllChargeCovariance.CerDefs",
+        "AllChargeCovariance.CerStruct",
+        "NonposCharge.Proofs.S11ConReg",
+        "NonposCharge.Proofs.S09Apx"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerDefs",
+        "AllChargeCovariance.CerStruct",
+        "NonposCharge.Proofs.S11ConReg",
+        "NonposCharge.Proofs.S09Apx"
+      ],
+      "bytes": 4713
+    },
+    "AllChargeCovariance.CerMesh": {
+      "path": "AllChargeCovariance/CerMesh.lean",
+      "source_path": "lean/AllChargeCovariance/CerMesh.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "393de67b319c498f5801a78dc873864c9543a263a89f59e169f8e9e6088e067c",
+      "imports": [
+        "AllChargeCovariance.CerNeg",
+        "NonposCharge.Defs.S05",
+        "NonposCharge.Proofs.S06MomDet",
+        "NonposCharge.Proofs.S09CertLow"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerNeg",
+        "NonposCharge.Defs.S05",
+        "NonposCharge.Proofs.S06MomDet",
+        "NonposCharge.Proofs.S09CertLow"
+      ],
+      "bytes": 9401
+    },
+    "AllChargeCovariance.CerNeg": {
+      "path": "AllChargeCovariance/CerNeg.lean",
+      "source_path": "lean/AllChargeCovariance/CerNeg.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c3d3296464091462bca5f781c9a6d7c73c912e128a82c609d46e56f4f7bb2860",
+      "imports": [
+        "AllChargeCovariance.CerWindows",
+        "NonposCharge.Proofs.S16Mai",
+        "NonposCharge.Proofs.S11FinA",
+        "NonposCharge.Proofs.S09Sta"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerWindows",
+        "NonposCharge.Proofs.S16Mai",
+        "NonposCharge.Proofs.S11FinA",
+        "NonposCharge.Proofs.S09Sta"
+      ],
+      "bytes": 4487
+    },
+    "AllChargeCovariance.CerNoise": {
+      "path": "AllChargeCovariance/CerNoise.lean",
+      "source_path": "lean/AllChargeCovariance/CerNoise.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "a1e1ea8b356411328133b9679885d8702d485170e4f207405bdda27fcd1c732f",
+      "imports": [
+        "AllChargeCovariance.CerTail",
+        "NonposCharge.Proofs.S14SysE",
+        "NonposCharge.Proofs.S09Apx"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerTail",
+        "NonposCharge.Proofs.S14SysE",
+        "NonposCharge.Proofs.S09Apx"
+      ],
+      "bytes": 9357
+    },
+    "AllChargeCovariance.CerPerc": {
+      "path": "AllChargeCovariance/CerPerc.lean",
+      "source_path": "lean/AllChargeCovariance/CerPerc.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "f01fc08e025bbd21c08e0a9214181f1c51fa4f2c3c659cc41e4c667a82626b51",
+      "imports": [
+        "AllChargeCovariance.CerMesh",
+        "NonposCharge.Proofs.S05MtaTR",
+        "NonposCharge.Proofs.S16ShaPiece"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerMesh",
+        "NonposCharge.Proofs.S05MtaTR",
+        "NonposCharge.Proofs.S16ShaPiece"
+      ],
+      "bytes": 10143
+    },
+    "AllChargeCovariance.CerStruct": {
+      "path": "AllChargeCovariance/CerStruct.lean",
+      "source_path": "lean/AllChargeCovariance/CerStruct.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited, and one `open` line which named an unreleased development statement adapted, for the release",
+      "sha256": "b79f6dae7f8fb2d137fcec7d6691f6fb0c185da46d15a75761568973225bdc1c",
+      "imports": [
+        "NonposCharge.Proofs.S14SysB"
+      ],
+      "local_imports": [
+        "NonposCharge.Proofs.S14SysB"
+      ],
+      "bytes": 18137
+    },
+    "AllChargeCovariance.CerTail": {
+      "path": "AllChargeCovariance/CerTail.lean",
+      "source_path": "lean/AllChargeCovariance/CerTail.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "807b85007338b4f2bf95a22712f7dab8938b883b2fe82d0313e13d869a148c49",
+      "imports": [
+        "AllChargeCovariance.CerDefs",
+        "AllChargeCovariance.CerStruct",
+        "NonposCharge.Proofs.S14Tai"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerDefs",
+        "AllChargeCovariance.CerStruct",
+        "NonposCharge.Proofs.S14Tai"
+      ],
+      "bytes": 16274
+    },
+    "AllChargeCovariance.CerTailR": {
+      "path": "AllChargeCovariance/CerTailR.lean",
+      "source_path": "lean/AllChargeCovariance/CerTailR.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "211835a4f2bbcd855789a008b512752fd5e62e47ad34449b018cf740b34e5f32",
+      "imports": [
+        "AllChargeCovariance.CerPerc",
+        "NonposCharge.Proofs.S09ApxTail"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerPerc",
+        "NonposCharge.Proofs.S09ApxTail"
+      ],
+      "bytes": 19674
+    },
+    "AllChargeCovariance.CerWindows": {
+      "path": "AllChargeCovariance/CerWindows.lean",
+      "source_path": "lean/AllChargeCovariance/CerWindows.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "faa744f9c0a090920bd46bca614572f5dee7c58ddc89fb2f8dbc24c0cf5e2441",
+      "imports": [
+        "AllChargeCovariance.CerFamily"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerFamily"
+      ],
+      "bytes": 7993
+    },
+    "AllChargeCovariance.ChaBound": {
+      "path": "AllChargeCovariance/ChaBound.lean",
+      "source_path": "lean/AllChargeCovariance/ChaBound.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "cd7db798474376991cd96dbc7ff00a52634818ab88d22035929626ccbddf3ac8",
+      "imports": [
+        "AllChargeCovariance.ChaDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.ChaDefs"
+      ],
+      "bytes": 11977
+    },
+    "AllChargeCovariance.ChaDefs": {
+      "path": "AllChargeCovariance/ChaDefs.lean",
+      "source_path": "lean/AllChargeCovariance/ChaDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "39b3e09bb5c40e04545de1d314d96d32669a2caf1b4fe9be1831d7d36cf81224",
+      "imports": [
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "bytes": 5446
+    },
+    "AllChargeCovariance.ChaFinal": {
+      "path": "AllChargeCovariance/ChaFinal.lean",
+      "source_path": "lean/AllChargeCovariance/ChaFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "9cc1a5d95e0b1e9a241c351bf5018c773b734443532e33c7e430608f4a153d99",
+      "imports": [
+        "AllChargeCovariance.ChaBound",
+        "AllChargeCovariance.AdmFinal",
+        "NonposCharge.Defs.S09"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.ChaBound",
+        "AllChargeCovariance.AdmFinal",
+        "NonposCharge.Defs.S09"
+      ],
+      "bytes": 11045
+    },
+    "AllChargeCovariance.CloChart": {
+      "path": "AllChargeCovariance/CloChart.lean",
+      "source_path": "lean/AllChargeCovariance/CloChart.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "4f1e6e599c5747e690c1fb1d2f91ddeef8823ba2a6251b65a29c63421ca1b181",
+      "imports": [
+        "AllChargeCovariance.ChaFinal",
+        "AllChargeCovariance.CloPush"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.ChaFinal",
+        "AllChargeCovariance.CloPush"
+      ],
+      "bytes": 3367
+    },
+    "AllChargeCovariance.CloPair": {
+      "path": "AllChargeCovariance/CloPair.lean",
+      "source_path": "lean/AllChargeCovariance/CloPair.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "24fc094f077a6f49c0c08bc7ed985b9414c7357c31076f4c2e6d96024e8c4c06",
+      "imports": [
+        "AllChargeCovariance.AdmCov"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.AdmCov"
+      ],
+      "bytes": 7973
+    },
+    "AllChargeCovariance.CloPush": {
+      "path": "AllChargeCovariance/CloPush.lean",
+      "source_path": "lean/AllChargeCovariance/CloPush.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "421160aa4e03fff15069989f970dacb530da54d99dd414edfbdc78c3c0cc2312",
+      "imports": [
+        "AllChargeCovariance.CloPair",
+        "AllChargeCovariance.CloSw"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CloPair",
+        "AllChargeCovariance.CloSw"
+      ],
+      "bytes": 11015
+    },
+    "AllChargeCovariance.CloRare": {
+      "path": "AllChargeCovariance/CloRare.lean",
+      "source_path": "lean/AllChargeCovariance/CloRare.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ff9876a5e846450c415465e28bed3eb7c8c1d038e43a56c93c854f1f94f2167f",
+      "imports": [
+        "AllChargeCovariance.CloSw",
+        "NonposCharge.Proofs.S12CloD"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CloSw",
+        "NonposCharge.Proofs.S12CloD"
+      ],
+      "bytes": 12613
+    },
+    "AllChargeCovariance.CloSw": {
+      "path": "AllChargeCovariance/CloSw.lean",
+      "source_path": "lean/AllChargeCovariance/CloSw.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ce4bc5139fb0a112515ed29c4276a340d619040ff72406998acaa645614d36e7",
+      "imports": [
+        "NonposCharge.Proofs.S12CloC",
+        "NonposCharge.Proofs.S10LimD",
+        "NonposCharge.Proofs.S10LocC"
+      ],
+      "local_imports": [
+        "NonposCharge.Proofs.S12CloC",
+        "NonposCharge.Proofs.S10LimD",
+        "NonposCharge.Proofs.S10LocC"
+      ],
+      "bytes": 11757
+    },
+    "AllChargeCovariance.CloTr": {
+      "path": "AllChargeCovariance/CloTr.lean",
+      "source_path": "lean/AllChargeCovariance/CloTr.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "578ec4ea7d99a847522e0276f9415cc942d6d0587ac3d5385943ff52f66f13f8",
+      "imports": [
+        "Mathlib"
+      ],
+      "local_imports": [],
+      "bytes": 9191
+    },
+    "AllChargeCovariance.CoaDefs": {
+      "path": "AllChargeCovariance/CoaDefs.lean",
+      "source_path": "lean/AllChargeCovariance/CoaDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "a1a126083d8f874ae4dab439687b1ef9127021bd381f9e30bf1cb12220424b49",
+      "imports": [
+        "AllChargeCovariance.CerDefs",
+        "NonposCharge.Defs.S09Cert"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CerDefs",
+        "NonposCharge.Defs.S09Cert"
+      ],
+      "bytes": 3400
+    },
+    "AllChargeCovariance.CoaLoc": {
+      "path": "AllChargeCovariance/CoaLoc.lean",
+      "source_path": "lean/AllChargeCovariance/CoaLoc.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "b20a04563a7595f22f2437a6792c4256bb371aa9e59ac6d5b9670c9b11e120d5",
+      "imports": [
+        "AllChargeCovariance.CoaLower",
+        "NonposCharge.Proofs.S10SysG",
+        "NonposCharge.Proofs.S11BindThin",
+        "NonposCharge.Proofs.S16Set"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaLower",
+        "NonposCharge.Proofs.S10SysG",
+        "NonposCharge.Proofs.S11BindThin",
+        "NonposCharge.Proofs.S16Set"
+      ],
+      "bytes": 9108
+    },
+    "AllChargeCovariance.CoaLowDefs": {
+      "path": "AllChargeCovariance/CoaLowDefs.lean",
+      "source_path": "lean/AllChargeCovariance/CoaLowDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "b01aeee45c34059ce657db7c3f070bcd478165e31fbd65cc5d8b043e8cee4b8a",
+      "imports": [
+        "AllChargeCovariance.CoaDefs",
+        "AllChargeCovariance.SkeDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaDefs",
+        "AllChargeCovariance.SkeDefs"
+      ],
+      "bytes": 2488
+    },
+    "AllChargeCovariance.CoaLower": {
+      "path": "AllChargeCovariance/CoaLower.lean",
+      "source_path": "lean/AllChargeCovariance/CoaLower.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "93851c313c7e3dbf7f02eca5337b7a4dedf8070a970d0dd9e4257b9681588029",
+      "imports": [
+        "AllChargeCovariance.CoaZoom",
+        "AllChargeCovariance.CerNoise",
+        "AllChargeCovariance.PulDet"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaZoom",
+        "AllChargeCovariance.CerNoise",
+        "AllChargeCovariance.PulDet"
+      ],
+      "bytes": 16557
+    },
+    "AllChargeCovariance.CoaNorm": {
+      "path": "AllChargeCovariance/CoaNorm.lean",
+      "source_path": "lean/AllChargeCovariance/CoaNorm.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ad0be24259bf54f12d6660299014fc34a7aecf1f7a6663c29bf0329f8a19599a",
+      "imports": [
+        "AllChargeCovariance.CoaTail",
+        "AllChargeCovariance.CoaPush",
+        "NonposCharge.Proofs.S10LocC",
+        "NonposCharge.Proofs.S14Str"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaTail",
+        "AllChargeCovariance.CoaPush",
+        "NonposCharge.Proofs.S10LocC",
+        "NonposCharge.Proofs.S14Str"
+      ],
+      "bytes": 10928
+    },
+    "AllChargeCovariance.CoaPush": {
+      "path": "AllChargeCovariance/CoaPush.lean",
+      "source_path": "lean/AllChargeCovariance/CoaPush.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "22cfb64a560a92ca3b4ea50201cd3d33e6a9fe74c0d9f415c115995b88e0d1a3",
+      "imports": [
+        "AllChargeCovariance.CoaVec",
+        "AllChargeCovariance.CoaLowDefs",
+        "AllChargeCovariance.ChaFinal",
+        "AllChargeCovariance.CloPush",
+        "AllChargeCovariance.AdmFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaVec",
+        "AllChargeCovariance.CoaLowDefs",
+        "AllChargeCovariance.ChaFinal",
+        "AllChargeCovariance.CloPush",
+        "AllChargeCovariance.AdmFinal"
+      ],
+      "bytes": 9711
+    },
+    "AllChargeCovariance.CoaTail": {
+      "path": "AllChargeCovariance/CoaTail.lean",
+      "source_path": "lean/AllChargeCovariance/CoaTail.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "9265945b83226a5aae8bf9d14cc77f63bfd24be0dd38d1d0fd3743245d655477",
+      "imports": [
+        "AllChargeCovariance.CoaVec",
+        "AllChargeCovariance.AdmLaw",
+        "AllChargeCovariance.PlaneInternal",
+        "NonposCharge.Proofs.S10SysC",
+        "NonposCharge.Proofs.S04LawCube",
+        "NonposCharge.Proofs.S16RooFld",
+        "NonposCharge.Proofs.S16Crs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaVec",
+        "AllChargeCovariance.AdmLaw",
+        "AllChargeCovariance.PlaneInternal",
+        "NonposCharge.Proofs.S10SysC",
+        "NonposCharge.Proofs.S04LawCube",
+        "NonposCharge.Proofs.S16RooFld",
+        "NonposCharge.Proofs.S16Crs"
+      ],
+      "bytes": 11518
+    },
+    "AllChargeCovariance.CoaUnit": {
+      "path": "AllChargeCovariance/CoaUnit.lean",
+      "source_path": "lean/AllChargeCovariance/CoaUnit.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "462ca7e91b91154b1ae03c114aa99552eab2d28713c9a6734e00d9d2a3fa8cb4",
+      "imports": [
+        "AllChargeCovariance.CoaNorm"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaNorm"
+      ],
+      "bytes": 11804
+    },
+    "AllChargeCovariance.CoaVec": {
+      "path": "AllChargeCovariance/CoaVec.lean",
+      "source_path": "lean/AllChargeCovariance/CoaVec.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "0b95b3555876eb6273afade0d7574e9d53d1bad2e55485e33ae13b8e82225dd8",
+      "imports": [
+        "AllChargeCovariance.CoaDefs",
+        "NonposCharge.Proofs.S02IndLocal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaDefs",
+        "NonposCharge.Proofs.S02IndLocal"
+      ],
+      "bytes": 14827
+    },
+    "AllChargeCovariance.CoaZoom": {
+      "path": "AllChargeCovariance/CoaZoom.lean",
+      "source_path": "lean/AllChargeCovariance/CoaZoom.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "d8ce5712bd58fc1f0c69bf104b4d6eadecffea7ac7cefb572186930cf04181b0",
+      "imports": [
+        "AllChargeCovariance.CoaUnit",
+        "NonposCharge.Proofs.S10SysD",
+        "NonposCharge.Proofs.S14SysE"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaUnit",
+        "NonposCharge.Proofs.S10SysD",
+        "NonposCharge.Proofs.S14SysE"
+      ],
+      "bytes": 9719
+    },
+    "AllChargeCovariance.DenCert": {
+      "path": "AllChargeCovariance/DenCert.lean",
+      "source_path": "lean/AllChargeCovariance/DenCert.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "589270b0c439dce6fbe0911771c2b5fb68677658f06e301ca7f0c4c224691e83",
+      "imports": [
+        "AllChargeCovariance.DenLab",
+        "AllChargeCovariance.SkeCert"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenLab",
+        "AllChargeCovariance.SkeCert"
+      ],
+      "bytes": 7813
+    },
+    "AllChargeCovariance.DenCmp": {
+      "path": "AllChargeCovariance/DenCmp.lean",
+      "source_path": "lean/AllChargeCovariance/DenCmp.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "1bf65cab43cf80fb9cac3bf2666114669c09ae6b598d79833b30aafed1bcf6e4",
+      "imports": [
+        "AllChargeCovariance.DenLab",
+        "AllChargeCovariance.DenRep",
+        "AllChargeCovariance.SkeAll"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenLab",
+        "AllChargeCovariance.DenRep",
+        "AllChargeCovariance.SkeAll"
+      ],
+      "bytes": 6003
+    },
+    "AllChargeCovariance.DenDefs": {
+      "path": "AllChargeCovariance/DenDefs.lean",
+      "source_path": "lean/AllChargeCovariance/DenDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "6a3d81d01a142b64dd078e8dcca4f525e036979758f0cb83fb8318273c667fde",
+      "imports": [
+        "AllChargeCovariance.FewDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.FewDefs"
+      ],
+      "bytes": 2335
+    },
+    "AllChargeCovariance.DenFam": {
+      "path": "AllChargeCovariance/DenFam.lean",
+      "source_path": "lean/AllChargeCovariance/DenFam.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "16b0439e2fdd936f21aa8fd9bfb8cbc7a0161af6307aed5d09e58e59f8d75244",
+      "imports": [
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.CloTr",
+        "AllChargeCovariance.CoaNorm",
+        "HigherDimLQGMetric.Field.StandardBorel",
+        "Mathlib.Probability.Kernel.Disintegration.StandardBorel"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.CloTr",
+        "AllChargeCovariance.CoaNorm",
+        "HigherDimLQGMetric.Field.StandardBorel"
+      ],
+      "bytes": 7356
+    },
+    "AllChargeCovariance.DenFinal": {
+      "path": "AllChargeCovariance/DenFinal.lean",
+      "source_path": "lean/AllChargeCovariance/DenFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "54ef4df9250f5ef4ab925b744e6b93dc2a10f2950ecb74aaee3b8221ed7e47bf",
+      "imports": [
+        "AllChargeCovariance.DenPair",
+        "AllChargeCovariance.DenTail",
+        "AllChargeCovariance.DenCert",
+        "AllChargeCovariance.DenRare",
+        "AllChargeCovariance.CerFinal",
+        "AllChargeCovariance.LowFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenPair",
+        "AllChargeCovariance.DenTail",
+        "AllChargeCovariance.DenCert",
+        "AllChargeCovariance.DenRare",
+        "AllChargeCovariance.CerFinal",
+        "AllChargeCovariance.LowFinal"
+      ],
+      "bytes": 10751
+    },
+    "AllChargeCovariance.DenLab": {
+      "path": "AllChargeCovariance/DenLab.lean",
+      "source_path": "lean/AllChargeCovariance/DenLab.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "61f30a2b16bdde87a9c3ffddf1b3e4cc60ba3e7c2646e8c4c860daf8ecbeebd7",
+      "imports": [
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.PulDet",
+        "NonposCharge.Proofs.S11ConReg",
+        "NonposCharge.Proofs.S09StaA",
+        "NonposCharge.Proofs.S11FinC"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.PulDet",
+        "NonposCharge.Proofs.S11ConReg",
+        "NonposCharge.Proofs.S09StaA",
+        "NonposCharge.Proofs.S11FinC"
+      ],
+      "bytes": 8388
+    },
+    "AllChargeCovariance.DenPair": {
+      "path": "AllChargeCovariance/DenPair.lean",
+      "source_path": "lean/AllChargeCovariance/DenPair.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "d9eba24e80bd544fd1d0d22552a0e058fa0c4a46b176ff1e4435682d3e26524d",
+      "imports": [
+        "AllChargeCovariance.DenSeq"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenSeq"
+      ],
+      "bytes": 8684
+    },
+    "AllChargeCovariance.DenRare": {
+      "path": "AllChargeCovariance/DenRare.lean",
+      "source_path": "lean/AllChargeCovariance/DenRare.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "a2dee9574673d01eae1b72afd2d30ead7440519c1e3003ba8f24633839145133",
+      "imports": [
+        "AllChargeCovariance.DenSide",
+        "AllChargeCovariance.CloRare"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenSide",
+        "AllChargeCovariance.CloRare"
+      ],
+      "bytes": 11998
+    },
+    "AllChargeCovariance.DenRep": {
+      "path": "AllChargeCovariance/DenRep.lean",
+      "source_path": "lean/AllChargeCovariance/DenRep.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "6353c45134e5c28be67afef6f6396ac49391cebf6a636e4fa16ae97b8eca5b18",
+      "imports": [
+        "AllChargeCovariance.DenFam",
+        "AllChargeCovariance.CloChart",
+        "AllChargeCovariance.PulDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenFam",
+        "AllChargeCovariance.CloChart",
+        "AllChargeCovariance.PulDefs"
+      ],
+      "bytes": 8854
+    },
+    "AllChargeCovariance.DenSeq": {
+      "path": "AllChargeCovariance/DenSeq.lean",
+      "source_path": "lean/AllChargeCovariance/DenSeq.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "53902bd382ff50e02386b58d66abe3798f5c2fd04024cb1157d725fa10739d7c",
+      "imports": [
+        "AllChargeCovariance.DenCmp",
+        "AllChargeCovariance.PulChart",
+        "AllChargeCovariance.SkeCert"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenCmp",
+        "AllChargeCovariance.PulChart",
+        "AllChargeCovariance.SkeCert"
+      ],
+      "bytes": 8962
+    },
+    "AllChargeCovariance.DenSide": {
+      "path": "AllChargeCovariance/DenSide.lean",
+      "source_path": "lean/AllChargeCovariance/DenSide.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "caa7c17b6e9b7b376bf4d94aed76b6911e4ef697035ca39bbfa48448e5da3e54",
+      "imports": [
+        "AllChargeCovariance.CloSw",
+        "NonposCharge.Proofs.S12CloD"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CloSw",
+        "NonposCharge.Proofs.S12CloD"
+      ],
+      "bytes": 19973
+    },
+    "AllChargeCovariance.DenTail": {
+      "path": "AllChargeCovariance/DenTail.lean",
+      "source_path": "lean/AllChargeCovariance/DenTail.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "eeec380cebe4c6ea00849ffa7743d695c8de3702c397ad4d4606aeaf213d922b",
+      "imports": [
+        "AllChargeCovariance.DenCmp"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.DenCmp"
+      ],
+      "bytes": 7078
+    },
+    "AllChargeCovariance.FewDefs": {
+      "path": "AllChargeCovariance/FewDefs.lean",
+      "source_path": "lean/AllChargeCovariance/FewDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "5b32e3f544d6d88d27aebf1d911d299b671101312a3fa95e4e6ed4f307e875e1",
+      "imports": [
+        "AllChargeCovariance.SkeDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeDefs"
+      ],
+      "bytes": 3426
+    },
+    "AllChargeCovariance.FewDen": {
+      "path": "AllChargeCovariance/FewDen.lean",
+      "source_path": "lean/AllChargeCovariance/FewDen.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "815b28746de89d196c14071c9a5424ed49ff8f86fa62ab148081c3f94035e26a",
+      "imports": [
+        "AllChargeCovariance.FewDefs",
+        "NonposCharge.Proofs.S11CntF"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.FewDefs",
+        "NonposCharge.Proofs.S11CntF"
+      ],
+      "bytes": 11066
+    },
+    "AllChargeCovariance.FewFinal": {
+      "path": "AllChargeCovariance/FewFinal.lean",
+      "source_path": "lean/AllChargeCovariance/FewFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c34260ed33c695dcfee0077dd564bbcf626e82b8c4d5258d648d4a5fb6f24c1c",
+      "imports": [
+        "AllChargeCovariance.FewLab",
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.PulFinal",
+        "NonposCharge.Proofs.S10Sav"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.FewLab",
+        "AllChargeCovariance.DenDefs",
+        "AllChargeCovariance.PulFinal",
+        "NonposCharge.Proofs.S10Sav"
+      ],
+      "bytes": 8707
+    },
+    "AllChargeCovariance.FewLab": {
+      "path": "AllChargeCovariance/FewLab.lean",
+      "source_path": "lean/AllChargeCovariance/FewLab.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "5702ac44cbc312f273d94860809be45c63be21aa1c7653797ecd588300b47288",
+      "imports": [
+        "AllChargeCovariance.FewLoc",
+        "AllChargeCovariance.FewDen",
+        "NonposCharge.Proofs.S12AllA"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.FewLoc",
+        "AllChargeCovariance.FewDen",
+        "NonposCharge.Proofs.S12AllA"
+      ],
+      "bytes": 8397
+    },
+    "AllChargeCovariance.FewLoc": {
+      "path": "AllChargeCovariance/FewLoc.lean",
+      "source_path": "lean/AllChargeCovariance/FewLoc.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "37d47a897f47db00926f6d4463c8f2c52dc2fa7b9cb4613a505f0b8c389b9fb4",
+      "imports": [
+        "AllChargeCovariance.CoaLoc",
+        "AllChargeCovariance.CerStruct",
+        "AllChargeCovariance.FewDefs"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaLoc",
+        "AllChargeCovariance.CerStruct",
+        "AllChargeCovariance.FewDefs"
+      ],
+      "bytes": 11553
+    },
+    "AllChargeCovariance.GluDef": {
+      "path": "AllChargeCovariance/GluDef.lean",
+      "source_path": "lean/AllChargeCovariance/GluDef.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "0033708b6cf6b91f6ee3b995171a01330e5283e003965cd80b941a48d7ccab0e",
+      "imports": [
+        "AllChargeCovariance.StatementCheckInternal",
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckInternal",
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "bytes": 7208
+    },
+    "AllChargeCovariance.GluEq": {
+      "path": "AllChargeCovariance/GluEq.lean",
+      "source_path": "lean/AllChargeCovariance/GluEq.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "76922202bc732c1f0758512d6938649554e17b066be5f796f32dfc8874db9045",
+      "imports": [
+        "AllChargeCovariance.GluDef",
+        "AllChargeCovariance.PlaneCoupling"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.GluDef",
+        "AllChargeCovariance.PlaneCoupling"
+      ],
+      "bytes": 9547
+    },
+    "AllChargeCovariance.GluScale": {
+      "path": "AllChargeCovariance/GluScale.lean",
+      "source_path": "lean/AllChargeCovariance/GluScale.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "746fad3a8482c8fb80c395f0e0b5a1d6dd3c5e93b38a17c2c015efd636f59d04",
+      "imports": [
+        "AllChargeCovariance.PlaneInternal",
+        "PositiveQMetric.S01.Scaling"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneInternal",
+        "PositiveQMetric.S01.Scaling"
+      ],
+      "bytes": 2331
+    },
+    "AllChargeCovariance.GluSpace": {
+      "path": "AllChargeCovariance/GluSpace.lean",
+      "source_path": "lean/AllChargeCovariance/GluSpace.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "feef8c47d50db933719487adb99332d117a8e7dee5bf142f6e4f8a0926d87949",
+      "imports": [
+        "AllChargeCovariance.GluWeyl",
+        "AllChargeCovariance.PlaneCore",
+        "AllChargeCovariance.AdmFinal",
+        "NonposCharge.Proofs.S11BindBasic"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.GluWeyl",
+        "AllChargeCovariance.PlaneCore",
+        "AllChargeCovariance.AdmFinal",
+        "NonposCharge.Proofs.S11BindBasic"
+      ],
+      "bytes": 5539
+    },
+    "AllChargeCovariance.GluWeyl": {
+      "path": "AllChargeCovariance/GluWeyl.lean",
+      "source_path": "lean/AllChargeCovariance/GluWeyl.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ddcd869161c55ef06cd24e396044a2fcb34fe27e36aa7070ce4598ae710c43c3",
+      "imports": [
+        "AllChargeCovariance.GluEq",
+        "AllChargeCovariance.GluScale"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.GluEq",
+        "AllChargeCovariance.GluScale"
+      ],
+      "bytes": 10738
+    },
+    "AllChargeCovariance.LowDen": {
+      "path": "AllChargeCovariance/LowDen.lean",
+      "source_path": "lean/AllChargeCovariance/LowDen.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "508c17cf22ecd5618f28ecaba89cdc1add05bbdbd3d7fe2df1181b235756ca60",
+      "imports": [
+        "AllChargeCovariance.LowEvt",
+        "NonposCharge.Proofs.S10SysH"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.LowEvt",
+        "NonposCharge.Proofs.S10SysH"
+      ],
+      "bytes": 7489
+    },
+    "AllChargeCovariance.LowEvt": {
+      "path": "AllChargeCovariance/LowEvt.lean",
+      "source_path": "lean/AllChargeCovariance/LowEvt.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ce01cdb4b9aa28ba44ab965525aa41df890c6c23dc1a52a83a2d2dbd67077e08",
+      "imports": [
+        "AllChargeCovariance.CoaLoc",
+        "AllChargeCovariance.SkeLow",
+        "NonposCharge.Proofs.S09Den",
+        "NonposCharge.Proofs.S10SysF"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.CoaLoc",
+        "AllChargeCovariance.SkeLow",
+        "NonposCharge.Proofs.S09Den",
+        "NonposCharge.Proofs.S10SysF"
+      ],
+      "bytes": 16873
+    },
+    "AllChargeCovariance.LowFinal": {
+      "path": "AllChargeCovariance/LowFinal.lean",
+      "source_path": "lean/AllChargeCovariance/LowFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "1720bf9a95c45675472a6b102e094367e5b3efab256282d9ce163cfa59b6ef45",
+      "imports": [
+        "AllChargeCovariance.LowDen",
+        "AllChargeCovariance.CerTail",
+        "AllChargeCovariance.CerWindows",
+        "AllChargeCovariance.PulFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.LowDen",
+        "AllChargeCovariance.CerTail",
+        "AllChargeCovariance.CerWindows",
+        "AllChargeCovariance.PulFinal"
+      ],
+      "bytes": 5700
+    },
+    "AllChargeCovariance.MoebiusAux": {
+      "path": "AllChargeCovariance/MoebiusAux.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusAux.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "5e1fa2f2cad92854777e44ce83bdcdd977c73eebbcfd1d06fbcad97dcaf2b08f",
+      "imports": [
+        "Mathlib"
+      ],
+      "local_imports": [],
+      "bytes": 8324
+    },
+    "AllChargeCovariance.MoebiusFactor": {
+      "path": "AllChargeCovariance/MoebiusFactor.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusFactor.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c86e6ad6f0f90cb99548f850d0c9c160b30501e0c37bfc42550f692462b65263",
+      "imports": [
+        "AllChargeCovariance.MoebiusLiouville"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.MoebiusLiouville"
+      ],
+      "bytes": 6464
+    },
+    "AllChargeCovariance.MoebiusFinal": {
+      "path": "AllChargeCovariance/MoebiusFinal.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "b5567f8bc7466dfdf4d486b05e04386a9b7c83ed764a7518e3e339d7bc0dc0c8",
+      "imports": [
+        "AllChargeCovariance.MoebiusIdentity"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.MoebiusIdentity"
+      ],
+      "bytes": 6950
+    },
+    "AllChargeCovariance.MoebiusIdentity": {
+      "path": "AllChargeCovariance/MoebiusIdentity.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusIdentity.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "3bc6fff3d9cc16c12c9ad18e28c36b4bb928ee62109772e3acc93932dc415c2c",
+      "imports": [
+        "AllChargeCovariance.MoebiusFactor"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.MoebiusFactor"
+      ],
+      "bytes": 8223
+    },
+    "AllChargeCovariance.MoebiusLiouville": {
+      "path": "AllChargeCovariance/MoebiusLiouville.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusLiouville.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c96975283c438170353400ca3aa8d66f338e2ecc620907a05665d92186a3b06d",
+      "imports": [
+        "AllChargeCovariance.MoebiusStruct"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.MoebiusStruct"
+      ],
+      "bytes": 12574
+    },
+    "AllChargeCovariance.MoebiusStruct": {
+      "path": "AllChargeCovariance/MoebiusStruct.lean",
+      "source_path": "lean/AllChargeCovariance/MoebiusStruct.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "93dfb0f6509a58a1403e9f32f791cdd68bf4a6aa6989908ddaa609a989fbd60c",
+      "imports": [
+        "AllChargeCovariance.MoebiusAux"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.MoebiusAux"
+      ],
+      "bytes": 7059
+    },
+    "AllChargeCovariance.PlaneCompact": {
+      "path": "AllChargeCovariance/PlaneCompact.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneCompact.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "4e019980423f17be7d9e8e480dd3949094b6a7be07a0bc18c76a755b16416454",
+      "imports": [
+        "AllChargeCovariance.PlaneInternal",
+        "LQGMetric.Meas.UM"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneInternal",
+        "LQGMetric.Meas.UM"
+      ],
+      "bytes": 13367
+    },
+    "AllChargeCovariance.PlaneConjDomain": {
+      "path": "AllChargeCovariance/PlaneConjDomain.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneConjDomain.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c7884a618ae397311c053f0d6978f67f54ee0e0b523e7c25842295ca248ab4ed",
+      "imports": [
+        "AllChargeCovariance.PlaneConjStrong"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneConjStrong"
+      ],
+      "bytes": 3504
+    },
+    "AllChargeCovariance.PlaneConjField": {
+      "path": "AllChargeCovariance/PlaneConjField.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneConjField.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "f9743446c2d3ed481e555887bc258bf3ad4911bd209fe06580c76d26131035d5",
+      "imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "local_imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "bytes": 7992
+    },
+    "AllChargeCovariance.PlaneConjMetric": {
+      "path": "AllChargeCovariance/PlaneConjMetric.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneConjMetric.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "e76a060364bd9ffdc6871ee77a1b673cb00a49a9a6df1ee9ed928ca18b42f727",
+      "imports": [
+        "AllChargeCovariance.PlaneConjField"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneConjField"
+      ],
+      "bytes": 7945
+    },
+    "AllChargeCovariance.PlaneConjStrong": {
+      "path": "AllChargeCovariance/PlaneConjStrong.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneConjStrong.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "db80c735be3e79ef450627fe7a192da307977066e7f211e830d3945939243837",
+      "imports": [
+        "AllChargeCovariance.PlaneConjMetric"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneConjMetric"
+      ],
+      "bytes": 8428
+    },
+    "AllChargeCovariance.PlaneCopy": {
+      "path": "AllChargeCovariance/PlaneCopy.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneCopy.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "412bba41188b4b875348816557aa865789a4dfdfa34b666e1668e0c36f7181a7",
+      "imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "local_imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "bytes": 6148
+    },
+    "AllChargeCovariance.PlaneCore": {
+      "path": "AllChargeCovariance/PlaneCore.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneCore.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "430d0162d52a0055eade20eb71b3a1699b32617a1c54f1bd022c7d211ca356d1",
+      "imports": [
+        "AllChargeCovariance.PlaneExists",
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneExists",
+        "AllChargeCovariance.StatementCheckForms"
+      ],
+      "bytes": 10042
+    },
+    "AllChargeCovariance.PlaneCoupling": {
+      "path": "AllChargeCovariance/PlaneCoupling.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneCoupling.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c03af3047cea4835f785f350ea28c111ee5c90b62c40de3756d4488146e814b0",
+      "imports": [
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.PlaneVersion",
+        "AllChargeCovariance.StatementCheckInternal",
+        "SupercriticalConformalCovariance.Transport.FactorCriterion"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.PlaneVersion",
+        "AllChargeCovariance.StatementCheckInternal",
+        "SupercriticalConformalCovariance.Transport.FactorCriterion"
+      ],
+      "bytes": 16767
+    },
+    "AllChargeCovariance.PlaneExists": {
+      "path": "AllChargeCovariance/PlaneExists.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneExists.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "a50a91fecc279146023f37a1da999f6f7cf6f0794dace1f93bd551a778ed3814",
+      "imports": [
+        "AllChargeCovariance.PlaneFunctional",
+        "AllChargeCovariance.PlaneGlueMetric"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneFunctional",
+        "AllChargeCovariance.PlaneGlueMetric"
+      ],
+      "bytes": 11352
+    },
+    "AllChargeCovariance.PlaneFieldMap": {
+      "path": "AllChargeCovariance/PlaneFieldMap.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneFieldMap.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "bf8c4c60651ab64d0469b4ea8647c8f01009c12c6d0648a8a5a84e6b8b7ab1f8",
+      "imports": [
+        "AllChargeCovariance.PlaneMap",
+        "LQGMetric.Field.ZeroBoundaryAffine"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneMap",
+        "LQGMetric.Field.ZeroBoundaryAffine"
+      ],
+      "bytes": 10353
+    },
+    "AllChargeCovariance.PlaneFinal": {
+      "path": "AllChargeCovariance/PlaneFinal.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "1d4a64ca7ab175fd24284bc9950f9798abed09b5a5a315d38a68bd6c93c41098",
+      "imports": [
+        "AllChargeCovariance.PlaneFieldMap",
+        "PositiveQMetric.Metric.PlanarBridge",
+        "SupercriticalLQGUniqueness.B2.LscTop.Compact"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneFieldMap",
+        "PositiveQMetric.Metric.PlanarBridge",
+        "SupercriticalLQGUniqueness.B2.LscTop.Compact"
+      ],
+      "bytes": 9781
+    },
+    "AllChargeCovariance.PlaneFunctional": {
+      "path": "AllChargeCovariance/PlaneFunctional.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneFunctional.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "0fb9656f88131ae85f69c88629acf6f5ca5df6479c2b880d025386857e1b0acb",
+      "imports": [
+        "AllChargeCovariance.PlaneCoupling"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneCoupling"
+      ],
+      "bytes": 5936
+    },
+    "AllChargeCovariance.PlaneGlue": {
+      "path": "AllChargeCovariance/PlaneGlue.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneGlue.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "5433cc38604354a20f66371a3c98d4e3c9075a6aed1d12eaae6dd54d98f62fb3",
+      "imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "local_imports": [
+        "SupercriticalConformalCovariance.Root.AllXi"
+      ],
+      "bytes": 10817
+    },
+    "AllChargeCovariance.PlaneGlueMetric": {
+      "path": "AllChargeCovariance/PlaneGlueMetric.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneGlueMetric.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "d66753956585f8eabbe06d06a2ba6796dd45eed181f27eb22bdcc949826ad620",
+      "imports": [
+        "AllChargeCovariance.PlaneInternal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneInternal"
+      ],
+      "bytes": 9321
+    },
+    "AllChargeCovariance.PlaneInternal": {
+      "path": "AllChargeCovariance/PlaneInternal.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneInternal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ffa7aac48522f536514dca87994fd8d9c4ad26aa87a4b3258752febeab59cee6",
+      "imports": [
+        "AllChargeCovariance.PlaneGlue",
+        "AllChargeCovariance.StatementField"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneGlue",
+        "AllChargeCovariance.StatementField"
+      ],
+      "bytes": 16646
+    },
+    "AllChargeCovariance.PlaneMap": {
+      "path": "AllChargeCovariance/PlaneMap.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneMap.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "4c2bca47f1efdbbdf50c14174657cf420c0ca359f02d8807f344565a43071b24",
+      "imports": [
+        "AllChargeCovariance.PlaneCore",
+        "AllChargeCovariance.PlaneConjDomain"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneCore",
+        "AllChargeCovariance.PlaneConjDomain"
+      ],
+      "bytes": 4704
+    },
+    "AllChargeCovariance.PlaneVersion": {
+      "path": "AllChargeCovariance/PlaneVersion.lean",
+      "source_path": "lean/AllChargeCovariance/PlaneVersion.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "80bed85cd312ebd10f155a6a1864c74709c67d49a71b4e173a463921866a8f24",
+      "imports": [
+        "AllChargeCovariance.PlaneCompact"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PlaneCompact"
+      ],
+      "bytes": 10604
+    },
+    "AllChargeCovariance.ProofFinal": {
+      "path": "AllChargeCovariance/ProofFinal.lean",
+      "source_path": "lean/AllChargeCovariance/ProofFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "1c264cb707976521290b01058107fd3b7516de2342fe6abd3ac13ee8d9dfd8f6",
+      "imports": [
+        "AllChargeCovariance.SkeFinal",
+        "AllChargeCovariance.LowFinal",
+        "AllChargeCovariance.DenFinal",
+        "AllChargeCovariance.FewFinal",
+        "AllChargeCovariance.CerFinal",
+        "AllChargeCovariance.PulFinal",
+        "AllChargeCovariance.PlaneFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeFinal",
+        "AllChargeCovariance.LowFinal",
+        "AllChargeCovariance.DenFinal",
+        "AllChargeCovariance.FewFinal",
+        "AllChargeCovariance.CerFinal",
+        "AllChargeCovariance.PulFinal",
+        "AllChargeCovariance.PlaneFinal"
+      ],
+      "bytes": 1893
+    },
+    "AllChargeCovariance.PulChart": {
+      "path": "AllChargeCovariance/PulChart.lean",
+      "source_path": "lean/AllChargeCovariance/PulChart.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "2b4419ad5f488e6193e3980e469e9b27890042114e356ab43cf1acf8e64e013f",
+      "imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.ChaFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.ChaFinal"
+      ],
+      "bytes": 1870
+    },
+    "AllChargeCovariance.PulDefs": {
+      "path": "AllChargeCovariance/PulDefs.lean",
+      "source_path": "lean/AllChargeCovariance/PulDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "570087a6409298374f19cba345a87cc03bb18f7791c72e1d970718d59e0aedc5",
+      "imports": [
+        "AllChargeCovariance.ChaDefs",
+        "AllChargeCovariance.GluDef",
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.PlaneInternal",
+        "NonposCharge.Defs.S09"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.ChaDefs",
+        "AllChargeCovariance.GluDef",
+        "AllChargeCovariance.PlaneCopy",
+        "AllChargeCovariance.PlaneInternal",
+        "NonposCharge.Defs.S09"
+      ],
+      "bytes": 12606
+    },
+    "AllChargeCovariance.PulDet": {
+      "path": "AllChargeCovariance/PulDet.lean",
+      "source_path": "lean/AllChargeCovariance/PulDet.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "4b83f53783a6f52e0da94c37aeb276056ab35655e4dc12445a8d83d4ce24e458",
+      "imports": [
+        "AllChargeCovariance.PulDefs",
+        "NonposCharge.Proofs.S14StrMet",
+        "NonposCharge.Proofs.S09StaA"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDefs",
+        "NonposCharge.Proofs.S14StrMet",
+        "NonposCharge.Proofs.S09StaA"
+      ],
+      "bytes": 14318
+    },
+    "AllChargeCovariance.PulFinal": {
+      "path": "AllChargeCovariance/PulFinal.lean",
+      "source_path": "lean/AllChargeCovariance/PulFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "b677f4a4fc2c971670fcef20e6eb6c248325085088f02fab2b8d5519986629f8",
+      "imports": [
+        "AllChargeCovariance.PulZoom",
+        "AllChargeCovariance.PulWeyl"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulZoom",
+        "AllChargeCovariance.PulWeyl"
+      ],
+      "bytes": 10550
+    },
+    "AllChargeCovariance.PulFun": {
+      "path": "AllChargeCovariance/PulFun.lean",
+      "source_path": "lean/AllChargeCovariance/PulFun.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "2bbfde9c4c0653922e7feaaeebe46763d996689db2e047c70a4d0e13f660c3e1",
+      "imports": [
+        "AllChargeCovariance.PulDet",
+        "AllChargeCovariance.PulMap",
+        "AllChargeCovariance.PlaneCoupling",
+        "AllChargeCovariance.GluSpace",
+        "NonposCharge.Proofs.S14SysC",
+        "NonposCharge.Proofs.S13Bor"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDet",
+        "AllChargeCovariance.PulMap",
+        "AllChargeCovariance.PlaneCoupling",
+        "AllChargeCovariance.GluSpace",
+        "NonposCharge.Proofs.S14SysC",
+        "NonposCharge.Proofs.S13Bor"
+      ],
+      "bytes": 15845
+    },
+    "AllChargeCovariance.PulMap": {
+      "path": "AllChargeCovariance/PulMap.lean",
+      "source_path": "lean/AllChargeCovariance/PulMap.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "c8a7ca8246aa845916e1bf9fc32afbac4d1ddee77873677565bcaf263db10776",
+      "imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.AdmCov",
+        "AllChargeCovariance.RotFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.AdmCov",
+        "AllChargeCovariance.RotFinal"
+      ],
+      "bytes": 8900
+    },
+    "AllChargeCovariance.PulRep": {
+      "path": "AllChargeCovariance/PulRep.lean",
+      "source_path": "lean/AllChargeCovariance/PulRep.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "e047564239cae9204f1f85801f107aa0702c994d7fb5b3e292cb06fee66aad7b",
+      "imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.AdmFinal",
+        "AllChargeCovariance.GluSpace",
+        "AllChargeCovariance.RotFinal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.AdmFinal",
+        "AllChargeCovariance.GluSpace",
+        "AllChargeCovariance.RotFinal"
+      ],
+      "bytes": 16029
+    },
+    "AllChargeCovariance.PulWeyl": {
+      "path": "AllChargeCovariance/PulWeyl.lean",
+      "source_path": "lean/AllChargeCovariance/PulWeyl.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "2e8aa45c443b6df8429285746fb2baa7f945ada4cd07963b3f986b9fd9a809c2",
+      "imports": [
+        "AllChargeCovariance.PulDet",
+        "NonposCharge.Proofs.S16Set"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDet",
+        "NonposCharge.Proofs.S16Set"
+      ],
+      "bytes": 9923
+    },
+    "AllChargeCovariance.PulZoom": {
+      "path": "AllChargeCovariance/PulZoom.lean",
+      "source_path": "lean/AllChargeCovariance/PulZoom.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "935949fba34d0a6936c9e51234c2f3677d624a8884b9be99d3b32c9c483a71b2",
+      "imports": [
+        "AllChargeCovariance.PulFun",
+        "AllChargeCovariance.PulRep"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulFun",
+        "AllChargeCovariance.PulRep"
+      ],
+      "bytes": 8777
+    },
+    "AllChargeCovariance.RotField": {
+      "path": "AllChargeCovariance/RotField.lean",
+      "source_path": "lean/AllChargeCovariance/RotField.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "0c9b294b975d3f6f0eb5aa2b7b24bb0922696b791d447968b147f44b146dc4a2",
+      "imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "AllChargeCovariance.StatementCheckForms",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLQGMetric.Field.Measurable"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "AllChargeCovariance.StatementCheckForms",
+        "HigherDimLQGMetric.Field.Affine",
+        "HigherDimLQGMetric.Field.Measurable"
+      ],
+      "bytes": 7994
+    },
+    "AllChargeCovariance.RotFinal": {
+      "path": "AllChargeCovariance/RotFinal.lean",
+      "source_path": "lean/AllChargeCovariance/RotFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "ddcfa0102b9ed65cb014015cb56f5f17f5ffc902a555f85cf70835d97106e356",
+      "imports": [
+        "AllChargeCovariance.RotStrong",
+        "AllChargeCovariance.StatementCheckInternal"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.RotStrong",
+        "AllChargeCovariance.StatementCheckInternal"
+      ],
+      "bytes": 8640
+    },
+    "AllChargeCovariance.RotMetric": {
+      "path": "AllChargeCovariance/RotMetric.lean",
+      "source_path": "lean/AllChargeCovariance/RotMetric.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "453737315428cc9d53784b3b5de4c102127fb7b4b679376cd8436aaa8ccf9537",
+      "imports": [
+        "NonposCharge.Defs.Metric"
+      ],
+      "local_imports": [
+        "NonposCharge.Defs.Metric"
+      ],
+      "bytes": 6858
+    },
+    "AllChargeCovariance.RotStrong": {
+      "path": "AllChargeCovariance/RotStrong.lean",
+      "source_path": "lean/AllChargeCovariance/RotStrong.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "18a80dd97e2d5972cd49ebc2335a360553842d644b0aecee1e6258f4c4dd6549",
+      "imports": [
+        "AllChargeCovariance.RotField",
+        "AllChargeCovariance.RotMetric",
+        "AllChargeCovariance.StatementCheckMetric"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.RotField",
+        "AllChargeCovariance.RotMetric",
+        "AllChargeCovariance.StatementCheckMetric"
+      ],
+      "bytes": 12273
+    },
+    "AllChargeCovariance.SkeAll": {
+      "path": "AllChargeCovariance/SkeAll.lean",
+      "source_path": "lean/AllChargeCovariance/SkeAll.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "639901aada4f4a2ee1accda3ce70572951790e77b8a0ead382acfc6ced9be840",
+      "imports": [
+        "AllChargeCovariance.SkeOpt",
+        "NonposCharge.Proofs.S14StrMet",
+        "NonposCharge.Proofs.S14SysC",
+        "NonposCharge.Proofs.S14Ax",
+        "NonposCharge.Proofs.S12Glo",
+        "NonposCharge.Proofs.S13Gdf"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeOpt",
+        "NonposCharge.Proofs.S14StrMet",
+        "NonposCharge.Proofs.S14SysC",
+        "NonposCharge.Proofs.S14Ax",
+        "NonposCharge.Proofs.S12Glo",
+        "NonposCharge.Proofs.S13Gdf"
+      ],
+      "bytes": 8973
+    },
+    "AllChargeCovariance.SkeCert": {
+      "path": "AllChargeCovariance/SkeCert.lean",
+      "source_path": "lean/AllChargeCovariance/SkeCert.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "48b70e9f4e9ce31c22c11655311fb416cf2569c811bf882b3ebc38638a90fc84",
+      "imports": [
+        "AllChargeCovariance.SkeLow",
+        "AllChargeCovariance.ChaFinal",
+        "NonposCharge.Proofs.S14TaiLab"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeLow",
+        "AllChargeCovariance.ChaFinal",
+        "NonposCharge.Proofs.S14TaiLab"
+      ],
+      "bytes": 10369
+    },
+    "AllChargeCovariance.SkeDefs": {
+      "path": "AllChargeCovariance/SkeDefs.lean",
+      "source_path": "lean/AllChargeCovariance/SkeDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "8fca7830ed68168b2f3cb169e2b30eee3726dc4b263ffbd1014388bb27f26fa7",
+      "imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.CerDefs",
+        "NonposCharge.Defs.S12b"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.PulDefs",
+        "AllChargeCovariance.CerDefs",
+        "NonposCharge.Defs.S12b"
+      ],
+      "bytes": 4600
+    },
+    "AllChargeCovariance.SkeFinal": {
+      "path": "AllChargeCovariance/SkeFinal.lean",
+      "source_path": "lean/AllChargeCovariance/SkeFinal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "6b5e1131534f16a2557f5579677831cbcb7a8fd994ee0c6b09ce1b1837302340",
+      "imports": [
+        "AllChargeCovariance.SkeAll",
+        "AllChargeCovariance.GluSpace"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeAll",
+        "AllChargeCovariance.GluSpace"
+      ],
+      "bytes": 16928
+    },
+    "AllChargeCovariance.SkeLow": {
+      "path": "AllChargeCovariance/SkeLow.lean",
+      "source_path": "lean/AllChargeCovariance/SkeLow.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "fc3bcb644ee82db4ff25b2b84a661a92b94633f520e00fd05a270ff670addabd",
+      "imports": [
+        "AllChargeCovariance.SkeDefs",
+        "NonposCharge.Proofs.S11FinD",
+        "NonposCharge.Proofs.S11Dsc",
+        "NonposCharge.Proofs.S11BindBasic",
+        "NonposCharge.Proofs.S10Sav",
+        "NonposCharge.Proofs.S08OccSca",
+        "NonposCharge.Proofs.S09ApxTail",
+        "NonposCharge.Proofs.S15Sep",
+        "NonposCharge.Checks.S09"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeDefs",
+        "NonposCharge.Proofs.S11FinD",
+        "NonposCharge.Proofs.S11Dsc",
+        "NonposCharge.Proofs.S11BindBasic",
+        "NonposCharge.Proofs.S10Sav",
+        "NonposCharge.Proofs.S08OccSca",
+        "NonposCharge.Proofs.S09ApxTail",
+        "NonposCharge.Proofs.S15Sep",
+        "NonposCharge.Checks.S09"
+      ],
+      "bytes": 14475
+    },
+    "AllChargeCovariance.SkeOpt": {
+      "path": "AllChargeCovariance/SkeOpt.lean",
+      "source_path": "lean/AllChargeCovariance/SkeOpt.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "5680616b567f282c82ca23305b77f423fafa0885f1e1df9fdab01f0bf625d086",
+      "imports": [
+        "AllChargeCovariance.SkeCert",
+        "NonposCharge.Proofs.S10OneD",
+        "NonposCharge.Proofs.S12All"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.SkeCert",
+        "NonposCharge.Proofs.S10OneD",
+        "NonposCharge.Proofs.S12All"
+      ],
+      "bytes": 10668
+    },
+    "AllChargeCovariance.StatementCheckDiffeo": {
+      "path": "AllChargeCovariance/StatementCheckDiffeo.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckDiffeo.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "ea6a00eb06de043a170ffe4f027e8cad9cd1b369e96050aa6568b24771835a27",
+      "imports": [
+        "AllChargeCovariance.StatementCheckMap",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckMap"
+      ],
+      "bytes": 3452
+    },
+    "AllChargeCovariance.StatementCheckField": {
+      "path": "AllChargeCovariance/StatementCheckField.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckField.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "64bd9094c40ca00c4be71162a10066e0e948170b46b8a53511d1f98a3ea82a5d",
+      "imports": [
+        "AllChargeCovariance.StatementDefs",
+        "LQGMetric.Statement.GFF",
+        "HigherDimLQGMetric.Frozen.RestrictTo",
+        "HigherDimLQGMetric.Frozen.IsLGFPlusCont"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementDefs",
+        "LQGMetric.Statement.GFF",
+        "HigherDimLQGMetric.Frozen.RestrictTo",
+        "HigherDimLQGMetric.Frozen.IsLGFPlusCont"
+      ],
+      "bytes": 12936
+    },
+    "AllChargeCovariance.StatementCheckForms": {
+      "path": "AllChargeCovariance/StatementCheckForms.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckForms.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "27d3e0204ba101dea51511c0e32da38f813b9e706f62a32a842cf8bb53f7ef29",
+      "imports": [
+        "AllChargeCovariance.StatementCheckMap",
+        "HigherDimLQGMetric.Frozen.AffineComp",
+        "HigherDimLQGMetric.Frozen.AddConst"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckMap",
+        "HigherDimLQGMetric.Frozen.AffineComp",
+        "HigherDimLQGMetric.Frozen.AddConst"
+      ],
+      "bytes": 8387
+    },
+    "AllChargeCovariance.StatementCheckInternal": {
+      "path": "AllChargeCovariance/StatementCheckInternal.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckInternal.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "6f3d2a68a729dfaf3c1092d83b703ee06854ecfe35a1ada3972286585e62b0fb",
+      "imports": [
+        "AllChargeCovariance.StatementCheckMetric",
+        "SupercriticalConformalCovariance.Domain.Locality",
+        "SupercriticalConformalCovariance.Domain.Sample",
+        "HigherDimLQGMetric.Modulus.Tilt"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckMetric",
+        "SupercriticalConformalCovariance.Domain.Locality",
+        "SupercriticalConformalCovariance.Domain.Sample",
+        "HigherDimLQGMetric.Modulus.Tilt"
+      ],
+      "bytes": 10030
+    },
+    "AllChargeCovariance.StatementCheckMap": {
+      "path": "AllChargeCovariance/StatementCheckMap.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckMap.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "ddbd3d41ebc578c141b090dc829d7c1c6e6c02614b699ed96ea60bca841ddec3",
+      "imports": [
+        "AllChargeCovariance.StatementDefs",
+        "Mathlib.Analysis.InnerProductSpace.NormDet"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementDefs"
+      ],
+      "bytes": 8209
+    },
+    "AllChargeCovariance.StatementCheckMetric": {
+      "path": "AllChargeCovariance/StatementCheckMetric.lean",
+      "source_path": "lean/AllChargeCovariance/StatementCheckMetric.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "34e7a110d76e1f449b17df459ed75922190de6b85dfb7a4d010f778e0de9c7d5",
+      "imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "NonposCharge.Proofs.S16Mai",
+        "NonposCharge.Proofs.S15ThA",
+        "NonposCharge.Proofs.S14Ax",
+        "PositiveQMetric.S01.Theorem12",
+        "PositiveQMetric.S07.Final",
+        "PositiveQMetric.S10.B2_Final",
+        "PositiveQMetric.Frozen.Theorem12",
+        "PositiveQMetric.StatementProvider.UpperExponentFinite"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementCheckField",
+        "NonposCharge.Proofs.S16Mai",
+        "NonposCharge.Proofs.S15ThA",
+        "NonposCharge.Proofs.S14Ax",
+        "PositiveQMetric.S01.Theorem12",
+        "PositiveQMetric.S07.Final",
+        "PositiveQMetric.S10.B2_Final",
+        "PositiveQMetric.Frozen.Theorem12",
+        "PositiveQMetric.StatementProvider.UpperExponentFinite"
+      ],
+      "bytes": 12065
+    },
+    "AllChargeCovariance.StatementDefs": {
+      "path": "AllChargeCovariance/StatementDefs.lean",
+      "source_path": "lean/AllChargeCovariance/StatementDefs.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "sha256": "f4b9222a1060fa03c87b0b5303defccb4692d97d631b10d8fb6316bf9578f522",
+      "imports": [
+        "AllChargeCovariance.StatementField",
+        "AllChargeCovariance.StatementInversion",
+        "NonposCharge.Defs.Axioms",
+        "NonposCharge.Defs.Crossing",
+        "SupercriticalLQGUniqueness.Frozen.IsStrongLQGMetric",
+        "SupercriticalLQGUniqueness.Frozen.IsLFPPExponent"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementField",
+        "AllChargeCovariance.StatementInversion",
+        "NonposCharge.Defs.Axioms",
+        "NonposCharge.Defs.Crossing",
+        "SupercriticalLQGUniqueness.Frozen.IsStrongLQGMetric",
+        "SupercriticalLQGUniqueness.Frozen.IsLFPPExponent"
+      ],
+      "bytes": 9094
+    },
+    "AllChargeCovariance.StatementDiffeo": {
+      "path": "AllChargeCovariance/StatementDiffeo.lean",
+      "source_path": "lean/AllChargeCovariance/StatementDiffeo.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "2c9557377c3dee879e7ea9a06dfb6eb6797a84f5298445dd4fa90ab5e001a8ff",
+      "imports": [
+        "Mathlib.Analysis.Distribution.Distribution",
+        "Mathlib.Analysis.Calculus.Conformal.NormedSpace",
+        "Mathlib.Analysis.Calculus.ContDiff.Bounds",
+        "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+        "Mathlib.Analysis.InnerProductSpace.Calculus"
+      ],
+      "local_imports": [],
+      "bytes": 17132
+    },
+    "AllChargeCovariance.StatementField": {
+      "path": "AllChargeCovariance/StatementField.lean",
+      "source_path": "lean/AllChargeCovariance/StatementField.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "21f332b084f11d7530cefb353b8a34e45fff2dd6e8cd85ddeebdce6109202b80",
+      "imports": [
+        "AllChargeCovariance.StatementDiffeo",
+        "PositiveQMetric.Metric.LowerSemicontinuous",
+        "Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def",
+        "Mathlib.Probability.Moments.Covariance",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap",
+        "Mathlib.Dynamics.Ergodic.MeasurePreserving"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementDiffeo",
+        "PositiveQMetric.Metric.LowerSemicontinuous"
+      ],
+      "bytes": 8341
+    },
+    "AllChargeCovariance.StatementInversion": {
+      "path": "AllChargeCovariance/StatementInversion.lean",
+      "source_path": "lean/AllChargeCovariance/StatementInversion.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "comments edited for the release",
+      "sha256": "885bf416c7eb1725bd0558a4cba273737bd680c0d76cb399b4631452055de78e",
+      "imports": [
+        "AllChargeCovariance.StatementDiffeo",
+        "Mathlib.Geometry.Euclidean.Inversion.Calculus"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.StatementDiffeo"
+      ],
+      "bytes": 2730
+    },
+    "AllChargeCovariance": {
+      "path": "AllChargeCovariance.lean",
+      "source_commit": "69d97e3a50438122dddbd609e3ec3c9aa5c41855",
+      "release_transform": "library root written for this release",
+      "sha256": "f1e63812d1cc88fe9f25cf9286e1f22de92155abf05459a88755cc12f8f6f6b2",
+      "imports": [
+        "AllChargeCovariance.ProofFinal",
+        "AllChargeCovariance.StatementCheckDiffeo"
+      ],
+      "local_imports": [
+        "AllChargeCovariance.ProofFinal",
+        "AllChargeCovariance.StatementCheckDiffeo"
+      ],
+      "bytes": 945
     }
   }
 }

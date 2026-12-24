@@ -29,8 +29,9 @@ RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.l
   ('SmallParameterAllDim.Check','results/small-parameter-every-dimension/Check.lean','SMALL_PARAMETER_ALL_DIM_AUDIT'),
   ('LocalMeasureNonexistence.Check','results/local-measure-nonexistence/Check.lean','LOCAL_MEASURE_NONEXISTENCE_AUDIT'),
   ('LFPPSmallDisorder.Check','results/lfpp-small-disorder/Check.lean','LFPP_SMALL_DISORDER_AUDIT'),
-  ('NonposCharge.Check','results/nonpositive-charge-metric/Check.lean','NONPOSITIVE_CHARGE_METRIC_AUDIT')]
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge']
+  ('NonposCharge.Check','results/nonpositive-charge-metric/Check.lean','NONPOSITIVE_CHARGE_METRIC_AUDIT'),
+  ('AllChargeCovariance.Check','results/all-charge-conformal-covariance/Check.lean','ALL_CHARGE_CONFORMAL_COVARIANCE_AUDIT')]
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge','AllChargeCovariance']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):

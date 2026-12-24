@@ -47,3 +47,4 @@ lean_lib CriticalCase
 lean_lib LocalMeasureNonexistence
 lean_lib LFPPSmallDisorder
 lean_lib NonposCharge
+lean_lib AllChargeCovariance

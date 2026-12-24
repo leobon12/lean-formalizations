@@ -1070,3 +1070,68 @@ lake exe cache get
 lake build NonposCharge
 lake env lean results/nonpositive-charge-metric/Check.lean
 ```
+
+## Conformal covariance of exponential metrics at every set-to-set charge, in every dimension d ≥ 2 (2026-12-24)
+
+**What was added.** `AllChargeCovariance`: Theorem 1.1 of *Conformal covariance of exponential metrics at every set-to-set charge*,
+**in full**, for every d ≥ 2, every ψ > 0, every sign of the charge, every conformal diffeomorphism between open subsets of ℝ^d and
+every locally admissible field, with no other assumptions ([guide](results/all-charge-conformal-covariance/), with a
+[comparison with the numbered results of the paper](results/all-charge-conformal-covariance/RESULTS.md)).
+
+The new root is `AllChargeCovariance`, a library root written for this release. It imports the module of the final theorems and one
+file with checks of the definitions. Its import closure has 8,821 local modules. Of these, 8,702 were already released (2,095
+`PositiveQMetric`, 1,502 `SupercriticalLQGUniqueness` with 6 `SLU*`/`BR1Bridges`/`NV1Evidence` modules, 1,405 `LQGMetric`, 981
+`HigherDimLQGMetric`, 769 `QuantumZipper`, 509 `NonposCharge`, 262 `ParameterizedWalk`, 250 `LBMHigherDim`, 250
+`SupercriticalConformalCovariance`, 148 `GMCTilings`, 144 `BouRabeeGwynne`, 130 `HigherDimLFPP`, 107 `LQGDimension`, 41
+`GaussianLQG`, 31 `ReflectedWalk`, 29 `ConformalDimension`, 19 `SmallGammaGeodesics`, 14 `HigherDimLQGContinuity`, 9
+`MinkowskiContent`, 1 `InteractingSLE`) and are unchanged. The export adds 119 files: the 118 files of `AllChargeCovariance` and one
+module of the positive-Q development which the earlier releases did not need, `PositiveQMetric.Metric.PlanarBridge` (copied
+byte-for-byte from its source commit `cef45748405ac530e2c387acd5ec669c95224b2c`). No previously released Lean file changes.
+
+**How the library files differ from the development files** (source commit `69d97e3a50438122dddbd609e3ec3c9aa5c41855`). 13 are
+byte-identical. 103 differ in comments only. In `CerStruct.lean` one line differs as well: `open NonposCharge hiding noise_scaling`
+is now `open NonposCharge`, because the hidden name belongs to a development file which is not released. One file is the library root. The
+development file with the statements of the two theorems before they were proved is not released; `ProofFinal.lean` has the same
+statements, with proofs. The manifest records these transformations file by file (`release_transform`).
+
+Of the 8,702 released dependencies, 8,681 have the same code as the files that the proofs were compiled with, up to comments. The other
+21 are files whose code was changed in an earlier release: 8 of `NonposCharge` (see the previous section; one of them was written for
+that release) and 13 planar files in which names of internal lemmas were changed. These 21 were compiled again for the checks below.
+
+Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains `lean_lib AllChargeCovariance`, the manifest one
+root. `scripts/verify.py` compiles the focused certificate `results/all-charge-conformal-covariance/Check.lean` after the existing ones
+(`RELEASE_AUDITS`). As in the previous releases, the theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is
+not changed. The import closures are large: 68 of the new modules exceed the limit of 8,192 MB, so the verifier compiles each of them a second time,
+alone, with 12,288 MB, as it does for every such module.
+
+**Checks before export (development records).**
+- **Statements.** Two independent audits by AI reviewers of the Lean statements and of all definitions below them, one for the
+  wording and one for the truth and for degenerate cases. The statement files were fixed by checksum before the proofs of the theorem,
+  and the types of the proved theorems were compared with them.
+- **Clean rebuild** of the 116 modules of the library below the two theorems, in a separate copy of the source commit, on 23 December
+  2026, without errors.
+- **Kernel:** `leanchecker` replayed these 116 modules without an error (each module against its compiled imports; Mathlib and the previously
+  released libraries were not replayed again).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 26,501 files (`scripts/verify.py --scan-only`).
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** the 119 new files and the 21 files named above were compiled from the exported text with the verifier's per-module command
+  (`lean -j1 -M8192`, and `-M12288` for the 68 modules which stop at the first limit), against compiled dependencies with the same code. No errors.
+- **Kernel, exported text:** `leanchecker` replayed the 139 of these 140 modules which have declarations (117 of `AllChargeCovariance`, and the 22 other ones)
+  without an error, each against its compiled imports. The remaining file, the library root `AllChargeCovariance.lean`, contains only
+  imports and was not replayed.
+- **Focused certificate:** `results/all-charge-conformal-covariance/Check.lean`, compiled against that build, **passed**. All axiom
+  reports list only `propext`, `Classical.choice` and `Quot.sound`. The whole-declaration audit covered 138,981 project
+  declarations (241,923 reachable), with the three standard axioms only.
+- **Fresh compile of the dependencies:** not repeated on the staged tree; the public workflow compiles every module from the
+  exported files.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build AllChargeCovariance
+lake env lean results/all-charge-conformal-covariance/Check.lean
+```
