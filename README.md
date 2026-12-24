@@ -62,3 +62,9 @@ This is a selected source snapshot from a private development repository. It inc
 Some shared dependency modules contain auxiliary results or statement definitions. The publication claims are exactly the named proof declarations in the table's READMEs; a definition of a proposition alone is not a proof.
 
 The original mathematical results are credited to the paper authors above. Existing source-file attribution is retained.
+
+## License
+
+The Lean code of this repository and its documentation are released under the Apache License, Version 2.0; see [`LICENSE`](LICENSE).
+
+Code by others keeps its own copyright notices and license, which is also Apache 2.0: the libraries `MathFin/` and `BrownianMotion/`, the port of the Jordan curve theorem ([`vendor/NOTICE.md`](vendor/NOTICE.md)) and the files in `BouRabeeGwynne/Upstream/`. The papers whose results are formalized here belong to their authors and are not covered by this license.
