@@ -21,7 +21,7 @@ CERT_MEMORY_MB=12288
 MODULE_TIMEOUT=1800
 RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.lean','LIOUVILLE_BROWNIAN_MOTION_AUDIT'),
   ('GMCTilings.Check','results/gmc-sampled-tilings-quenched-convergence/Check.lean','GMC_SAMPLED_TILINGS_AUDIT'),
-  ('GMCTilings.OddDimensionalCheck','results/odd-dimensional-fields-and-quantum-cones/Check.lean',None),
+  ('OddDimQuantumCones.Check','results/odd-dimensional-fields-and-quantum-cones/Check.lean','ODD_DIM_QUANTUM_CONES_AUDIT'),
   ('ParameterizedWalk.Check','results/parameterized-walk/Check.lean','PARAMETERIZED_WALK_AUDIT'),
   ('ConformalDimension.Check','results/conformal-dimension-exponential-metrics/Check.lean','CONFORMAL_DIMENSION_AUDIT'),
   ('MinkowskiContent.Check','results/minkowski-content/Check.lean','MINKOWSKI_CONTENT_AUDIT'),
@@ -33,7 +33,7 @@ RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.l
   ('AllChargeCovariance.Check','results/all-charge-conformal-covariance/Check.lean','ALL_CHARGE_CONFORMAL_COVARIANCE_AUDIT'),
   ('ChargeContinuity.Check','results/charge-parameter-continuity/Check.lean','CHARGE_PARAMETER_CONTINUITY_AUDIT'),
   ('SubcriticalLimit.Check','results/critical-metric-subcritical-limit/Check.lean','CRITICAL_METRIC_SUBCRITICAL_LIMIT_AUDIT')]
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge','AllChargeCovariance','StrongConfluence','ChargeContinuity','SubcriticalLimit']
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge','AllChargeCovariance','StrongConfluence','ChargeContinuity','SubcriticalLimit','OddDimQuantumCones']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):

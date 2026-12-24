@@ -1239,3 +1239,62 @@ lake build ChargeContinuity SubcriticalLimit
 lake env lean results/charge-parameter-continuity/Check.lean
 lake env lean results/critical-metric-subcritical-limit/Check.lean
 ```
+
+## Odd-dimensional fields and quantum cones, all main results (2026-12-24)
+
+**What was added.** The library `OddDimQuantumCones`: Theorems A, B and C, the spectral formulas (2.4) and (2.5), Theorem 7.1,
+Proposition 7.2, Theorem 7.3 and Corollary 7.4 of *Odd-Dimensional Fields and Quantum Cones*, **in full**, under the hypotheses of the paper
+and with no other assumptions ([guide](results/odd-dimensional-fields-and-quantum-cones/), with a
+[comparison with the numbered results of the paper](results/odd-dimensional-fields-and-quantum-cones/RESULTS.md)). The remark with (7.5) is not
+formalized. The guide replaces the earlier coverage note, which recorded the moving-average identity and the cone limits only. The earlier
+theorems are still used: Theorems A, B and C are derived from them.
+
+The new root is `OddDimQuantumCones`, a library root written for this release. It imports 1,259 local modules including itself. Of these,
+1,199 were already released (263 `ParameterizedWalk`, 203 `LBMHigherDim`, 184 `GMCTilings`, 151 `HigherDimLQGMetric`, 144 `BouRabeeGwynne`,
+92 `QuantumZipper`, 79 `LQGMetric`, 32 `HigherDimLFPP`, 31 `ReflectedWalk`, 13 `LQGDimension`, 7 `GaussianLQG`) and are unchanged. The export
+adds 60 files (source commit `8890107d2df1a82c91cbf47f39d107c67bbde447`). No previously released Lean file changes.
+
+**How the library files differ from the development files.** 54 are byte-identical, two differ in comments only, and one is the library root.
+In the other three the code differs as well, because the development files with the statements of the theorems before they were proved are
+not released:
+
+- `OddDimQuantumCones/Proofs.lean`: the nine main theorems have their statements written out. In the development file the type of each is
+  given as the type of the earlier statement. That the types agree was checked by Lean (below).
+- `OddDimQuantumCones/RsAssembly.lean` and `OddDimQuantumCones/RsMain.lean`: the same for the types of (2.5) and Proposition 7.2.
+
+The manifest records these transformations file by file (`release_transform`). All 1,199 released dependencies have the same code as the files
+that the proofs were compiled with, up to comments.
+
+**Checks before export (development records).**
+- **Statements.** Two independent audits by AI reviewers of the Lean statements and of all definitions below them. The statement files were
+  fixed by checksum before the main theorems were proved.
+- **Clean rebuild** of the 77 modules of the library below its main theorems (68 with declarations and nine empty ones, which are not
+  released), in a separate copy of the source commit, on 24 December 2026, without errors.
+- **Kernel:** `leanchecker` replayed the 68 modules with declarations without an error (each module against its compiled imports; Mathlib and the
+  previously released libraries were not replayed again).
+
+**Checks on the staged files.**
+- **Source scan:** passed (`scripts/verify.py --scan-only`), with exact import closure.
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** the 60 new files were compiled from the exported text with the verifier's per-module command (`lean -j1 -M8192`), against
+  compiled dependencies with the same code. No errors.
+- **Statements:** the types of the nine main theorems are literally the types fixed before the proofs, and each theorem depends only on
+  `propext`, `Classical.choice` and `Quot.sound`.
+- **Kernel, exported text:** `leanchecker` replayed 59 of the 60 modules without an error, each against its compiled imports. The other one, the
+  library root, contains only imports.
+- **Focused certificate**, compiled against that build: `results/odd-dimensional-fields-and-quantum-cones/Check.lean` **passed** (22 axiom
+  reports, all with only the three standard axioms; 22,194 project declarations, 109,080 reachable).
+- **Fresh compile of the dependencies:** not repeated on the staged files; the public workflow compiles every module from the exported files.
+
+Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains one library, the manifest one root. In
+`scripts/verify.py` (`RELEASE_AUDITS`) the certificate takes the place of the one of the coverage note. As in the previous releases, the
+theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build OddDimQuantumCones
+lake env lean results/odd-dimensional-fields-and-quantum-cones/Check.lean
+```

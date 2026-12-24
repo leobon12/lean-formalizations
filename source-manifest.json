@@ -314,7 +314,8 @@
     "InteractingSLE.Spec.ZhanGT4.A1RefCDProduct",
     "MathFin.Probability.Brownian.Ito.ItoFormulaRemainder",
     "ChargeContinuity",
-    "SubcriticalLimit"
+    "SubcriticalLimit",
+    "OddDimQuantumCones"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -458498,6 +458499,1047 @@
         "SubcriticalLimit.Proofs"
       ],
       "bytes": 873
+    },
+    "OddDimQuantumCones.BrCone": {
+      "path": "OddDimQuantumCones/BrCone.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/BrCone.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "abd74bccfa017463541b18915fdf752ca905ea8e9b9b1faf4adf352747c0c09e",
+      "imports": [
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "GMCTilings.Cone.Spherical",
+        "GMCTilings.Cone.LevelAverage",
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "GMCTilings.Frozen.EqConeRadialLawOfIsFirstPassageLimit",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.CopyMeasurableConeMap",
+        "LBMHigherDim.Frozen.IsAlphaQuantumConeOfMapEq",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "GMCTilings.Cone.Spherical",
+        "GMCTilings.Cone.LevelAverage",
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "GMCTilings.Frozen.EqConeRadialLawOfIsFirstPassageLimit",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.CopyMeasurableConeMap",
+        "LBMHigherDim.Frozen.IsAlphaQuantumConeOfMapEq",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "bytes": 3804
+    },
+    "OddDimQuantumCones.BrCorollary74": {
+      "path": "OddDimQuantumCones/BrCorollary74.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/BrCorollary74.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "5bda06e948928603d0a942ac306161412330fdd6738ee993fff16778f29bdcc3",
+      "imports": [
+        "GMCTilings.Field.MovingAverageLaw",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Basic"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.MovingAverageLaw",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "bytes": 6267
+    },
+    "OddDimQuantumCones.BrTheoremA": {
+      "path": "OddDimQuantumCones/BrTheoremA.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/BrTheoremA.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "6f3cfc71f04e9e30ffd3ef604abdb138f082d716778fab53a18c552a7823b0cb",
+      "imports": [
+        "GMCTilings.Field.RadialLaw",
+        "GMCTilings.Cone.Spherical",
+        "LBMHigherDim.Field.SphPath",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.RadialLaw",
+        "GMCTilings.Cone.Spherical",
+        "LBMHigherDim.Field.SphPath",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "bytes": 3000
+    },
+    "OddDimQuantumCones.BrTheoremB": {
+      "path": "OddDimQuantumCones/BrTheoremB.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/BrTheoremB.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "48cacc2d31b688ddc06ec0a9eed3547432c0e37b9739c60f878c105eac949cce",
+      "imports": [
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.Subcritical"
+      ],
+      "local_imports": [
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.Subcritical"
+      ],
+      "bytes": 2617
+    },
+    "OddDimQuantumCones.BrTheoremC": {
+      "path": "OddDimQuantumCones/BrTheoremC.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/BrTheoremC.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "ffeba03f06cd6271b2fd8b02b9463c92e52b48810086a47e5701aeca97638966",
+      "imports": [
+        "OddDimQuantumCones.BrCone",
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "GMCTilings.Cone.Spherical",
+        "GMCTilings.Cone.LevelAverage",
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "GMCTilings.Frozen.EqConeRadialLawOfIsFirstPassageLimit",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.CopyMeasurableConeMap",
+        "LBMHigherDim.Frozen.IsAlphaQuantumConeOfMapEq",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.BrCone",
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "GMCTilings.Cone.Spherical",
+        "GMCTilings.Cone.LevelAverage",
+        "GMCTilings.Frozen.ConeRadialLawIsProbability",
+        "GMCTilings.Frozen.EqConeRadialLawOfIsFirstPassageLimit",
+        "LBMHigherDim.Cone.TheoremD",
+        "LBMHigherDim.Cone.RadialTwo",
+        "LBMHigherDim.Frozen.CopyMeasurableConeMap",
+        "LBMHigherDim.Frozen.IsAlphaQuantumConeOfMapEq",
+        "HigherDimLQGMetric.Frozen.NormLGFLawSpec"
+      ],
+      "bytes": 5980
+    },
+    "OddDimQuantumCones.FdChain": {
+      "path": "OddDimQuantumCones/FdChain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/FdChain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "c283cbeaa8e6596656a6062d5d04f097742359772a932ecf5154c8b80a439983",
+      "imports": [
+        "OddDimQuantumCones.FdCore",
+        "OddDimQuantumCones.VbTop"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.FdCore",
+        "OddDimQuantumCones.VbTop"
+      ],
+      "bytes": 7963
+    },
+    "OddDimQuantumCones.FdCore": {
+      "path": "OddDimQuantumCones/FdCore.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/FdCore.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "7bce78b7acf40d7ed30bfb6fbb0831e4da594b7c551f414bd5078737911aafe3",
+      "imports": [
+        "Mathlib"
+      ],
+      "local_imports": [],
+      "bytes": 11054
+    },
+    "OddDimQuantumCones.FdLower": {
+      "path": "OddDimQuantumCones/FdLower.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/FdLower.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "0d83a41acdb8093700d09af9c92c5031ef782839236a5cfaef1cd2ef81cf15bc",
+      "imports": [
+        "OddDimQuantumCones.FdChain"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.FdChain"
+      ],
+      "bytes": 2566
+    },
+    "OddDimQuantumCones.FdMain": {
+      "path": "OddDimQuantumCones/FdMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/FdMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "92a2588960664c3302ef597f68595d99fcd85c2c88b760df062a8465dab00936",
+      "imports": [
+        "OddDimQuantumCones.FdLower",
+        "OddDimQuantumCones.VkIsometry",
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.FdLower",
+        "OddDimQuantumCones.VkIsometry",
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "bytes": 5279
+    },
+    "OddDimQuantumCones.Frozen.IsQuantumCone": {
+      "path": "OddDimQuantumCones/Frozen/IsQuantumCone.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/Frozen/IsQuantumCone.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "comments edited for the release",
+      "sha256": "b0803c452eaa13080d22670ffb35c641d23b74cf389eeea93cac89777c77b043",
+      "imports": [
+        "LBMHigherDim.Frozen.Subcritical",
+        "LBMHigherDim.Frozen.CopyRadialDist",
+        "GMCTilings.Frozen.Coupling",
+        "GMCTilings.Frozen.IsFirstPassageLimit",
+        "GMCTilings.Frozen.SphericalLaw",
+        "HigherDimLQGMetric.Frozen.DistRd"
+      ],
+      "local_imports": [
+        "LBMHigherDim.Frozen.Subcritical",
+        "LBMHigherDim.Frozen.CopyRadialDist",
+        "GMCTilings.Frozen.Coupling",
+        "GMCTilings.Frozen.IsFirstPassageLimit",
+        "GMCTilings.Frozen.SphericalLaw",
+        "HigherDimLQGMetric.Frozen.DistRd"
+      ],
+      "bytes": 3072
+    },
+    "OddDimQuantumCones.Frozen.IsWienerIntegral": {
+      "path": "OddDimQuantumCones/Frozen/IsWienerIntegral.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/Frozen/IsWienerIntegral.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "comments edited for the release",
+      "sha256": "1504f81a489b883686d8f7eca2782f2047b0ca83102a6673fbd8fced8f33a47b",
+      "imports": [
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic"
+      ],
+      "local_imports": [
+        "LBMHigherDim.Frozen.CopyIsBMPath"
+      ],
+      "bytes": 2179
+    },
+    "OddDimQuantumCones.HkHolder": {
+      "path": "OddDimQuantumCones/HkHolder.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/HkHolder.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "381bab1748fab1e8dad6c921835d79f4d797db89a53c34834f1b83542d47db53",
+      "imports": [
+        "OddDimQuantumCones.HkKernel"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.HkKernel"
+      ],
+      "bytes": 12141
+    },
+    "OddDimQuantumCones.HkKernel": {
+      "path": "OddDimQuantumCones/HkKernel.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/HkKernel.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "aba655097b37c2c73df3d7cff19c90d2f6c1f4d89f16568333de9f99087574e6",
+      "imports": [
+        "GMCTilings.Field.MovingAverage"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.MovingAverage"
+      ],
+      "bytes": 9120
+    },
+    "OddDimQuantumCones.HkMain": {
+      "path": "OddDimQuantumCones/HkMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/HkMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "95a9089cca2998e27e11d93e97d893e00cfcaa546daabbd33d1a4bb1c2acba2c",
+      "imports": [
+        "OddDimQuantumCones.HkHolder"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.HkHolder"
+      ],
+      "bytes": 13424
+    },
+    "OddDimQuantumCones.KdDeriv": {
+      "path": "OddDimQuantumCones/KdDeriv.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/KdDeriv.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "56a5cad00d47946032f952dfb52ea9edbab2e1875feb3cb58edb0077e3a65f7b",
+      "imports": [
+        "OddDimQuantumCones.KdKernel",
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.KdKernel"
+      ],
+      "bytes": 12973
+    },
+    "OddDimQuantumCones.KdKernel": {
+      "path": "OddDimQuantumCones/KdKernel.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/KdKernel.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "ca47c967baedd7b90eadd7d213838ce35eaa0a3dcc021c4f6da4ff31ce6a3403",
+      "imports": [
+        "GMCTilings.Field.MovingAverage",
+        "GMCTilings.Forgetting.Memory"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.MovingAverage",
+        "GMCTilings.Forgetting.Memory"
+      ],
+      "bytes": 16592
+    },
+    "OddDimQuantumCones.LtDecomp": {
+      "path": "OddDimQuantumCones/LtDecomp.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/LtDecomp.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "51c2aafbe89fa02a0dbedab0c9249d78f63a9651df65fe96bedb52c2eba78328",
+      "imports": [
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "OddDimQuantumCones.LtKernel",
+        "OddDimQuantumCones.LtODE",
+        "OddDimQuantumCones.VkIsometry"
+      ],
+      "local_imports": [
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "OddDimQuantumCones.LtKernel",
+        "OddDimQuantumCones.LtODE",
+        "OddDimQuantumCones.VkIsometry"
+      ],
+      "bytes": 11391
+    },
+    "OddDimQuantumCones.LtKernel": {
+      "path": "OddDimQuantumCones/LtKernel.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/LtKernel.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "ffa3c8a24ef9c76d5d8f46ef6b2f86f4704a441a742eb1eda5e39792f5b03081",
+      "imports": [
+        "OddDimQuantumCones.LtTaylor",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.LtTaylor"
+      ],
+      "bytes": 8150
+    },
+    "OddDimQuantumCones.LtODE": {
+      "path": "OddDimQuantumCones/LtODE.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/LtODE.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "e3c309c85bfa9bf3858f217ec31d1b59bd4d81c6bd2d6e4ddabe0ce6ede3de6d",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Prod",
+        "Mathlib.Analysis.Calculus.Deriv.Shift",
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      ],
+      "local_imports": [],
+      "bytes": 6388
+    },
+    "OddDimQuantumCones.LtTaylor": {
+      "path": "OddDimQuantumCones/LtTaylor.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/LtTaylor.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "ed66ba4a455469bf667f9aafc87a1d3b6730952f6472acae799830a724509272",
+      "imports": [
+        "Mathlib.Algebra.Group.ForwardDiff",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.Deriv.Shift",
+        "Mathlib.Analysis.Calculus.MeanValue"
+      ],
+      "local_imports": [],
+      "bytes": 4457
+    },
+    "OddDimQuantumCones.MkCocycle": {
+      "path": "OddDimQuantumCones/MkCocycle.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MkCocycle.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "0953e96b282735aa1519d65ae37bda50d6acef4018e5bb280949cd0abbd085e3",
+      "imports": [
+        "OddDimQuantumCones.MmMemory"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MmMemory"
+      ],
+      "bytes": 4033
+    },
+    "OddDimQuantumCones.MkFlow": {
+      "path": "OddDimQuantumCones/MkFlow.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MkFlow.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "49fb7590cfc2386f9c27988689a1fa56077df0bee2eca30b1b019df600c03361",
+      "imports": [
+        "OddDimQuantumCones.MmFiltration",
+        "LBMHigherDim.Cone.Freeze"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MmFiltration",
+        "LBMHigherDim.Cone.Freeze"
+      ],
+      "bytes": 6297
+    },
+    "OddDimQuantumCones.MkMarkov": {
+      "path": "OddDimQuantumCones/MkMarkov.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MkMarkov.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "a9db0ffcd0cead96839cab471517f1d5a022b53d25fc13c27a14ff3dbc5cf591",
+      "imports": [
+        "OddDimQuantumCones.MkFlow"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MkFlow"
+      ],
+      "bytes": 2965
+    },
+    "OddDimQuantumCones.MkSemigroup": {
+      "path": "OddDimQuantumCones/MkSemigroup.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MkSemigroup.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "19902914b33ee06748ecbf09d0b8da636c352037705fe10bf130ebd57890657a",
+      "imports": [
+        "OddDimQuantumCones.MkFlow",
+        "OddDimQuantumCones.MkCocycle"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MkFlow",
+        "OddDimQuantumCones.MkCocycle"
+      ],
+      "bytes": 2938
+    },
+    "OddDimQuantumCones.MmFiltration": {
+      "path": "OddDimQuantumCones/MmFiltration.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MmFiltration.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "d824f693c81cc29b57bf088093ce1cce5d707344b0c2f359b39760ea875d9d8c",
+      "imports": [
+        "OddDimQuantumCones.MmFlow",
+        "LBMHigherDim.Sphere.Markov",
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MmFlow",
+        "LBMHigherDim.Sphere.Markov",
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "bytes": 10542
+    },
+    "OddDimQuantumCones.MmFlow": {
+      "path": "OddDimQuantumCones/MmFlow.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MmFlow.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "670c8399cbaa43bb4243e9c4a973996c46c8b24ed92294600011b32039a0394e",
+      "imports": [
+        "OddDimQuantumCones.MmMemory",
+        "LBMHigherDim.Cone.RadialFuture",
+        "Mathlib.Probability.Kernel.Composition.Comp",
+        "Mathlib.Probability.Kernel.Composition.Prod"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MmMemory",
+        "LBMHigherDim.Cone.RadialFuture"
+      ],
+      "bytes": 12917
+    },
+    "OddDimQuantumCones.MmMemory": {
+      "path": "OddDimQuantumCones/MmMemory.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MmMemory.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "96f000efd8a44d7908bdbb3404df0f96f9e641695fb36c2ba40c744ea3f019e6",
+      "imports": [
+        "GMCTilings.Forgetting.Tail"
+      ],
+      "local_imports": [
+        "GMCTilings.Forgetting.Tail"
+      ],
+      "bytes": 14937
+    },
+    "OddDimQuantumCones.MsMain": {
+      "path": "OddDimQuantumCones/MsMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MsMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "8aee2ac583a9d3253f5f8ec9ee41d31d568d654cbb4a4cf8b52c422aececc067",
+      "imports": [
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "OddDimQuantumCones.MmFiltration",
+        "OddDimQuantumCones.MkMarkov",
+        "OddDimQuantumCones.MkSemigroup"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "OddDimQuantumCones.MmFiltration",
+        "OddDimQuantumCones.MkMarkov",
+        "OddDimQuantumCones.MkSemigroup"
+      ],
+      "bytes": 10574
+    },
+    "OddDimQuantumCones.MsTheorem73": {
+      "path": "OddDimQuantumCones/MsTheorem73.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/MsTheorem73.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "d8a85c9ea56c027e9aea9908bb41dfeedb4ecd66015b0d20562a60411b2fe315",
+      "imports": [
+        "OddDimQuantumCones.MsMain",
+        "OddDimQuantumCones.WiInst"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.MsMain",
+        "OddDimQuantumCones.WiInst"
+      ],
+      "bytes": 5041
+    },
+    "OddDimQuantumCones.Proofs": {
+      "path": "OddDimQuantumCones/Proofs.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/Proofs.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "the statements written out in place of references to an unreleased development file, for the release",
+      "sha256": "abf92d59d2e6b208b9433e1eae4f9cb09e82d5d3c2f959069e58789f2ef0ab44",
+      "imports": [
+        "OddDimQuantumCones.BrTheoremA",
+        "OddDimQuantumCones.BrTheoremB",
+        "OddDimQuantumCones.BrTheoremC",
+        "OddDimQuantumCones.BrCorollary74",
+        "OddDimQuantumCones.TfMain",
+        "OddDimQuantumCones.ShFinal",
+        "OddDimQuantumCones.RsMain",
+        "OddDimQuantumCones.MsTheorem73",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd",
+        "GMCTilings.Frozen.LgfRadialLaw",
+        "HigherDimLQGMetric.Frozen.IsNormalizedLGF",
+        "HigherDimLQGMetric.Frozen.SphereAvg",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "LBMHigherDim.Frozen.Subcritical",
+        "GMCTilings.Frozen.Coupling",
+        "GMCTilings.Frozen.FirstPassage",
+        "GMCTilings.Frozen.IsFirstPassageLimit",
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "LBMHigherDim.Frozen.TvDist",
+        "LBMHigherDim.Frozen.ZoomField",
+        "LBMHigherDim.Frozen.ZoomPassage",
+        "LBMHigherDim.Frozen.BallOpens",
+        "HigherDimLQGMetric.Frozen.DistOnMeasurableSpace",
+        "HigherDimLQGMetric.Frozen.RestrictTo",
+        "Mathlib.Analysis.Calculus.IteratedDeriv.Defs",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+        "Mathlib.Algebra.Polynomial.Eval.Defs",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def",
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "GMCTilings.Frozen.PathShift",
+        "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+        "Mathlib.Probability.Kernel.Composition.Comp",
+        "Mathlib.Topology.Instances.NNReal.Lemmas",
+        "Mathlib.Analysis.Asymptotics.Defs"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.BrTheoremA",
+        "OddDimQuantumCones.BrTheoremB",
+        "OddDimQuantumCones.BrTheoremC",
+        "OddDimQuantumCones.BrCorollary74",
+        "OddDimQuantumCones.TfMain",
+        "OddDimQuantumCones.ShFinal",
+        "OddDimQuantumCones.RsMain",
+        "OddDimQuantumCones.MsTheorem73",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "LBMHigherDim.Frozen.CopyQd",
+        "GMCTilings.Frozen.LgfRadialLaw",
+        "HigherDimLQGMetric.Frozen.IsNormalizedLGF",
+        "HigherDimLQGMetric.Frozen.SphereAvg",
+        "LBMHigherDim.Frozen.Subcritical",
+        "GMCTilings.Frozen.Coupling",
+        "GMCTilings.Frozen.FirstPassage",
+        "GMCTilings.Frozen.IsFirstPassageLimit",
+        "OddDimQuantumCones.Frozen.IsQuantumCone",
+        "LBMHigherDim.Frozen.TvDist",
+        "LBMHigherDim.Frozen.ZoomField",
+        "LBMHigherDim.Frozen.ZoomPassage",
+        "LBMHigherDim.Frozen.BallOpens",
+        "HigherDimLQGMetric.Frozen.DistOnMeasurableSpace",
+        "HigherDimLQGMetric.Frozen.RestrictTo",
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "GMCTilings.Frozen.PathShift"
+      ],
+      "bytes": 17540
+    },
+    "OddDimQuantumCones.RsAssembly": {
+      "path": "OddDimQuantumCones/RsAssembly.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/RsAssembly.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "the statements written out in place of references to an unreleased development file, for the release",
+      "sha256": "aca34005c518c0fa943f7f1419efa8bca330524f3e2a9ff4d1fd6787388d729f",
+      "imports": [
+        "OddDimQuantumCones.RsRational",
+        "OddDimQuantumCones.RsCompare",
+        "OddDimQuantumCones.RsTransfer",
+        "LBMHigherDim.Frozen.CopyQd",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "GMCTilings.Frozen.LgfRadialLaw",
+        "Mathlib.Algebra.Polynomial.Eval.Defs",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.RsRational",
+        "OddDimQuantumCones.RsCompare",
+        "OddDimQuantumCones.RsTransfer",
+        "LBMHigherDim.Frozen.CopyQd",
+        "LBMHigherDim.Frozen.CopyIsBMPath",
+        "GMCTilings.Frozen.LgfRadialLaw"
+      ],
+      "bytes": 8549
+    },
+    "OddDimQuantumCones.RsCompare": {
+      "path": "OddDimQuantumCones/RsCompare.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/RsCompare.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "bd204edcb762f43a18903d33ab1c28b2503aa1e0a924d40234cf41ff5e95b32f",
+      "imports": [
+        "Mathlib.Algebra.Group.ForwardDiff",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+      ],
+      "local_imports": [],
+      "bytes": 6263
+    },
+    "OddDimQuantumCones.RsMain": {
+      "path": "OddDimQuantumCones/RsMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/RsMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "the statements written out in place of references to an unreleased development file, for the release",
+      "sha256": "08b52417eee6f288836586c019a5fd965386ae9eb7f523b6342bef7db4d9d07f",
+      "imports": [
+        "OddDimQuantumCones.RsAssembly",
+        "OddDimQuantumCones.TfMain",
+        "OddDimQuantumCones.LtDecomp",
+        "OddDimQuantumCones.FdMain"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.RsAssembly",
+        "OddDimQuantumCones.TfMain",
+        "OddDimQuantumCones.LtDecomp",
+        "OddDimQuantumCones.FdMain"
+      ],
+      "bytes": 2126
+    },
+    "OddDimQuantumCones.RsRational": {
+      "path": "OddDimQuantumCones/RsRational.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/RsRational.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "4c85b399c46eb6bf182f990ffe48095852889b4b0b49684552af4ea467705479",
+      "imports": [
+        "Mathlib.Analysis.Polynomial.Basic",
+        "Mathlib.Analysis.SpecialFunctions.PolynomialExp",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Arsinh",
+        "Mathlib.Analysis.Real.Pi.Bounds"
+      ],
+      "local_imports": [],
+      "bytes": 6146
+    },
+    "OddDimQuantumCones.RsTransfer": {
+      "path": "OddDimQuantumCones/RsTransfer.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/RsTransfer.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "235c95dcb1c5e878cfd9ee6055604d00b7eb2670496ea34c85b680bef1ae5dce",
+      "imports": [
+        "GMCTilings.Field.RadialLaw",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Topology.Instances.Matrix"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.RadialLaw"
+      ],
+      "bytes": 3393
+    },
+    "OddDimQuantumCones.ShFinal": {
+      "path": "OddDimQuantumCones/ShFinal.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShFinal.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "087a86dadd7d1c7b611e892e5c234e5a250245b8ab497367ba8c2584034b59f2",
+      "imports": [
+        "OddDimQuantumCones.ShMain",
+        "OddDimQuantumCones.ShInputs"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShMain",
+        "OddDimQuantumCones.ShInputs"
+      ],
+      "bytes": 3117
+    },
+    "OddDimQuantumCones.ShInputs": {
+      "path": "OddDimQuantumCones/ShInputs.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShInputs.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "f7e378b533f8118881aa12f91d289b7fe4ad80fc708f74ba3414622510989458",
+      "imports": [
+        "OddDimQuantumCones.ShSharp",
+        "OddDimQuantumCones.KdDeriv",
+        "OddDimQuantumCones.HkMain"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShSharp",
+        "OddDimQuantumCones.KdDeriv",
+        "OddDimQuantumCones.HkMain"
+      ],
+      "bytes": 2019
+    },
+    "OddDimQuantumCones.ShMain": {
+      "path": "OddDimQuantumCones/ShMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "b1a7b79c5b76a2053875e0c201aadcfe3161eab60d705c2d7e43672be3f4fb72",
+      "imports": [
+        "OddDimQuantumCones.ShSharp",
+        "OddDimQuantumCones.ShVar",
+        "OddDimQuantumCones.ShTransfer",
+        "OddDimQuantumCones.VkNoDeriv"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShSharp",
+        "OddDimQuantumCones.ShVar",
+        "OddDimQuantumCones.ShTransfer",
+        "OddDimQuantumCones.VkNoDeriv"
+      ],
+      "bytes": 5716
+    },
+    "OddDimQuantumCones.ShMeas": {
+      "path": "OddDimQuantumCones/ShMeas.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShMeas.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "8a9f3511e70824eed330882ed3cd2c78afe193bfa7cd999d284629da110ba9b7",
+      "imports": [
+        "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas",
+        "Mathlib.Analysis.Calculus.ContDiff.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap",
+        "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "LQGMetric.Prob.PolishContinuousMap"
+      ],
+      "local_imports": [
+        "LQGMetric.Prob.PolishContinuousMap"
+      ],
+      "bytes": 10117
+    },
+    "OddDimQuantumCones.ShNoMs": {
+      "path": "OddDimQuantumCones/ShNoMs.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShNoMs.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "d8bb7e437cbf5e4ad55699bf47855f0c0957c543d9cc428ed6db7f0c6be86aaf",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Function.L2Space"
+      ],
+      "local_imports": [],
+      "bytes": 1296
+    },
+    "OddDimQuantumCones.ShSharp": {
+      "path": "OddDimQuantumCones/ShSharp.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShSharp.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "49a01c33a3ee2273eaa6b5d41a452aab5086682bef87d77f9540a8c92691e35e",
+      "imports": [
+        "OddDimQuantumCones.ShTop",
+        "OddDimQuantumCones.ShMeas",
+        "OddDimQuantumCones.ShNoMs",
+        "LBMHigherDim.Sphere.Holder"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShTop",
+        "OddDimQuantumCones.ShMeas",
+        "OddDimQuantumCones.ShNoMs",
+        "LBMHigherDim.Sphere.Holder"
+      ],
+      "bytes": 4315
+    },
+    "OddDimQuantumCones.ShTop": {
+      "path": "OddDimQuantumCones/ShTop.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShTop.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "04b23725d18d8ffb1722563a5e0a7f42e9e4e973e7fd1dbfda2e21e4718a9cf0",
+      "imports": [
+        "OddDimQuantumCones.KdKernel",
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.KdKernel",
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "bytes": 1956
+    },
+    "OddDimQuantumCones.ShTransfer": {
+      "path": "OddDimQuantumCones/ShTransfer.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShTransfer.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "e5b54b5f74a6633d12eac35a5857d04a698905cf95d014b6c0004b2c0d63d956",
+      "imports": [
+        "OddDimQuantumCones.ShMeas",
+        "OddDimQuantumCones.BrTheoremA",
+        "Mathlib.Probability.IdentDistrib"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShMeas",
+        "OddDimQuantumCones.BrTheoremA"
+      ],
+      "bytes": 4113
+    },
+    "OddDimQuantumCones.ShVar": {
+      "path": "OddDimQuantumCones/ShVar.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/ShVar.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "f3665a32340ba75f1fde14ca12e320578ea3dba537a20764dc65342a7240971e",
+      "imports": [
+        "OddDimQuantumCones.ShTop",
+        "OddDimQuantumCones.VkIsometry",
+        "OddDimQuantumCones.VbTop"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.ShTop",
+        "OddDimQuantumCones.VkIsometry",
+        "OddDimQuantumCones.VbTop"
+      ],
+      "bytes": 2540
+    },
+    "OddDimQuantumCones.TfGamma": {
+      "path": "OddDimQuantumCones/TfGamma.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/TfGamma.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "61e9e45a885de5239794badb08fd786a696fd6024198b3c374d9423aa6799ed4",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+      ],
+      "local_imports": [],
+      "bytes": 2846
+    },
+    "OddDimQuantumCones.TfLaplace": {
+      "path": "OddDimQuantumCones/TfLaplace.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/TfLaplace.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "8bb36206a4379ec4d77db8209e77cdb416b2d0a0158d774dd8ccbd7262ddde98",
+      "imports": [
+        "LBMHigherDim.Frozen.CopyQd",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+        "Mathlib.MeasureTheory.Function.JacobianOneDim"
+      ],
+      "local_imports": [
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "bytes": 6395
+    },
+    "OddDimQuantumCones.TfMain": {
+      "path": "OddDimQuantumCones/TfMain.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/TfMain.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "8273ebfc6e2630fa9d0abd3b5db1cd380a49642daebf241318eb976340a66c21",
+      "imports": [
+        "OddDimQuantumCones.TfGamma",
+        "OddDimQuantumCones.TfLaplace"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.TfGamma",
+        "OddDimQuantumCones.TfLaplace"
+      ],
+      "bytes": 6337
+    },
+    "OddDimQuantumCones.VbIncr": {
+      "path": "OddDimQuantumCones/VbIncr.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VbIncr.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "584c4ff82e22cd583d713455442c71c536a46bd4546dfd5058d43f70de73e32c",
+      "imports": [
+        "GMCTilings.Forgetting.Memory"
+      ],
+      "local_imports": [
+        "GMCTilings.Forgetting.Memory"
+      ],
+      "bytes": 16955
+    },
+    "OddDimQuantumCones.VbShift": {
+      "path": "OddDimQuantumCones/VbShift.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VbShift.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "423f3af24409d388973261497e4d6b902b7dc85cce4a78fea8b5abd08ddf3312",
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Integral",
+        "Mathlib.MeasureTheory.Group.Integral"
+      ],
+      "local_imports": [],
+      "bytes": 2113
+    },
+    "OddDimQuantumCones.VbTop": {
+      "path": "OddDimQuantumCones/VbTop.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VbTop.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "1089c3f370c6cbd1eaba45ca75d1626efd2c2a1adea841015c0b6f635c3e828e",
+      "imports": [
+        "OddDimQuantumCones.VbIncr",
+        "OddDimQuantumCones.VbShift",
+        "OddDimQuantumCones.KdKernel"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.VbIncr",
+        "OddDimQuantumCones.VbShift",
+        "OddDimQuantumCones.KdKernel"
+      ],
+      "bytes": 3692
+    },
+    "OddDimQuantumCones.VkFubini": {
+      "path": "OddDimQuantumCones/VkFubini.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VkFubini.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "d4b4ad995e8d45e7cbc9a64a5235d2937fec582ad6884ba498e5fbd6b40f3725",
+      "imports": [
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.MovingAverageLaw"
+      ],
+      "bytes": 14853
+    },
+    "OddDimQuantumCones.VkIsometry": {
+      "path": "OddDimQuantumCones/VkIsometry.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VkIsometry.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "bacc4e9bde1ff89a815f81063aa9e36b3399c27f1bb36817727eb77c4878386e",
+      "imports": [
+        "OddDimQuantumCones.VkFubini"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.VkFubini"
+      ],
+      "bytes": 13365
+    },
+    "OddDimQuantumCones.VkNoDeriv": {
+      "path": "OddDimQuantumCones/VkNoDeriv.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/VkNoDeriv.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "5dd90b960e6bd66d0f0d39d36d7cc0ec38daf0eb472ff3c9e7ea6b80683cff39",
+      "imports": [
+        "Mathlib"
+      ],
+      "local_imports": [],
+      "bytes": 5150
+    },
+    "OddDimQuantumCones.WiBasic": {
+      "path": "OddDimQuantumCones/WiBasic.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiBasic.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "646f55090ed87b80ddd93e0bd02cccb060b704c48aba71fa8aa71ddb7f5a81e2",
+      "imports": [
+        "OddDimQuantumCones.WiStep",
+        "GMCTilings.Frozen.PathShift"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.WiStep",
+        "GMCTilings.Frozen.PathShift"
+      ],
+      "bytes": 12381
+    },
+    "OddDimQuantumCones.WiDensity": {
+      "path": "OddDimQuantumCones/WiDensity.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiDensity.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "f124a5b1423294648bd383144c823d158d35f28f932a023270efa464cd8edaec",
+      "imports": [
+        "OddDimQuantumCones.WiBasic",
+        "OddDimQuantumCones.WiFubini"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.WiBasic",
+        "OddDimQuantumCones.WiFubini"
+      ],
+      "bytes": 7535
+    },
+    "OddDimQuantumCones.WiFubini": {
+      "path": "OddDimQuantumCones/WiFubini.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiFubini.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "7fb0cdeb73ade4d02eacc4b24f3e20d7d29d09d38a74af4be0628c91fcb1862b",
+      "imports": [
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ],
+      "local_imports": [],
+      "bytes": 2902
+    },
+    "OddDimQuantumCones.WiInst": {
+      "path": "OddDimQuantumCones/WiInst.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiInst.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "ccb45bdfbca03f4b233022c61f3bfe0df38b3978480650949c29ab40dfa09742",
+      "imports": [
+        "OddDimQuantumCones.WiDensity",
+        "OddDimQuantumCones.WiKernel",
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.WiDensity",
+        "OddDimQuantumCones.WiKernel",
+        "LBMHigherDim.Frozen.CopyQd"
+      ],
+      "bytes": 10968
+    },
+    "OddDimQuantumCones.WiKernel": {
+      "path": "OddDimQuantumCones/WiKernel.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiKernel.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "0bc837d125eadda92159466e3bafb9e50d0882b1d342634a5b03001434d50e89",
+      "imports": [
+        "GMCTilings.Field.Moments"
+      ],
+      "local_imports": [
+        "GMCTilings.Field.Moments"
+      ],
+      "bytes": 3490
+    },
+    "OddDimQuantumCones.WiStep": {
+      "path": "OddDimQuantumCones/WiStep.lean",
+      "source_path": "formalizations/odd_dim_quantum_cones/OddDimQuantumCones/WiStep.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "sha256": "93d3258c765ebb476ce466336c01367f920941bb720b5e9c6d15770d7ca8d2f9",
+      "imports": [
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "GMCTilings.Field.Moments",
+        "Mathlib.Analysis.Normed.Operator.Extend",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Basic",
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.Frozen.IsWienerIntegral",
+        "GMCTilings.Field.Moments"
+      ],
+      "bytes": 8053
+    },
+    "OddDimQuantumCones": {
+      "path": "OddDimQuantumCones.lean",
+      "source_commit": "8890107d2df1a82c91cbf47f39d107c67bbde447",
+      "release_transform": "library root written for this release",
+      "sha256": "d09b997e0925cd37809c841e40e5e0dcee2f6dbad8793f4a6a72541d02952faf",
+      "imports": [
+        "OddDimQuantumCones.Proofs"
+      ],
+      "local_imports": [
+        "OddDimQuantumCones.Proofs"
+      ],
+      "bytes": 1433
     }
   }
 }
