@@ -1298,3 +1298,66 @@ lake exe cache get
 lake build OddDimQuantumCones
 lake env lean results/odd-dimensional-fields-and-quantum-cones/Check.lean
 ```
+
+## Almost sure convergence of LFPP, all couplings, charges and dimensions (2026-12-24)
+
+**What was added.** The library `AlmostSureLFPP`: the Theorem of page 1 and Corollary 1.1 of *Almost sure convergence of Liouville first passage
+percolation: All positive couplings, all signs of the charge and all d ≥ 2*, **in full**, for every d ≥ 2, every ψ > 0 and every sign of the
+charge, with no other assumptions ([guide](results/almost-sure-lfpp/), with a
+[comparison with the numbered results of the paper](results/almost-sure-lfpp/RESULTS.md)). For the heat kernel and the sharp cutoff the fields
+are taken in versions which are jointly continuous in the cutoff and the position; that such versions exist is proved. Sections 6 and 7 of the
+paper are replaced by another argument.
+
+The new root is `AlmostSureLFPP`, a library root written for this release. It imports 10,612 local modules including itself. Of these,
+10,221 were already released (2,718 `SupercriticalLQGUniqueness`, 2,096 `PositiveQMetric`, 1,412 `LQGMetric`, 982 `HigherDimLQGMetric`,
+769 `QuantumZipper`, 520 `NonposCharge`, 262 `ParameterizedWalk`, 250 `LBMHigherDim`, 250 `SupercriticalConformalCovariance`, 148
+`GMCTilings`, 144 `BouRabeeGwynne`, 130 `HigherDimLFPP`, 119 `StrongConfluence`, 107 `LQGDimension`, 100 `SupercriticalLFPPAS`, 45
+`AllChargeCovariance`, 41 `GaussianLQG`, 31 `ReflectedWalk`, 29 `ConformalDimension`, 19 `HigherDimLFPPAS`, 19 `SmallGammaGeodesics`, 14
+`HigherDimLQGContinuity`, 9 `MinkowskiContent` and 7 single files of other libraries) and are unchanged. The export adds 391 files: 390 of the library (source commit
+`560725fe1a58417f7b1b028aaa8384a69dd4eb06`) and `StrongConfluence/PlaneCoord.lean`, a supporting file on the coordinates between ℂ and ℝ² (source commit
+`84b024c4f664ab9c7a9d11a6782735ae321ab1af`). No previously released Lean file changes.
+
+**How the library files differ from the development files.** 380 are byte-identical, five differ in comments only, and one is the library root. In
+the other five the code differs as well, because the development file with the statements of the theorems before they were proved is not
+released:
+
+- `AlmostSureLFPP/Proofs.lean`, `JoinRest.lean`, `SkelTopC.lean` and `SkelTopNow.lean`: the statements of the main theorems are written out. In the
+  development files the type of each is given as the type of the earlier statement. That the types agree was checked by Lean (below).
+- `AlmostSureLFPP/ChgMain.lean`: one import.
+
+The manifest records these transformations file by file (`release_transform`). Twenty of the released dependencies have other code than the
+files that the proofs were first compiled with (changes of earlier releases), and one is in the released libraries only; these 21 were compiled again for the checks below.
+
+**Checks before export (development records).**
+- **Statements.** Two independent audits by AI reviewers of the Lean statements and of all definitions below them. The statement files were
+  fixed by checksum before the main theorems were proved.
+- **Clean rebuild** of the 390 modules of the library below its main theorems (389 are released here, one has the statements before they were proved), in a separate copy
+  of the source commit, on 24 December 2026, without errors.
+- **Kernel:** `leanchecker` replayed these 390 modules without an error (each module against its compiled imports; Mathlib and the
+  previously released libraries were not replayed again).
+
+**Checks on the staged files.**
+- **Source scan:** passed (`scripts/verify.py --scan-only`), with exact import closure.
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** the 391 new files, and the 21 above, were compiled from the exported text (`lean -j1 -M12288`, the second limit of the verifier), against
+  compiled dependencies with the same code. No errors.
+- **Statements:** the types of the twelve main theorems are literally the types fixed before the proofs, and each theorem depends only on
+  `propext`, `Classical.choice` and `Quot.sound`.
+- **Kernel:** the five files whose code differs and `StrongConfluence/PlaneCoord.lean` were replayed by `leanchecker` in the exported form, without an error. The other
+  files have the code which was replayed before export.
+- **Focused certificate**, compiled against that build: `results/almost-sure-lfpp/Check.lean` **passed** (28 axiom
+  reports, all with only the three standard axioms; 155,980 project declarations, 259,228 reachable).
+- **Fresh compile of the dependencies:** not repeated on the staged files; the public workflow compiles every module from the exported files.
+
+Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains one library, the manifest one root, and
+`scripts/verify.py` one certificate (`RELEASE_AUDITS`). As in the previous releases, the
+theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build AlmostSureLFPP
+lake env lean results/almost-sure-lfpp/Check.lean
+```
