@@ -1361,3 +1361,61 @@ lake exe cache get
 lake build AlmostSureLFPP
 lake env lean results/almost-sure-lfpp/Check.lean
 ```
+
+## Critical percolation of thick points in every dimension d ≥ 3 (2026-12-24)
+
+**What was added.** The library `ThickPoints`: Theorems 1.1, 1.2, 10.1, 11.1 and 12.1, Corollaries 9.1 and 9.2, display (1.2) and the two formulas for the
+threshold α_c(d) of *Critical percolation of thick points in every dimension at least three*, **in full**, with no other assumptions
+([guide](results/critical-thick-point-percolation/), with a [comparison with the numbered results of the paper](results/critical-thick-point-percolation/RESULTS.md)).
+The paper gives no range of d for Theorem 10.1; it is proved for d ≥ 3. Propositions 7.3 and 9.3 and the error rates (6.1), (6.12), (6.13) are not
+formalized. Sections 5 and 6 of the paper are replaced by another argument, and several other steps have another form.
+
+The new root is `ThickPoints`, a library root written for this release. It imports 11,062 local modules including itself. Of these,
+10,702 were already released (2,718 `SupercriticalLQGUniqueness`, 2,096 `PositiveQMetric`, 1,412 `LQGMetric`, 982 `HigherDimLQGMetric`,
+769 `QuantumZipper`, 521 `NonposCharge`, 389 `AlmostSureLFPP`, 274 `LBMHigherDim`, 263 `ParameterizedWalk`, 250 `SupercriticalConformalCovariance`, 204
+`GMCTilings`, 144 `BouRabeeGwynne`, 130 `HigherDimLFPP`, 120 `StrongConfluence`, 107 `LQGDimension`, 100 `SupercriticalLFPPAS`, 45
+`AllChargeCovariance`, 41 `GaussianLQG`, 37 `ConformalDimension`, 31 `ReflectedWalk`, 19 `SmallGammaGeodesics`, 19 `HigherDimLFPPAS`, 14
+`HigherDimLQGContinuity`, 9 `MinkowskiContent` and 8 files of other libraries) and are unchanged. The export adds 360 files: 359 of the library (source commit
+`b647a77119e8c1fbb8f23e6a0875ea02adfc5177`) and `PositiveQMetric/S04/CompactSetsConv.lean`, a supporting file on distances between
+compact sets for the smoothed field (source commit `cef45748405ac530e2c387acd5ec669c95224b2c`). No previously released Lean file changes.
+
+**How the library files differ from the development files.** 332 are byte-identical, 25 differ in comments only (one of them is the supporting file), and one is the
+library root. In two files the code differs, because the development files with the statements of the theorems before they were proved are not released:
+`ThickPoints/StatementBKernels.lean` keeps only its two definitions, and in `ThickPoints/OhFinal.lean` the statements of five theorems are written out in place of
+references to the earlier statements. The statements of all 35 theorems are written out in `ThickPoints/Proofs.lean`.
+The manifest records these transformations file by file (`release_transform`). Twenty-five of the released dependencies have other code than the
+files that the proofs were first compiled with (changes of earlier releases), and one is in the released libraries only; these 26 were compiled again for the checks below.
+
+**Checks before export (development records).**
+- **Statements.** Four audits by AI reviewers of the Lean statements and of all definitions below them, two for Theorem 1.1 with the first formula and two for the
+  other theorems. The versions for every kernel were added after them. The statement files are fixed by checksum.
+- **Clean rebuild** of the 358 modules of the library below its main theorems (357 are released here, one has the statements before they were proved), in a separate copy
+  of the source commit, on 24 December 2026, without errors.
+- **Kernel:** `leanchecker` replayed these 358 modules without an error (each module against its compiled imports; Mathlib and the
+  previously released libraries were not replayed again).
+
+**Checks on the staged files.**
+- **Source scan:** passed (`scripts/verify.py --scan-only`), with exact import closure.
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** the 360 new files, and the 26 above, were compiled from the exported text (`lean -j1`, with the memory limits of the verifier), against
+  compiled dependencies with the same code. No errors.
+- **Statements:** the types of the 35 main theorems are the types fixed before (literally), and each theorem depends only on
+  `propext`, `Classical.choice` and `Quot.sound`.
+- **Kernel:** `StatementBKernels`, `OhFinal`, `StatementBCheckChaos` and `PositiveQMetric/S04/CompactSetsConv.lean` were replayed by `leanchecker` in the exported form, without an error. The
+  other files have the code which was replayed before export.
+- **Focused certificate**, compiled against that build: `results/critical-thick-point-percolation/Check.lean` **passed** (57 axiom
+  reports, all with only the three standard axioms; 163,987 project declarations, 267,765 reachable).
+- **Fresh compile of the dependencies:** not repeated on the staged files; the public workflow compiles every module from the exported files.
+
+Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains one library, the manifest one root, and
+`scripts/verify.py` one certificate (`RELEASE_AUDITS`). As in the previous releases, the
+theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build ThickPoints
+lake env lean results/critical-thick-point-percolation/Check.lean
+```

@@ -53,3 +53,4 @@ lean_lib ChargeContinuity
 lean_lib SubcriticalLimit
 lean_lib OddDimQuantumCones
 lean_lib AlmostSureLFPP
+lean_lib ThickPoints
