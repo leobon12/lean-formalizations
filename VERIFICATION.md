@@ -1135,3 +1135,25 @@ lake exe cache get
 lake build AllChargeCovariance
 lake env lean results/all-charge-conformal-covariance/Check.lean
 ```
+
+## Additional library files (24 December 2026)
+
+This change adds 17 files to the shared libraries and changes no released Lean file: 16 modules of `InteractingSLE` and the module
+`MathFin.Probability.Brownian.Ito.ItoFormulaRemainder` of the vendored `MathFin` (4,484 lines). They are supporting lemmas (Brownian
+motion in the half plane, extremal length, harmonic measure and boundary continuity, a time change for martingales) which no released
+theorem uses. A formalization in preparation builds on them, and this makes every module it imports from these libraries public.
+
+The files are byte-identical to the files of the development library at commit `0ffd58f86b0b856a455afb227d0d551721456bed`; the manifest
+records this file by file. The 12 modules which no other released module imports are listed as `roots` in `source-manifest.json`, so the
+workflow compiles all 17. No theorem of `Certificate.lean` or of `results/` depends on them; those files are unchanged, and so are the lakefile and the workflow.
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 26,518 files (`scripts/verify.py --scan-only`), with exact import closure.
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths, machine
+  names or e-mail addresses.
+- **Compile:** all 17 files were compiled from the exported text with the verifier's per-module command (`lean -j1 -M8192`), against
+  compiled dependencies with the same code. No errors.
+- **Axioms:** everything the declarations of the 17 modules depend on (91,760 declarations, Mathlib included) uses only the axioms
+  `propext`, `Classical.choice` and `Quot.sound`.
+- **Kernel:** `leanchecker` replayed each of the 17 modules against its compiled imports without an error.
+- **Not repeated:** the fresh compile of the dependencies; the public workflow compiles every module from the exported files.

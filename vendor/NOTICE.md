@@ -5,7 +5,7 @@ third-party code licensed under the Apache License, Version 2.0. They were copie
 [elementary SLE₈ continuity formalization](../results/elementary-sle8-continuity/) and of the
 [Imaginary Geometry I formalization](../results/imaginary-geometry-i/) (one development project) and **modified: ported to
 Lean v4.34.0-rc2 / Mathlib a4c8ef0a** (from Lean v4.35.0 / Mathlib e91b1280). This repository ships only the modules
-that the released proofs import (67 `MathFin` and 47 `BrownianMotion` modules), byte-identical to the ported files.
+that the released files import (68 `MathFin` and 47 `BrownianMotion` modules), byte-identical to the ported files.
 
 | Directory | Lean library | Origin | Revision | License |
 |---|---|---|---|---|

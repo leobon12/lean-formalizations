@@ -300,7 +300,19 @@
     "LocalMeasureNonexistence",
     "LFPPSmallDisorder",
     "NonposCharge",
-    "AllChargeCovariance"
+    "AllChargeCovariance",
+    "InteractingSLE.Foundations.Brownian.Existence",
+    "InteractingSLE.Foundations.Brownian.HalfPlane",
+    "InteractingSLE.Foundations.Complex.ExtremalLengthStrip",
+    "InteractingSLE.Spec.Ito.GenCvTimeChange",
+    "InteractingSLE.Spec.Sec5.Aux61UnionKConf",
+    "InteractingSLE.Spec.Sec7.A136BdryCont",
+    "InteractingSLE.Spec.Sec7.Aux125Inputs",
+    "InteractingSLE.Spec.Supplement.Aux10FullAux",
+    "InteractingSLE.Spec.Supplement.S7Filling",
+    "InteractingSLE.Spec.Supplement.WalkInfSide",
+    "InteractingSLE.Spec.ZhanGT4.A1RefCDProduct",
+    "MathFin.Probability.Brownian.Ito.ItoFormulaRemainder"
   ],
   "modules": {
     "BouRabeeGwynne.AbsorbingExcursionKernel": {
@@ -446853,6 +446865,287 @@
         "AllChargeCovariance.StatementCheckDiffeo"
       ],
       "bytes": 945
+    },
+    "InteractingSLE.Spec.ZhanGT4.A1RefCDBrownian": {
+      "path": "InteractingSLE/Spec/ZhanGT4/A1RefCDBrownian.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/ZhanGT4/A1RefCDBrownian.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "a601014232522d3c1b213aa6928feee9ce4b892390e26e7e568cfd5e104792d2",
+      "imports": [
+        "InteractingSLE.Frozen.Spec.IsFilteredBrownianReal",
+        "Mathlib.Data.Finset.Max"
+      ],
+      "local_imports": [
+        "InteractingSLE.Frozen.Spec.IsFilteredBrownianReal"
+      ],
+      "bytes": 3104
+    },
+    "InteractingSLE.Spec.ZhanGT4.A1RefCDProduct": {
+      "path": "InteractingSLE/Spec/ZhanGT4/A1RefCDProduct.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/ZhanGT4/A1RefCDProduct.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "76eeff96fa9c9101d7c2823b5f0b60cc21f38068e64bbbc8edad1dff7ae414d7",
+      "imports": [
+        "InteractingSLE.Spec.ZhanGT4.A1RefCDGlue",
+        "BrownianMotion.Gaussian.BrownianMotion"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.ZhanGT4.A1RefCDGlue",
+        "BrownianMotion.Gaussian.BrownianMotion"
+      ],
+      "bytes": 5862
+    },
+    "InteractingSLE.Spec.ZhanGT4.A1RefCDGlue": {
+      "path": "InteractingSLE/Spec/ZhanGT4/A1RefCDGlue.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/ZhanGT4/A1RefCDGlue.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "8c54dfef49ba490efec3a03309a34b19e474009a0689c9c131e5708fcad0ffb1",
+      "imports": [
+        "InteractingSLE.Spec.ZhanGT4.A1RefCDBrownian",
+        "InteractingSLE.Spec.Restart.StoppedContBM"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.ZhanGT4.A1RefCDBrownian",
+        "InteractingSLE.Spec.Restart.StoppedContBM"
+      ],
+      "bytes": 9336
+    },
+    "InteractingSLE.Spec.Ito.GenCvTimeChange": {
+      "path": "InteractingSLE/Spec/Ito/GenCvTimeChange.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Ito/GenCvTimeChange.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "01cff37d4437eac45f08ccd5c1b4ab6887ed28606793c37b32119175c3b8acd7",
+      "imports": [
+        "MathFin.Probability.Brownian.LevyCharacterization"
+      ],
+      "local_imports": [
+        "MathFin.Probability.Brownian.LevyCharacterization"
+      ],
+      "bytes": 4176
+    },
+    "InteractingSLE.Spec.Supplement.Aux10FullAux": {
+      "path": "InteractingSLE/Spec/Supplement/Aux10FullAux.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Supplement/Aux10FullAux.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "6a2494f3a327b2ebd0eea2c429766a20c9246220bfdf980ec761e251b7135949",
+      "imports": [
+        "InteractingSLE.Spec.Supplement.Aux10FullClock"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Supplement.Aux10FullClock"
+      ],
+      "bytes": 3990
+    },
+    "InteractingSLE.Spec.Sec5.Aux61UnionKConf": {
+      "path": "InteractingSLE/Spec/Sec5/Aux61UnionKConf.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Sec5/Aux61UnionKConf.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "5cc190877180a80ce0bec97ccddde5f9c4f878566b92ce0d81a2170d0c764153",
+      "imports": [
+        "InteractingSLE.GFF.PushforwardLaw",
+        "InteractingSLE.Spec.Coupling.MartMeans2Sub"
+      ],
+      "local_imports": [
+        "InteractingSLE.GFF.PushforwardLaw",
+        "InteractingSLE.Spec.Coupling.MartMeans2Sub"
+      ],
+      "bytes": 12288
+    },
+    "InteractingSLE.Spec.Sec7.A136BdryCont": {
+      "path": "InteractingSLE/Spec/Sec7/A136BdryCont.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Sec7/A136BdryCont.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "175f68b32348e4edc9fc4951083e4b5a9b62235f6df9424d6266a4cf0057e25c",
+      "imports": [
+        "InteractingSLE.Spec.Sec7.FanTipFiberSimul"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Sec7.FanTipFiberSimul"
+      ],
+      "bytes": 12835
+    },
+    "MathFin.Probability.Brownian.Ito.ItoFormulaRemainder": {
+      "path": "MathFin/Probability/Brownian/Ito/ItoFormulaRemainder.lean",
+      "source_path": "formalizations/interacting_sle/vendor/formal-mathfin/MathFin/Probability/Brownian/Ito/ItoFormulaRemainder.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "abf6cc48f6213baea9bb7a9ee9093c6fa4946579442ff7753666b474a18cab6a",
+      "imports": [
+        "MathFin.Probability.Gaussian.GaussianMoments",
+        "MathFin.Probability.Brownian.QuadraticVariationL2",
+        "MathFin.Probability.Discrete.DiscreteIto",
+        "Mathlib.RingTheory.WittVector.IsPoly",
+        "Mathlib.Tactic.ReduceModChar"
+      ],
+      "local_imports": [
+        "MathFin.Probability.Gaussian.GaussianMoments",
+        "MathFin.Probability.Brownian.QuadraticVariationL2",
+        "MathFin.Probability.Discrete.DiscreteIto"
+      ],
+      "bytes": 7531
+    },
+    "InteractingSLE.Spec.Supplement.S7Filling": {
+      "path": "InteractingSLE/Spec/Supplement/S7Filling.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Supplement/S7Filling.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "836873040d60bce13144cc028100708c4af40f59a8cd26c41de8c276df0784be",
+      "imports": [
+        "InteractingSLE.Spec.Supplement.S7ArcUnion",
+        "InteractingSLE.Frozen.Spec.unboundedPart",
+        "QuantumZipper.Common.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.Complex.Convex",
+        "Mathlib.Topology.MetricSpace.HausdorffDistance"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Supplement.S7ArcUnion",
+        "InteractingSLE.Frozen.Spec.unboundedPart",
+        "QuantumZipper.Common.Basic"
+      ],
+      "bytes": 23759
+    },
+    "InteractingSLE.Spec.Sec7.Aux125Inputs": {
+      "path": "InteractingSLE/Spec/Sec7/Aux125Inputs.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Sec7/Aux125Inputs.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "6c45ef3371d80e1c463524262bc99ff7abbcfc179da620e27583a39f89a09562",
+      "imports": [
+        "InteractingSLE.Spec.Exist.Param12BorelTest",
+        "InteractingSLE.Spec.Sec2.Assembly2Entr",
+        "InteractingSLE.Spec.Sec4.HistBorel",
+        "InteractingSLE.Spec.Coupling.Assembly11",
+        "InteractingSLE.Spec.Sec7.Aux125KernelGauss"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Exist.Param12BorelTest",
+        "InteractingSLE.Spec.Sec2.Assembly2Entr",
+        "InteractingSLE.Spec.Sec4.HistBorel",
+        "InteractingSLE.Spec.Coupling.Assembly11",
+        "InteractingSLE.Spec.Sec7.Aux125KernelGauss"
+      ],
+      "bytes": 14445
+    },
+    "InteractingSLE.Spec.Sec7.Aux125KernelGauss": {
+      "path": "InteractingSLE/Spec/Sec7/Aux125KernelGauss.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Sec7/Aux125KernelGauss.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "e36f26e483eaaff62ff8ac09f2da14f98fda73a6db7958716a25562b56a8122a",
+      "imports": [
+        "InteractingSLE.Spec.Sec7.Aux125Kernel",
+        "InteractingSLE.WangWu.NonBoundaryGerm",
+        "Mathlib.Probability.Kernel.Condexp"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Sec7.Aux125Kernel",
+        "InteractingSLE.WangWu.NonBoundaryGerm"
+      ],
+      "bytes": 8304
+    },
+    "InteractingSLE.Spec.Sec7.Aux125Kernel": {
+      "path": "InteractingSLE/Spec/Sec7/Aux125Kernel.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Sec7/Aux125Kernel.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "d18c0555a35ecea1e323499db005b677bbe4afdc4e7741bf16267e6a56ba66fe",
+      "imports": [
+        "InteractingSLE.WangWu.Locality",
+        "InteractingSLE.Spec.Sec7.Lemma71GLoc",
+        "InteractingSLE.Spec.Sec7.TwoForceMainDetermine"
+      ],
+      "local_imports": [
+        "InteractingSLE.WangWu.Locality",
+        "InteractingSLE.Spec.Sec7.Lemma71GLoc",
+        "InteractingSLE.Spec.Sec7.TwoForceMainDetermine"
+      ],
+      "bytes": 22659
+    },
+    "InteractingSLE.Spec.Supplement.WalkInfSide": {
+      "path": "InteractingSLE/Spec/Supplement/WalkInfSide.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Spec/Supplement/WalkInfSide.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "6aa1d36d230d2fe35e3ee0ead1705eea191ba92986dfa6bdf7a2c0e2af7d132b",
+      "imports": [
+        "InteractingSLE.Spec.Supplement.WalkInfLocal",
+        "InteractingSLE.Spec.Supplement.WalkInfChart",
+        "InteractingSLE.Spec.Supplement.WalkSideDom"
+      ],
+      "local_imports": [
+        "InteractingSLE.Spec.Supplement.WalkInfLocal",
+        "InteractingSLE.Spec.Supplement.WalkInfChart",
+        "InteractingSLE.Spec.Supplement.WalkSideDom"
+      ],
+      "bytes": 19115
+    },
+    "InteractingSLE.Foundations.Brownian.Existence": {
+      "path": "InteractingSLE/Foundations/Brownian/Existence.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Foundations/Brownian/Existence.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "ef9cee99931030802030d70d47064443dc0c5e8292478a045d4c8d9fd966df75",
+      "imports": [
+        "QuantumZipper.Proofs.RS.TransienceCanon",
+        "QuantumZipper.Proofs.Probability.BMExistence",
+        "InteractingSLE.Foundations.Brownian.Planar"
+      ],
+      "local_imports": [
+        "QuantumZipper.Proofs.RS.TransienceCanon",
+        "QuantumZipper.Proofs.Probability.BMExistence",
+        "InteractingSLE.Foundations.Brownian.Planar"
+      ],
+      "bytes": 9664
+    },
+    "InteractingSLE.Foundations.Complex.ExtremalLengthStrip": {
+      "path": "InteractingSLE/Foundations/Complex/ExtremalLengthStrip.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Foundations/Complex/ExtremalLengthStrip.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "888a7531917327002bd823b1074b251d20e4e4c875cf5c7de7e391fcc57f29a7",
+      "imports": [
+        "InteractingSLE.Foundations.Complex.ExtremalLength",
+        "InteractingSLE.Foundations.Topology.Jordan.Crossing",
+        "InteractingSLE.Foundations.Topology.Jordan.Brouwer",
+        "Mathlib.Analysis.Calculus.Deriv.Star"
+      ],
+      "local_imports": [
+        "InteractingSLE.Foundations.Complex.ExtremalLength",
+        "InteractingSLE.Foundations.Topology.Jordan.Crossing",
+        "InteractingSLE.Foundations.Topology.Jordan.Brouwer"
+      ],
+      "bytes": 46837
+    },
+    "InteractingSLE.Foundations.Complex.ExtremalLength": {
+      "path": "InteractingSLE/Foundations/Complex/ExtremalLength.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Foundations/Complex/ExtremalLength.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "c2b12548e4e758ba7dcf7a3a829728f91be81dc0cabfa240fd601cedc51dfb0c",
+      "imports": [
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.Analysis.SpecialFunctions.PolarCoord",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Group.LIntegral",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "QuantumZipper.Proofs.Analysis.Pushforward"
+      ],
+      "local_imports": [
+        "QuantumZipper.Proofs.Analysis.Pushforward"
+      ],
+      "bytes": 34422
+    },
+    "InteractingSLE.Foundations.Brownian.HalfPlane": {
+      "path": "InteractingSLE/Foundations/Brownian/HalfPlane.lean",
+      "source_path": "formalizations/interacting_sle/InteractingSLE/Foundations/Brownian/HalfPlane.lean",
+      "source_commit": "0ffd58f86b0b856a455afb227d0d551721456bed",
+      "sha256": "5c6488193548a924d3d0b1059c547027ce359dc014889a609b4c64bac5359a2e",
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions",
+        "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
+        "InteractingSLE.Foundations.Harmonic.PoissonH",
+        "InteractingSLE.Foundations.Brownian.Harmonic"
+      ],
+      "local_imports": [
+        "InteractingSLE.Foundations.Harmonic.PoissonH",
+        "InteractingSLE.Foundations.Brownian.Harmonic"
+      ],
+      "bytes": 21303
     }
   }
 }
