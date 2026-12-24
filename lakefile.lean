@@ -48,3 +48,6 @@ lean_lib LocalMeasureNonexistence
 lean_lib LFPPSmallDisorder
 lean_lib NonposCharge
 lean_lib AllChargeCovariance
+lean_lib StrongConfluence
+lean_lib ChargeContinuity
+lean_lib SubcriticalLimit

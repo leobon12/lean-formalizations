@@ -30,8 +30,10 @@ RELEASE_AUDITS=[('LBMHigherDim.Check','results/liouville-brownian-motion/Check.l
   ('LocalMeasureNonexistence.Check','results/local-measure-nonexistence/Check.lean','LOCAL_MEASURE_NONEXISTENCE_AUDIT'),
   ('LFPPSmallDisorder.Check','results/lfpp-small-disorder/Check.lean','LFPP_SMALL_DISORDER_AUDIT'),
   ('NonposCharge.Check','results/nonpositive-charge-metric/Check.lean','NONPOSITIVE_CHARGE_METRIC_AUDIT'),
-  ('AllChargeCovariance.Check','results/all-charge-conformal-covariance/Check.lean','ALL_CHARGE_CONFORMAL_COVARIANCE_AUDIT')]
-NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge','AllChargeCovariance']
+  ('AllChargeCovariance.Check','results/all-charge-conformal-covariance/Check.lean','ALL_CHARGE_CONFORMAL_COVARIANCE_AUDIT'),
+  ('ChargeContinuity.Check','results/charge-parameter-continuity/Check.lean','CHARGE_PARAMETER_CONTINUITY_AUDIT'),
+  ('SubcriticalLimit.Check','results/critical-metric-subcritical-limit/Check.lean','CRITICAL_METRIC_SUBCRITICAL_LIMIT_AUDIT')]
+NAMESPACES=['MeshOnly','BouRabeeGwynne','ReflectedWalk','ReflectedGMS','QuantumZipper','LQGDimension','LQGMetric','MeshRates','GaussianLQG','HigherDimLFPP','SmallGammaGeodesics','HigherDimLQGMetric','HigherDimLQGContinuity','SupercriticalLQGUniqueness','SLUSupport','SLUMetricAPI','SLUMetricAPI2','SLUFieldSupport','BR1Bridges','NV1Evidence','SupercriticalConformalCovariance','HigherDimLFPPAS','SupercriticalLFPPAS','MatedCRTHarmonic','InteractingSLE','MathFin','BrownianMotion','LBMHigherDim','GMCTilings','ParameterizedWalk','ParameterizedWalkGMC','ConformalDimension','MinkowskiContent','PositiveQMetric','SmallParameterAllDim','CriticalCase','LocalMeasureNonexistence','LFPPSmallDisorder','NonposCharge','AllChargeCovariance','StrongConfluence','ChargeContinuity','SubcriticalLimit']
 def stripped(s):
     res=[];i=0;depth=0;string=False
     while i<len(s):

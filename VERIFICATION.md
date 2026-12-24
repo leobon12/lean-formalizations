@@ -1157,3 +1157,85 @@ workflow compiles all 17. No theorem of `Certificate.lean` or of `results/` depe
   `propext`, `Classical.choice` and `Quot.sound`.
 - **Kernel:** `leanchecker` replayed each of the 17 modules against its compiled imports without an error.
 - **Not repeated:** the fresh compile of the dependencies; the public workflow compiles every module from the exported files.
+
+## Continuity in the Weyl parameter in every dimension d ≥ 2, and the critical metric with its subcritical limit in d ≥ 3 (2026-12-24)
+
+**What was added.** Two libraries, for two papers.
+
+- `ChargeContinuity`: the Main theorem, Corollary 8.3 (on the whole axis ψ > 0) and Corollary 9.2 of *Almost sure continuity of
+  log-correlated metrics in the Weyl parameter*, **in full**, for every d ≥ 2. The Main theorem has the hypotheses of the paper; for the
+  canonical metrics of Corollary 9.2 nothing is assumed ([guide](results/charge-parameter-continuity/), with a
+  [comparison with the numbered results of the paper](results/charge-parameter-continuity/RESULTS.md)).
+- `SubcriticalLimit`: Theorems A and B of *Critical exponential metrics in higher dimensions: Euclidean topology and the subcritical
+  limit*, **in full**, for every d ≥ 3, with no other assumptions ([guide](results/critical-metric-subcritical-limit/), with a
+  [comparison with the numbered results](results/critical-metric-subcritical-limit/RESULTS.md)). Theorem B uses the continuity theorem of
+  `ChargeContinuity`.
+
+The new roots are `ChargeContinuity` and `SubcriticalLimit`, library roots written for this release. Together they import 11,442 local
+modules. Of these, 10,774 were already released (2,716 `SupercriticalLQGUniqueness` with 7 `SLU*`/`BR1Bridges`/`NV1Evidence` modules, 2,096
+`PositiveQMetric`, 1,413 `LQGMetric`, 1,303 `HigherDimLQGMetric`, 769 `QuantumZipper`, 510 `NonposCharge`, 446 `HigherDimLQGContinuity`,
+262 `ParameterizedWalk`, 250 `LBMHigherDim`, 250 `SupercriticalConformalCovariance`, 148 `GMCTilings`, 144 `BouRabeeGwynne`, 131
+`HigherDimLFPP`, 108 `LQGDimension`, 69 `AllChargeCovariance`, 64 `GaussianLQG`, 31 `ReflectedWalk`, 29 `ConformalDimension`, 19
+`SmallGammaGeodesics`, 9 `MinkowskiContent`, 1 `InteractingSLE`) and are unchanged. The export adds 668 files:
+
+- 447 files of `ChargeContinuity` (source commit `cb00b2ebcad47f2ff90a4999893cac6d3b2f9455`);
+- 81 files of `SubcriticalLimit` (source commit `0969d11779719c53dab0b085829b025b71d0aadf`);
+- 133 files of `StrongConfluence` (source commit `43782ba481f2f59ff8e03123d3f4f94cbd0b3918`): supporting files on geodesics and
+  exponential metrics at every charge, which both libraries use. They have no root of their own. Some of their definitions are not used
+  by a theorem of this release; nothing is claimed about these definitions;
+- 7 modules of the positive-Q development which the earlier releases did not need (source commit
+  `cef45748405ac530e2c387acd5ec669c95224b2c`): `Lit.CMCompletedBound`, `Lit.CMCompletedCounting`, `Lit.CMCounting`, `Lit.CMDensity`,
+  `Lit.CMEventBound`, `S03.FilledHoles` and `S03.ThinBoundary` in `PositiveQMetric`.
+
+No previously released Lean file changes.
+
+**How the library files differ from the development files.** 78 are byte-identical. 585 differ in comments only. Two are the library
+roots. In the other three the code differs as well, because the development files with the statements of the theorems before they were
+proved are not released:
+
+- `ChargeContinuity/Proofs.lean`: the six main theorems have their statements written out. In the development file the type of each is
+  given as the type of the earlier statement. That the types agree was checked by Lean (below).
+- `ChargeContinuity/SkelSJoin7.lean`: the same for six auxiliary theorems.
+- `StrongConfluence/NoiCanon.lean`: it imports the module `NonposCharge.Proofs.S02CM`, which an earlier release wrote for this purpose, in
+  place of the development file.
+
+The manifest records these transformations file by file (`release_transform`).
+
+Of the 10,774 released dependencies, 10,753 have the same code as the files that the proofs were compiled with, up to comments. The other
+21 are files whose code was changed in an earlier release: 6 of `NonposCharge`, `AllChargeCovariance/CerStruct.lean` and 14 planar files.
+These 21 were compiled again for the checks below.
+
+**Checks before export (development records).**
+- **Statements.** For each paper, two independent audits by AI reviewers of the Lean statements and of all definitions below them, one for the
+  wording and one for the truth and for degenerate cases. The statement files were fixed by checksum before the proofs of the main theorems.
+- **Clean rebuild** of the modules of both libraries below their main theorems, in separate copies of the source commits, on 24 December 2026,
+  without errors.
+- **Kernel:** `leanchecker` replayed these modules without an error (each module against its compiled imports; Mathlib and the previously
+  released libraries were not replayed again).
+
+**Checks on the staged tree.**
+- **Source scan:** passed for all 27,186 files (`scripts/verify.py --scan-only`), with exact import closure.
+- **Library scan:** no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by` in the new files; no private paths,
+  machine names or e-mail addresses.
+- **Compile:** the 668 new files and the 21 files named above were compiled from the exported text with the verifier's per-module command
+  (`lean -j1 -M8192`, and `-M12288` for the 498 modules which stop at the first limit), against compiled dependencies with the same code. No errors.
+- **Statements:** the types of the 8 main theorems (6 of `ChargeContinuity.Proofs`, 2 of `SubcriticalLimit.Proofs`) are the types fixed
+  before the proofs, and each theorem depends only on `propext`, `Classical.choice` and `Quot.sound`.
+- **Kernel, exported text:** not replayed separately; the replay above is that of the development files.
+- **Focused certificates**, compiled against that build with the memory option of the verifier: `results/charge-parameter-continuity/Check.lean`
+  **passed** (16 axiom reports; 154,563 project declarations, 257,815 reachable), and `results/critical-metric-subcritical-limit/Check.lean`
+  **passed** (15 axiom reports; 163,664 project declarations, 267,136 reachable). All reports list only the three standard axioms.
+- **Fresh compile of the dependencies:** not repeated on the staged tree; the public workflow compiles every module from the exported files.
+
+Lean `v4.34.0-rc2` and Mathlib `a4c8ef0a` match the existing release. The lakefile gains three libraries, the manifest two roots.
+`scripts/verify.py` compiles the two focused certificates after the existing ones (`RELEASE_AUDITS`). As in the previous releases, the
+theorems are not imported by `Certificate.lean`, which is unchanged. The workflow is not changed.
+
+To reproduce:
+
+```sh
+lake exe cache get
+lake build ChargeContinuity SubcriticalLimit
+lake env lean results/charge-parameter-continuity/Check.lean
+lake env lean results/critical-metric-subcritical-limit/Check.lean
+```
