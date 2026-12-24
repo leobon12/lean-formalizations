@@ -1,5 +1,6 @@
 /-
-Copyright (c) 2026 InteractingSLE contributors. All rights reserved.
+Copyright (c) 2026 InteractingSLE contributors.
+Released under Apache 2.0 license as described in the file LICENSE.
 -/
 import InteractingSLE.Spec.Supplement.SB2DrvLineGeo
 import InteractingSLE.Spec.Supplement.SB2ZsAsm
@@ -12,7 +13,8 @@ depend on the line version, for `SB2LineVersionG` (guards `a t < Λ w` in place 
 The proofs are the landed ones with the guard replaced. No source theorem is replaced.
 -/
 /-
-Copyright (c) 2026 InteractingSLE contributors. All rights reserved.
+Copyright (c) 2026 InteractingSLE contributors.
+Released under Apache 2.0 license as described in the file LICENSE.
 -/
 
 /-!

@@ -1,5 +1,6 @@
 /-
-Copyright (c) 2026 InteractingSLE contributors. All rights reserved.
+Copyright (c) 2026 InteractingSLE contributors.
+Released under Apache 2.0 license as described in the file LICENSE.
 -/
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic

@@ -1,5 +1,5 @@
 /-
-Copyright (c) 2026 The quantum-zipper authors. All rights reserved.
+Copyright (c) 2026 The quantum-zipper authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: quantum-zipper (CA-H4U, EXT-CA node U6)
 -/

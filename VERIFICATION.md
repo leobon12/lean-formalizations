@@ -1419,3 +1419,10 @@ lake exe cache get
 lake build ThickPoints
 lake env lean results/critical-thick-point-percolation/Check.lean
 ```
+
+## License line in the headers (24 December 2026)
+
+The repository is released under the Apache License 2.0 ([`LICENSE`](LICENSE)). In 8,002 files, 7,990 of `InteractingSLE` and 12 of `QuantumZipper`, the header of
+the project still had the words "All rights reserved."; it now has the line "Released under Apache 2.0 license as described in the file LICENSE."
+Only these comments change: without comments every file is equal to the one before. The manifest has the new checksums, and names the change in
+`release_transform`. Headers of code by others are not touched.
